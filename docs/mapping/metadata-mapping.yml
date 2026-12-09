@@ -169,6 +169,22 @@ models:
       - Textinitium Editionseinheit
       - Zusatz zu Textinitium
       - Nachweis_Editionseinheit
+      - Textedition 1
+      - Nachweis Textedition 1
+      - Bezeichnung in Textedition 1
+      - Textedition 2
+      - Nachweis Textedition 2
+      - Bezeichnung in Textedition 2
+      - Textquelle
+      - Bezeichnung in der Quelle
+      - Vorheriger Editor Text Directory
+      - Musikedition 1
+      - Nachweis Musikedition 1
+      - Musikedition 2
+      - Nachweis Musikedition 2
+      - Musikedition 3
+      - Nachweis Musikedition 3
+      - Vorheriger Editor Musik Directory
       - Druckausgabe
       - Startseite
       - Start Verso-Spalte
@@ -725,6 +741,61 @@ mappings:
     note: "Called 'Nachweis (Text)' in the hub. The hub derives FestUndGattung from it (tropes only)."
     note_de: "Im Hub 'Nachweis (Text)'. Der Hub leitet daraus FestUndGattung ab (nur Tropen)."
 
+  - id: doc.text_edition
+    entity: document
+    from: {cm: [Textedition 1, Nachweis Textedition 1, Bezeichnung in Textedition 1, Textedition 2, Nachweis Textedition 2, Bezeichnung in Textedition 2]}
+    to:
+      - {format: mei, path: "{work}/biblList/bibl[@type='text-edition']"}
+    level: 3
+    origin: cm
+    verify: true
+    note: "Where the text of the document is edited: the edition, the place in it (page, number) and the title the document has there. Up to two editions per document."
+    note_de: "Wo der Text des Dokuments ediert ist: die Edition, die Stelle darin (Seite, Nummer) und der Titel, den das Dokument dort trägt. Bis zu zwei Editionen je Dokument."
+
+  - id: doc.text_source
+    entity: document
+    from: {cm: Textquelle}
+    to:
+      - {format: mei, path: "{work}/biblList/bibl[@type='text-source']"}
+    level: 3
+    origin: cm
+    verify: true
+    note: "The source of the text, for a play typically the passage of the Bible."
+    note_de: "Die Quelle des Textes, bei einem Spiel meist die Bibelstelle."
+
+  - id: doc.music_edition
+    entity: document
+    from: {cm: [Musikedition 1, Nachweis Musikedition 1, Musikedition 2, Nachweis Musikedition 2, Musikedition 3, Nachweis Musikedition 3]}
+    to:
+      - {format: mei, path: "{work}/biblList/bibl[@type='music-edition']"}
+    level: 3
+    origin: cm
+    verify: true
+    note: "Where the melody of the document is edited: the edition and the place in it. Up to three editions per document."
+    note_de: "Wo die Melodie des Dokuments ediert ist: die Edition und die Stelle darin. Bis zu drei Editionen je Dokument."
+
+  - id: doc.designation_in_source
+    entity: document
+    from: {cm: Bezeichnung in der Quelle}
+    to:
+      - {format: mei, path: "{work}/title[@type='designation-in-source']"}
+    level: 3
+    origin: cm
+    verify: true
+    note: "How the manuscript itself names the text or the play (its rubric)."
+    note_de: "Wie die Handschrift den Text oder das Spiel selbst benennt (ihre Rubrik)."
+
+  - id: doc.previous_editor
+    entity: document
+    from: {cm: [Vorheriger Editor Text Directory, Vorheriger Editor Musik Directory]}
+    to:
+      - {format: mei, path: "fileDesc/titleStmt/respStmt/persName[@role='previous-editor']"}
+    level: 3
+    origin: cm
+    verify: true
+    note: "The editor of the text or of the music in the earlier directory of texts or of music (a person's or an edition's name, not an account)."
+    note_de: "Der Editor des Textes oder der Musik im früheren Text- bzw. Musikverzeichnis (Name einer Person oder Edition, kein Zugang)."
+
   - id: doc.print_edition
     entity: document
     from: {monodi: druckausgabe, cm: Druckausgabe}
@@ -1037,7 +1108,8 @@ credits:
 # Documentation: docs/METADATA-STANDARDS.md, sections 14 and 16.
 #
 #   placeholders  names allowed inside `path`; {source_id} is the siglum slug (rules.xml_id), {document_id} the Dokumenten_ID,
-#                 {asset} a file path below the notation folder of a source (for example patterns/p01.svg)
+#                 {asset} a file path below the notation folder of a source (for example patterns/p01.svg),
+#                 {short_code} the first 12 hexadecimal characters of a document UUID (cmhub.shortcode)
 #   files         one entry per file or file pattern:
 #     id            unique, `ds.*`
 #     path          relative to the dataset root; ends with `/` for a directory. File names repeat the id of their source or
@@ -1054,7 +1126,7 @@ credits:
 dataset:
   layout_version: 1
   root_name: "{project_slug}-{version}"
-  placeholders: [source_id, document_id, asset]
+  placeholders: [source_id, document_id, asset, short_code]
   files:
     - {id: ds.readme, path: "README.md", entity: corpus, format: md, level: 1, required: true, lossless: false,
        generated_from: "project, counts, this layout", description: "Entry point: content, structure, how to cite, licence, version", description_de: "Einstieg: Inhalt, Aufbau, Zitierweise, Lizenz, Version"}
@@ -1109,11 +1181,15 @@ dataset:
     - {id: ds.site_font_licence, path: "site/fonts/OFL-CrimsonText.txt", entity: corpus, format: txt, level: 2, required: false, lossless: false,
        generated_from: "apps/monodi/src/assets/font/crimson (monodi-platform)", description: "Licence text of the font Crimson Text (SIL Open Font Licence 1.1)", description_de: "Lizenztext der Schrift Crimson Text (SIL Open Font Licence 1.1)"}
     - {id: ds.source_page, path: "sources/{source_id}/index.html", entity: source, format: html, level: 2, required: false, lossless: false,
-       generated_from: "src.* mappings, the description, the chants of the source", description: "Page of a source: its metadata as a table, its description, its chants in a table and links to its files", description_de: "Seite einer Quelle: ihre Metadaten als Tabelle, die Beschreibung, die Gesänge in einer Tabelle und Links auf ihre Dateien"}
+       generated_from: "src.* mappings, the description, the chants of the source", description: "Page of a source: its metadata as a table (with its permanent w3id address and a link to the online edition), its description, its chants in a table and links to its files", description_de: "Seite einer Quelle: ihre Metadaten als Tabelle (mit ihrer dauerhaften w3id-Adresse und einem Link zur Online-Edition), die Beschreibung, die Gesänge in einer Tabelle und Links auf ihre Dateien"}
     - {id: ds.notation_page, path: "sources/{source_id}/notation/index.html", entity: source, format: html, level: 2, required: false, lossless: false,
        generated_from: "the notation documentation of the source (HTML page of the tool export)", description: "The notation documentation of the source inside the static pages: with navigation and style sheet, the table of neume patterns and the manuscript lines", description_de: "Die Notationsdokumentation der Quelle innerhalb der statischen Seiten: mit Navigation und Stylesheet, Tabelle der Neumenmuster und Handschriftenzeilen"}
     - {id: ds.document_page, path: "sources/{source_id}/documents/{document_id}/index.html", entity: document, format: html, level: 2, required: false, lossless: false,
        generated_from: "the metadata of the chant and its notation (drawn by Monodi-Zero, the export of apps/monodi; Verovio from the MEI file if that is not available)", description: "Page of a chant: its metadata as a table, then its notation as an inline SVG, links to its files and to the neighbouring chants", description_de: "Seite eines Gesangs: seine Metadaten als Tabelle, dann die Notation als eingebettetes SVG, Links auf seine Dateien und die Nachbargesänge"}
+    - {id: ds.document_landing, path: "d/{short_code}/index.html", entity: document, format: html, level: 2, required: false, lossless: false,
+       generated_from: "cmhub.shortcode (the short code of the document UUID), the document page", description: "Landing page of the short permanent address `https://w3id.org/cm/<short code>` printed as QR code in the volumes: forwards at once to the page of the chant (meta refresh, no script) and shows a link to it; where several chants share the short code it is a list of them (printed ID, source, link) instead (written with the option --site)", description_de: "Landeseite der kurzen dauerhaften Adresse `https://w3id.org/cm/<Kurzcode>`, die als QR-Code in den Bänden steht: leitet sofort auf die Seite des Gesangs weiter (Meta-Refresh, ohne Skript) und zeigt einen Link darauf; teilen sich mehrere Gesänge den Kurzcode, ist sie stattdessen eine Liste (gedruckte ID, Quelle, Link) (mit der Option --site)"}
+    - {id: ds.site_not_found, path: "404.html", entity: corpus, format: html, level: 2, required: false, lossless: false,
+       generated_from: "cmhub.dataset_pages", description: "Notice page of the published site (GitHub Pages serves it for every address without a page): the document is not part of the published dataset (state 2026-12-09), with a link to the start page of the dataset (written with the option --site)", description_de: "Hinweisseite der veröffentlichten Seite (GitHub Pages zeigt sie für jede Adresse ohne Seite): das Dokument gehört nicht zum veröffentlichten Dataset (Stand 2026-12-09), mit Link zur Startseite des Datasets (mit der Option --site)"}
     - {id: ds.source_description, path: "sources/{source_id}/{source_id}.description.md", entity: source, format: md, level: 2, required: false, lossless: true,
        generated_from: "cm: beschreibung", description: "Source description as Markdown (the field `beschreibung`)", description_de: "Quellenbeschreibung als Markdown (das Feld `beschreibung`)"}
     - {id: ds.source_notation, path: "sources/{source_id}/notation/{source_id}.notation.md", entity: source, format: md, level: 2, required: false, lossless: true,

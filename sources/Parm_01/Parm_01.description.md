@@ -6,7 +6,7 @@ Graduale mit Tropen (Temporale, Sommerteil)
 
 Parma, Kathedrale | 14.-15. Jahrhundert
 
-**Notation – Textschrift**
+## Notation – Textschrift
 
 Quadratnotation auf 4 roten Linien, F- oder c-Schlüssel. Italienische Minuskel.
 

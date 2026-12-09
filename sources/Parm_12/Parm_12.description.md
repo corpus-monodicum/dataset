@@ -6,7 +6,7 @@ Tropar mit Sequenzen
 
 Parma | 14.-15. Jahrhundert
 
-**Notation – Textschrift**
+## Notation – Textschrift
 
 Quadratnotation auf 4 Linien, F- oder c-Schlüssel. Italienische Minuskel.
 

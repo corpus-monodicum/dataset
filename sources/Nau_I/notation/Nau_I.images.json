@@ -5,7 +5,7 @@
       "file": "patterns/patterns.svg",
       "kind": "patterns",
       "media_type": "image/svg+xml",
-      "sha256": "984177887fa1d7475bd3d62c1c3a7aa5c31f0ac4aaf36fcfd9d2c9bebe39d22d",
+      "sha256": "513c7931dc933c00ac8512a5e5502e96e2868d19845c1697928a663ead75d53e",
       "bytes": 34556,
       "shows": "Nau I: Patterns &amp; Equivalents",
       "embeds_raster_image": false,
@@ -14,9 +14,7 @@
         "library": "Domstiftsbibliothek",
         "place": "Naumburg",
         "shelfmark": "Chorbuch I",
-        "iiif_manifests": [
-          "https://archive.thulb.uni-jena.de/korax/api/iiif/presentation/v2/Korax_derivate_00002026/manifest"
-        ],
+        "iiif_manifests": [],
         "online_catalogue": []
       },
       "rights": {

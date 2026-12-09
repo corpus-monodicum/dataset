@@ -5,7 +5,7 @@
       "file": "patterns/patterns.svg",
       "kind": "patterns",
       "media_type": "image/svg+xml",
-      "sha256": "07988885f3ae80632210ed945553d75c8843a81f98222e119f054da5449fbe29",
+      "sha256": "0b6b81173ed9d5fe66c4516b3b500c4f1630bf56d2ebe2e24d0611286e6e7615",
       "bytes": 15397,
       "shows": "Mü 5539: Patterns &amp; Equivalents",
       "embeds_raster_image": false,
@@ -14,9 +14,7 @@
         "library": "Bayerische Staatsbibliothek",
         "place": "München",
         "shelfmark": "Clm 5539",
-        "iiif_manifests": [
-          "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00042722/manifest"
-        ],
+        "iiif_manifests": [],
         "online_catalogue": []
       },
       "rights": {

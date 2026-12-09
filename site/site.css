@@ -31,6 +31,7 @@ dl.facts dd{overflow-wrap:anywhere;font-family:var(--serif);font-size:1.05rem}
 .notation{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.4rem 0;overflow-x:auto;background:#fff;color:#161616}
 .notation svg{display:block;width:100%;min-width:46rem;height:auto}.notation svg text{stroke:none}
 .pager{display:flex;justify-content:space-between;gap:1rem;margin:.9rem 0;font:.92rem/1.4 var(--sans)}
+.references{padding-left:1.2rem;margin:.4rem 0 1rem}.references li{margin:.15rem 0}.references .sig{font:.85rem var(--sans);color:var(--mute);margin-right:.35rem}
 .filter{counter-reset:n}.filter>input{position:absolute;opacity:0;width:1px;height:1px}
 .chips{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;margin:0 0 .8rem;font:.9rem/1.5 var(--sans)}.chips label{cursor:pointer;color:var(--mute);border-bottom:1px solid transparent}
 .chips label:hover{color:var(--ink);border-bottom-color:#9a9a9a}

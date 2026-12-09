@@ -5,7 +5,7 @@
       "file": "patterns/patterns.svg",
       "kind": "patterns",
       "media_type": "image/svg+xml",
-      "sha256": "df72929d45df3a19580a697235779e1d093b409386261b5486650d3874453ae6",
+      "sha256": "9142235fc232d8a8e0eea9ba43fd43688631adf1e2ead5ae5b6e64d46acc10a0",
       "bytes": 42570,
       "shows": "Pa 903: Patterns &amp; Equivalents",
       "embeds_raster_image": false,
@@ -14,9 +14,7 @@
         "library": "Bibliothèque nationale de France",
         "place": "Paris",
         "shelfmark": "Lat. 903",
-        "iiif_manifests": [
-          "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10506538t/manifest.json"
-        ],
+        "iiif_manifests": [],
         "online_catalogue": []
       },
       "rights": {

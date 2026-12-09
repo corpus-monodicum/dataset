@@ -5,7 +5,7 @@
       "file": "patterns/patterns.svg",
       "kind": "patterns",
       "media_type": "image/svg+xml",
-      "sha256": "80febbc9deb00d971a701b95de40178d94f8cbd5db2508cce21c9b3390d706e9",
+      "sha256": "ea52a84ee15664f22592ea3057a9e82086da56a44581f44657de8306619754ec",
       "bytes": 43204,
       "shows": "Pa 1119: Patterns &amp; Equivalents",
       "embeds_raster_image": false,
@@ -14,9 +14,7 @@
         "library": "Bibliothèque nationale de France",
         "place": "Paris",
         "shelfmark": "Lat. 1119",
-        "iiif_manifests": [
-          "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8432279k/manifest.json"
-        ],
+        "iiif_manifests": [],
         "online_catalogue": []
       },
       "rights": {

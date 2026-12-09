@@ -6,7 +6,7 @@ Graduale mit Tropen (Sanctorale)
 
 Parma, Kathedrale | 14.-15. Jahrhundert
 
-**Notation – Textschrift**
+## Notation – Textschrift
 
 Quadratnotation auf 4 roten Linien, F- oder c-Schlüssel. Italienische Minuskel.
 
@@ -20,7 +20,7 @@ Quadratnotation auf 4 roten Linien, F- oder c-Schlüssel. Italienische Minuskel.
 | Fv | Nachtrag |
 | G | Verzeichnis der zugefügten Formulare (1751) |
 | Gv | leer |
-| [H–Hv, 1–213](https://corpus-monodicum.de/search/http%3A%2F%2Fmonodicum%2FsearchEdition/?navLinkHint=http%3A%2F%2Fmonodicum%2FmenuEdition&query=%5B%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentTextinitium%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentGattung1%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentFesttag%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentQuelle_id%22%2C%22value%22%3A%22Parm+05%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentFolioInterval%22%2C%22value%22%3A%221-213%22%7D%5D&pagination=%7B%22asc%22%3Atrue%2C%22limit%22%3A10%2C%22offset%22%3A0%2C%22attribute%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentDokumenten_idA%22%7D) | **Graduale** mit Tropen (Sanctorale) |
+| [H–Hv, 1–213](https://corpus-monodicum.de/search/http%3A%2F%2Fmonodicum%2FsearchEdition/?navLinkHint=http%3A%2F%2Fmonodicum%2FmenuEdition&query=%5B%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentTextinitium%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentGattung1%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentFesttag%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentQuelle_id%22%2C%22value%22%3A%22Parm+05%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentFolioInterval%22%2C%22value%22%3A%221-213%22%7D%5D&pagination=%7B%22asc%22%3Atrue%2C%22limit%22%3A10%2C%22offset%22%3A0%2C%22attribute%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentDokumenten_idA%22%7D) | Graduale mit Tropen (Sanctorale) |
 | 213v | leer |
 | 214–216v | Nachträge (nach 1751) |
 | 217–219 | Inhaltsverzeichnis |

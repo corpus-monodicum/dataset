@@ -6,7 +6,7 @@ Graduale mit Tropen, Ordinariumsgesängen und Sequenzen
 
 Ravenna | Anfang 12. Jahrhundert
 
-**Notation – Textschrift**
+## Notation – Textschrift
 
 Italienische Notation auf 3 Blindlinien, farbige F- (oder f-) und c-Linie, F- oder c-Schlüssel. Italienische Minuskel.
 
@@ -15,7 +15,7 @@ Italienische Notation auf 3 Blindlinien, farbige F- (oder f-) und c-Linie, F- od
 | Folio | Inhalt |
 | --- | --- |
 | A–Av | Nachträge |
-| [1](https://corpus-monodicum.de/search/http%3A%2F%2Fmonodicum%2FsearchEdition/?navLinkHint=http%3A%2F%2Fmonodicum%2FmenuEdition&query=%5B%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentTextinitium%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentGattung1%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentFesttag%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentQuelle_id%22%2C%22value%22%3A%22Pad+47%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentFolioInterval%22%2C%22value%22%3A%221-1%22%7D%5D&pagination=%7B%22asc%22%3Atrue%2C%22limit%22%3A10%2C%22offset%22%3A0%2C%22attribute%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentDokumenten_idA%22%7D) | leer |
+| 1 | leer |
 | [1v–248v](https://corpus-monodicum.de/search/http%3A%2F%2Fmonodicum%2FsearchEdition/?navLinkHint=http%3A%2F%2Fmonodicum%2FmenuEdition&query=%5B%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentTextinitium%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentGattung1%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentFesttag%22%2C%22value%22%3A%22%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentQuelle_id%22%2C%22value%22%3A%22Pad+47%22%7D%2C%7B%22uri%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentFolioInterval%22%2C%22value%22%3A%221v-248v%22%7D%5D&pagination=%7B%22asc%22%3Atrue%2C%22limit%22%3A10%2C%22offset%22%3A0%2C%22attribute%22%3A%22http%3A%2F%2Fmonodicum%2FdocumentDokumenten_idA%22%7D) | Graduale mit Tropen, Ordinariumsgesängen und Sequenzen |
 | 248v | Kyriale |
 

@@ -14,7 +14,6 @@ The table lists every file and folder that this dataset can contain. A file mark
 | `LICENSE.txt` | yes | no | Licence text or reference; without a confirmed licence the dataset is not for publication (rules.licence_gate) |
 | `CITATION.cff` | no | no | Citation hint in machine-readable form (Citation File Format) |
 | `dataset.json` | yes | no | Version, creation time, tool versions, counts (sources, documents), status, anything not generated |
-| `ro-crate-metadata.json` | no | no | RO-Crate (schema.org JSON-LD): describes every file of the dataset in machine-readable form |
 | `checksums.sha256` | yes | no | SHA-256 checksum of every file, for integrity checks |
 | `docs/mapping/metadata-mapping.yml` | yes | no | Copy of the specification used, so the dataset stays understandable without access to the repository |
 | `docs/mapping/people.csv` | yes | no | Contributing persons, periods and roles (without e-mail addresses) |
@@ -34,9 +33,11 @@ The table lists every file and folder that this dataset can contain. A file mark
 | `site/fonts/CrimsonText-Italic.ttf` | no | no | Crimson Text italic, see CrimsonText-Regular.ttf |
 | `site/fonts/CrimsonText-Bold.ttf` | no | no | Crimson Text bold, see CrimsonText-Regular.ttf |
 | `site/fonts/OFL-CrimsonText.txt` | no | no | Licence text of the font Crimson Text (SIL Open Font Licence 1.1) |
-| `sources/{source_id}/index.html` | no | no | Page of a source: its metadata as a table, its description, its chants in a table and links to its files |
+| `sources/{source_id}/index.html` | no | no | Page of a source: its metadata as a table (with its permanent w3id address and a link to the online edition), its description, its chants in a table and links to its files |
 | `sources/{source_id}/notation/index.html` | no | no | The notation documentation of the source inside the static pages: with navigation and style sheet, the table of neume patterns and the manuscript lines |
 | `sources/{source_id}/documents/{document_id}/index.html` | no | no | Page of a chant: its metadata as a table, then its notation as an inline SVG, links to its files and to the neighbouring chants |
+| `d/{short_code}/index.html` | no | no | Landing page of the short permanent address `https://w3id.org/cm/<short code>` printed as QR code in the volumes: forwards at once to the page of the chant (meta refresh, no script) and shows a link to it; where several chants share the short code it is a list of them (printed ID, source, link) instead (written with the option --site) |
+| `404.html` | no | no | Notice page of the published site (GitHub Pages serves it for every address without a page): the document is not part of the published dataset (state 2026-12-09), with a link to the start page of the dataset (written with the option --site) |
 | `sources/{source_id}/{source_id}.description.md` | no | yes | Source description as Markdown (the field `beschreibung`) |
 | `sources/{source_id}/notation/{source_id}.notation.md` | no | yes | Notation documentation as Markdown (the field `notationsdokumentation`); its images are the files next to it. If the annotations file of the source exists, the links to the picture sheets are removed and a line names that file |
 | `sources/{source_id}/notation/{source_id}.images.json` | no | no | Provenance of each image of the notation documentation: file, checksum, what it shows, the source with its library and IIIF manifests, and the rights statement of the library |

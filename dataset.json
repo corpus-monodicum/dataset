@@ -1,43 +1,44 @@
 {
   "layout_version": 1,
-  "name": "corpus-monodicum-review-2026-11-04i",
-  "version": "review-2026-11-04i",
-  "created": "2026-11-04T16:27:03.219701+00:00",
-  "profile_level": 3,
-  "source_format": "both",
+  "name": "corpus-monodicum-review-2026-12-09",
+  "version": "review-2026-12-09",
+  "created": "2026-12-09T13:28:20.403858+00:00",
+  "profile_level": 2,
+  "source_format": "tei",
   "status": "release",
   "counts": {
-    "sources": 116,
-    "documents": 6881
+    "sources": 117,
+    "documents": 7096
   },
   "credits": {
-    "rows": 295,
-    "sources_not_in_this_dataset": 20
+    "rows": 435,
+    "sources_not_in_this_dataset": 21
   },
   "privacy": {
     "email_addresses_in_output": 0,
     "fields_where_addresses_were_replaced_by_names": 0
   },
   "site": {
-    "pages": 7018,
-    "chants_with_svg": 6874,
-    "chants_without_svg": 7,
-    "descriptions_from_website": 107,
-    "descriptions_from_markdown": 3,
-    "picture_engine": "monodi-zero"
+    "pages": 14331,
+    "chants_with_svg": 7069,
+    "chants_without_svg": 27,
+    "descriptions_from_website": 0,
+    "descriptions_from_markdown": 107,
+    "picture_engine": "monodi-zero",
+    "landing_pages": 7096,
+    "landing_list_pages": 0,
+    "documents_without_short_code": 0
   },
   "notation": {
     "sources": 17,
     "images_copied": 17,
     "image_links_unresolved": 0,
     "vector_sources": 17,
-    "lines_with_iiif": 53,
-    "lines_without_image": 150,
+    "lines_with_iiif": 0,
+    "lines_without_image": 203,
     "microfilm_sources": 2,
-    "annotation_files": 37,
-    "annotations_not_in_dataset": [
-      "Nau I_hys_Chorbuch"
-    ]
+    "annotation_files": 0,
+    "annotations_not_in_dataset": []
   },
   "tools": {
     "name": "CM-hub",
@@ -47,7 +48,7 @@
   "not_generated": [
     {
       "id": "ds.document_page",
-      "reason": "7 chant pages have no picture (the chant has no notes, or the drawing failed)"
+      "reason": "27 chant pages have no picture (the chant has no notes, or the drawing failed)"
     }
   ],
   "licence": "https://creativecommons.org/licenses/by-nc/4.0/",

@@ -36,7 +36,7 @@ WiSch 4 wurde 1938 aus dem Trägercodex entfernt, gebunden und restauriert. WiSc
 
 | Folio | Inhalt |
 | --- | --- |
-| A–Cv | **Tropar (Fragment)** |
+| A–Cv | Tropar (Fragment) |
 | Nach f. Av Lakune |  |
 | Nach f. Bv Lakune |  |
 | C–Cv | Agnus-dei-Tropen und tropierte Lesung |

@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_909-21-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Domine ne longe" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "21v" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Palm intr" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "Palm intr 6 A 7 B (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 909-21-12" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dominica in palmis" ;
+    <http://monodicum/documentFoliostart> "21" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "2f6aab91-b6f3-4f8c-a604-91c4099735b9" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 909" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Intonant" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "2f6aab91-b6f3-4f8c-a604-91c4099735b9", "Pa 909-21-12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_909> ;
+    dcterms:title "Pa 909-21-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2f6aab91-b6f3-4f8c-a604-91c4099735b9>, <https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-21-12/index.html> ;
+    owl:sameAs <http://monodicum/2f6aab91-b6f3-4f8c-a604-91c4099735b9> .

@@ -1,0 +1,22 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/AcT_1>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca del Seminario" ;
+    <http://monodicum/sourceBibliotheksort> "Acqui Terme" ;
+    <http://monodicum/sourceBibliothekssignatur> "I" ;
+    <http://monodicum/sourceCantus_century> "12., 13." ;
+    <http://monodicum/sourceDatierung> "12. Jh – 13. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Pavia" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "AcT 1" ;
+    <http://monodicum/sourceJahrhundert> "12., 13." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "AcT 1" ;
+    <http://monodicum/sourceQuellentyp> "Graduale mit Tropen, Kyriale, Sequentiar" ;
+    dcterms:identifier "AcT 1" ;
+    dcterms:title "AcT 1" ;
+    owl:sameAs <http://monodicum/AcT+1> .

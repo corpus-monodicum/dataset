@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Or_201-180-10a",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "180"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "10"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Or 201-176-1S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Nicholas play: The Dowry"
+    }
+  ],
+  "http://monodicum/Startposition": [
+    {
+      "@value": "a"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Or 201-180-10a"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Vesper"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Nicolaus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "180"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "c0a5c8ee-f95f-411d-995b-cab83d032915"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Or 201"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Iam iam mecum*"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "10"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Or 201-180-10a"
+    },
+    {
+      "@value": "c0a5c8ee-f95f-411d-995b-cab83d032915"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Or_201"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Or 201-180-10a"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/c0a5c8ee-f95f-411d-995b-cab83d032915"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Or_201/documents/Or_201-180-10a/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/c0a5c8ee-f95f-411d-995b-cab83d032915"
+    }
+  ]
+}

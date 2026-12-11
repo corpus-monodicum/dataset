@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_289-116-2b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "116" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ma 289-115v-11S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentBibliographischerverweis> "CT III (Resurr intr Q, S. 217)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 289-116-2b" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "116" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "943c2a31-cd27-4285-917e-986f98c86c6c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 289" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem quaeritis in sepulchro" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "943c2a31-cd27-4285-917e-986f98c86c6c", "Ma 289-116-2b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_289> ;
+    dcterms:title "Ma 289-116-2b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/943c2a31-cd27-4285-917e-986f98c86c6c>, <https://corpus-monodicum.github.io/dataset/sources/Ma_289/documents/Ma_289-116-2b/index.html> ;
+    owl:sameAs <http://monodicum/943c2a31-cd27-4285-917e-986f98c86c6c> .

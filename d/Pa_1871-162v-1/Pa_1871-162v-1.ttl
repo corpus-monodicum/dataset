@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-162v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "163" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodie_Standard> "Eia turma" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 118; AH 53, 115" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-162v-1" ;
+    <http://monodicum/documentFoliostart> "162v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "aa3d20a1-87e7-4156-a9ff-271353959914" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Christo inclita" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 1871-162v-1", "aa3d20a1-87e7-4156-a9ff-271353959914" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-162v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/aa3d20a1-87e7-4156-a9ff-271353959914>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-162v-1/index.html> ;
+    owl:sameAs <http://monodicum/aa3d20a1-87e7-4156-a9ff-271353959914> .

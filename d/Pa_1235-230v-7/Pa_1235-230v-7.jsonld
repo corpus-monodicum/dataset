@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1235-230v-7",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Pa 1235-36-6-"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "231"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "11"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Gaud 87 A 88 B 89 C 90 D 91 E F A G 23 A 24 B 35 C 25 D 26 E 27 F 28 G 29a H 92 A 36 B 72 D 39 E 48 F G (CT IX)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1235-230v-7"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Assumptio Mariae"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "230v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "9e7ccc37-f868-499b-8452-421de3251dfc"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1235"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Vocibus altisonis"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "7"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "9e7ccc37-f868-499b-8452-421de3251dfc"
+    },
+    {
+      "@value": "Pa 1235-230v-7"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1235"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1235-230v-7"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/9e7ccc37-f868-499b-8452-421de3251dfc"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-230v-7/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/9e7ccc37-f868-499b-8452-421de3251dfc"
+    }
+  ]
+}

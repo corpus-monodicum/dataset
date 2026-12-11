@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1112-201v-a-25",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Anna Sanda"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "201v-a"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "25"
+    }
+  ],
+  "http://monodicum/Zusatz_zu_Textinitium": [
+    {
+      "@value": "Nur Incipit mit Notation"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 55, 248"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1112-201v-a-25"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Martinus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "201v-a"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "e8a9d190-c152-47a4-9c71-77f6569d810b"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1112"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Gaude Sion quae*"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "25"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 1112-201v-a-25"
+    },
+    {
+      "@value": "e8a9d190-c152-47a4-9c71-77f6569d810b"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1112"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1112-201v-a-25"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/e8a9d190-c152-47a4-9c71-77f6569d810b"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-201v-a-25/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/e8a9d190-c152-47a4-9c71-77f6569d810b"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Gr_807-167v-8",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Gr 807-18v-3"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Isabel Kraft"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "168"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "8"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Ioh ev intr"
+    }
+  ],
+  "http://monodicum/Zusatz_zu_Textinitium": [
+    {
+      "@value": "Teilweise ohne Notation"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Ioh ev intr 15 A 17 B 16 C 18 D E 19 F 20 A (CT I)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Gr 807-167v-8"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Iohannes Evangelista"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "167v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "9aee040c-623c-4d3e-9867-a6efd16eb9a1"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Gr 807"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Quoniam dominus"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "8"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "9aee040c-623c-4d3e-9867-a6efd16eb9a1"
+    },
+    {
+      "@value": "Gr 807-167v-8"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Gr_807"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Gr 807-167v-8"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/9aee040c-623c-4d3e-9867-a6efd16eb9a1"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Gr_807/documents/Gr_807-167v-8/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/9aee040c-623c-4d3e-9867-a6efd16eb9a1"
+    }
+  ]
+}

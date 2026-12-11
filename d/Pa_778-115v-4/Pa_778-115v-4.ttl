@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_778-115v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "117v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodie_Standard> "Nova gratia" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 143" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 778-115v-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Baptista" ;
+    <http://monodicum/documentFoliostart> "115v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "4613e4e2-f1a4-4e7a-ace4-2d95843c80e0" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 778" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Nostra promat herilia" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "4613e4e2-f1a4-4e7a-ace4-2d95843c80e0", "Pa 778-115v-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_778> ;
+    dcterms:title "Pa 778-115v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4613e4e2-f1a4-4e7a-ace4-2d95843c80e0>, <https://corpus-monodicum.github.io/dataset/sources/Pa_778/documents/Pa_778-115v-4/index.html> ;
+    owl:sameAs <http://monodicum/4613e4e2-f1a4-4e7a-ace4-2d95843c80e0> .

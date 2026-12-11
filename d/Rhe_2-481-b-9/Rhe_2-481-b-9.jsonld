@@ -1,0 +1,129 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Rhe_2-481-b-9",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "481b"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "12"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Rhe 2-478v-b-2S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Ordo virtutum (The Play of the Virtues)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Rhe 2-481-b-9"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-3"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "481-b"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "01c90d24-188f-461a-996a-8300ba91189d"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Rhe 2"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Ego omnes uias meas"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "9"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "01c90d24-188f-461a-996a-8300ba91189d"
+    },
+    {
+      "@value": "Rhe 2-481-b-9"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Rhe_2"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Rhe 2-481-b-9"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/01c90d24-188f-461a-996a-8300ba91189d"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Rhe_2/documents/Rhe_2-481-b-9/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/01c90d24-188f-461a-996a-8300ba91189d"
+    }
+  ]
+}

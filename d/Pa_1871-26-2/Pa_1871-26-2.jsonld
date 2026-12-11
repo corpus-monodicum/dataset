@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1871-26-2",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "(Scio)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "David Catalunya"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "26"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "5"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Scio cui intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Scio cui intr 7 A 8 B 9 C D (CT X)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1871-26-2"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Paulus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "26"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "eb0f66a8-274a-460d-b69e-e438933150b9"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1871"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Qui dilexit"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "2"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 1871-26-2"
+    },
+    {
+      "@value": "eb0f66a8-274a-460d-b69e-e438933150b9"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1871"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1871-26-2"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/eb0f66a8-274a-460d-b69e-e438933150b9"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-26-2/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/eb0f66a8-274a-460d-b69e-e438933150b9"
+    }
+  ]
+}

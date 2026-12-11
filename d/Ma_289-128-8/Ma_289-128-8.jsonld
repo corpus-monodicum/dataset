@@ -1,0 +1,124 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Ma_289-128-8",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Lieder"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Konstantin Voigt"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "128v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "8"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Ma 289-128-8"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Nativitas domini"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "128"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Lied"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Benedicamus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "7641b79c-fa4a-4e61-8f75-8adb3724aa79"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Ma 289"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Congaudet turba fidelium"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "8"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "7641b79c-fa4a-4e61-8f75-8adb3724aa79"
+    },
+    {
+      "@value": "Ma 289-128-8"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Ma_289"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ma 289-128-8"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/7641b79c-fa4a-4e61-8f75-8adb3724aa79"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Ma_289/documents/Ma_289-128-8/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/7641b79c-fa4a-4e61-8f75-8adb3724aa79"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-205-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pro 12 41v-8-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "205" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/FestUndGattung> "Laetabitur intr" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "Laetabitur intr 3 (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-205-7" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Piatus" ;
+    <http://monodicum/documentFoliostart> "205" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "75134792-2368-40cb-8787-cdb0b8058d6e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Tripudians martyr*" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "75134792-2368-40cb-8787-cdb0b8058d6e", "Pro 12-205-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-205-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/75134792-2368-40cb-8787-cdb0b8058d6e>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-205-7/index.html> ;
+    owl:sameAs <http://monodicum/75134792-2368-40cb-8787-cdb0b8058d6e> .

@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Aa_13-169-11",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "169v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "5"
+    }
+  ],
+  "http://monodicum/Melodie_Standard": [
+    {
+      "@value": "–"
+    }
+  ],
+  "http://monodicum/Nachtragsschicht": [
+    {
+      "@value": "C"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 55, 51"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Aa 13-169-11"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM III"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Agnes"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "169"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "f63b1bde-ebe2-4eff-91d2-a1f4540b6406"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Aa 13"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Laus sit regi gloriae"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "11"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Aa 13-169-11"
+    },
+    {
+      "@value": "f63b1bde-ebe2-4eff-91d2-a1f4540b6406"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Aa_13"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Aa 13-169-11"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/f63b1bde-ebe2-4eff-91d2-a1f4540b6406"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-169-11/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/f63b1bde-ebe2-4eff-91d2-a1f4540b6406"
+    }
+  ]
+}

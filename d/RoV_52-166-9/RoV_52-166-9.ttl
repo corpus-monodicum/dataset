@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/RoV_52-166-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "166" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 125" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "RoV 52-166-9" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "166" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "e91679d3-9239-47a7-9eb6-a3c4d43a56ac" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "RoV 52" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus ... dominus deus" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "RoV 52-166-9", "e91679d3-9239-47a7-9eb6-a3c4d43a56ac" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/RoV_52> ;
+    dcterms:title "RoV 52-166-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e91679d3-9239-47a7-9eb6-a3c4d43a56ac>, <https://corpus-monodicum.github.io/dataset/sources/RoV_52/documents/RoV_52-166-9/index.html> ;
+    owl:sameAs <http://monodicum/e91679d3-9239-47a7-9eb6-a3c4d43a56ac> .

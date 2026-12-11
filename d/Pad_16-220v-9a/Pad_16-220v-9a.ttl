@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_16-220v-9a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "220v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 32" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 16-220v-9a" ;
+    <http://monodicum/documentFeier> "2. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "220v" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "d3cc2587-7490-44a0-88cc-5ccc8ce4a9c8" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 16" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus ... dominus deus*" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "Pad 16-220v-9a", "d3cc2587-7490-44a0-88cc-5ccc8ce4a9c8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_16> ;
+    dcterms:title "Pad 16-220v-9a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d3cc2587-7490-44a0-88cc-5ccc8ce4a9c8>, <https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-220v-9a/index.html> ;
+    owl:sameAs <http://monodicum/d3cc2587-7490-44a0-88cc-5ccc8ce4a9c8> .

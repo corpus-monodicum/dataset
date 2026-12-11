@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1112-290v-b-5",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Anna Sanda"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "291v-a"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "13"
+    }
+  ],
+  "http://monodicum/Melodie_Standard": [
+    {
+      "@value": "–"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 55, 217"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1112-290v-b-5"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM III"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Laurentius"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "290v-b"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "2ee2e77c-26bf-408c-9221-dee8552c2567"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1112"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Prunis datum"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "5"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "2ee2e77c-26bf-408c-9221-dee8552c2567"
+    },
+    {
+      "@value": "Pa 1112-290v-b-5"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1112"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1112-290v-b-5"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/2ee2e77c-26bf-408c-9221-dee8552c2567"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-290v-b-5/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/2ee2e77c-26bf-408c-9221-dee8552c2567"
+    }
+  ]
+}

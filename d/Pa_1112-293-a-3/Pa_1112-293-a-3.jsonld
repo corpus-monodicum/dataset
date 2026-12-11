@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1112-293-a-3",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Anna Sanda"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "293v-b"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "4"
+    }
+  ],
+  "http://monodicum/Melodie_Standard": [
+    {
+      "@value": "–"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 54, 204"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1112-293-a-3"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM III"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Feria V post assumptionem"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "293-a"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "742c91f8-bc15-4610-b9c2-1720aa81643"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1112"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Ave virgo singularis mater"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "3"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "742c91f8-bc15-4610-b9c2-1720aa81643"
+    },
+    {
+      "@value": "Pa 1112-293-a-3"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1112"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1112-293-a-3"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/742c91f8-bc15-4610-b9c2-1720aa81643"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-293-a-3/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/742c91f8-bc15-4610-b9c2-1720aa81643"
+    }
+  ]
+}

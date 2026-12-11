@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ass_695-95-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "96v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodie_Standard> "Eia turma" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 118; AH 53, 115" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ass 695-95-10" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Sancti" ;
+    <http://monodicum/documentFoliostart> "95" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "e1961b48-f360-4a8e-9343-fc913d6f5a12" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ass 695" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Christo inclita" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "Ass 695-95-10", "e1961b48-f360-4a8e-9343-fc913d6f5a12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ass_695> ;
+    dcterms:title "Ass 695-95-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e1961b48-f360-4a8e-9343-fc913d6f5a12>, <https://corpus-monodicum.github.io/dataset/sources/Ass_695/documents/Ass_695-95-10/index.html> ;
+    owl:sameAs <http://monodicum/e1961b48-f360-4a8e-9343-fc913d6f5a12> .

@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_904-102-22a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "102" ;
+    <http://monodicum/Endzeile> "22" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pa 904-101v-8S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentBibliographischerverweis> "CT III (Resurr intr B, S. 218)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 904-102-22a" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "102" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "78d21f1d-5658-48f8-9fc7-43d354c34c25" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 904" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia resurrexit dominus" ;
+    <http://monodicum/documentZeilenstart> "22" ;
+    dcterms:identifier "78d21f1d-5658-48f8-9fc7-43d354c34c25", "Pa 904-102-22a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_904> ;
+    dcterms:title "Pa 904-102-22a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/78d21f1d-5658-48f8-9fc7-43d354c34c25>, <https://corpus-monodicum.github.io/dataset/sources/Pa_904/documents/Pa_904-102-22a/index.html> ;
+    owl:sameAs <http://monodicum/78d21f1d-5658-48f8-9fc7-43d354c34c25> .

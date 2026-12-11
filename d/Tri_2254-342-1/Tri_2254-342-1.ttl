@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Tri_2254-342-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "343" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Standard> "Vox exsultationis" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 229" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Tri 2254-342-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "342" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "cfd305c3-8ee7-48d0-8107-3b4ad818790a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Tri 2254" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agone triumphali" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Tri 2254-342-1", "cfd305c3-8ee7-48d0-8107-3b4ad818790a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Tri_2254> ;
+    dcterms:title "Tri 2254-342-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/cfd305c3-8ee7-48d0-8107-3b4ad818790a>, <https://corpus-monodicum.github.io/dataset/sources/Tri_2254/documents/Tri_2254-342-1/index.html> ;
+    owl:sameAs <http://monodicum/cfd305c3-8ee7-48d0-8107-3b4ad818790a> .

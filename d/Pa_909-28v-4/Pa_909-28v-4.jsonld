@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_909-28v-4",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Exclamaverunt"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "(unlisted editor)"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "28v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "14"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Exclamaverunt intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Exclamaverunt intr 6 A 7 B 8 C D 12 A E 9 A 10 B 11 C (CT X)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 909-28v-4"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Philippus et Iacobus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "28v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "b3e10b86-b6b4-442f-b7da-ddc65652e057"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 909"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Mortificando"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "4"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 909-28v-4"
+    },
+    {
+      "@value": "b3e10b86-b6b4-442f-b7da-ddc65652e057"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_909"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 909-28v-4"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/b3e10b86-b6b4-442f-b7da-ddc65652e057"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-28v-4/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/b3e10b86-b6b4-442f-b7da-ddc65652e057"
+    }
+  ]
+}

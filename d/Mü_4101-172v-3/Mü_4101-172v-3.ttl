@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/M%C3%BC_4101-172v-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "173" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 10" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mü 4101-172v-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "172v" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "6696babb-877a-4dd7-9e47-b2ed10ffd6ed" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mü 4101" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gloria in excelsis" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "6696babb-877a-4dd7-9e47-b2ed10ffd6ed", "Mü 4101-172v-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/M%C3%BC_4101> ;
+    dcterms:title "Mü 4101-172v-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6696babb-877a-4dd7-9e47-b2ed10ffd6ed>, <https://corpus-monodicum.github.io/dataset/sources/M%C3%BC_4101/documents/M%C3%BC_4101-172v-3/index.html> ;
+    owl:sameAs <http://monodicum/6696babb-877a-4dd7-9e47-b2ed10ffd6ed> .

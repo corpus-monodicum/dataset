@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Ei_366-31-6",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "32"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "11"
+    }
+  ],
+  "http://monodicum/Melodie_Standard": [
+    {
+      "@value": "–"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 50, 286"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Ei 366-31-6"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM III"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Evangelistae"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "31"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "b04e681e-312b-47ee-ac72-f1a691b3dd1b"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Ei 366"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Regnum tuum regnum omnium"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "6"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Ei 366-31-6"
+    },
+    {
+      "@value": "b04e681e-312b-47ee-ac72-f1a691b3dd1b"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Ei_366"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ei 366-31-6"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/b04e681e-312b-47ee-ac72-f1a691b3dd1b"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-31-6/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/b04e681e-312b-47ee-ac72-f1a691b3dd1b"
+    }
+  ]
+}

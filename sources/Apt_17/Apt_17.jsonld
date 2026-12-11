@@ -1,0 +1,92 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Apt_17",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Archive Basilique de Sainte Anne"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Apt"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Ms. 17"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "11."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "F-APT 17"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "11. Jh Mitte"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Apt"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen aquitanischer Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Apt 17"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "11."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Apt 17"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Tropar, Prosar"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Apt 17"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Apt 17"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Apt+17"
+    }
+  ]
+}

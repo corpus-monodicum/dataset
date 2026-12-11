@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1235-187v-5",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Pa 1235-19-4-"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "188"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "9"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Steph intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Steph intr 33 A 38 A 39 B 40 C 27 D 49 E 50 F [mel I G] 46 A 47 C 48 D 51 A 25 B 26 C 41 D (CT I)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1235-187v-5"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Stephanus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "187v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "3b6db48f-dfe6-4dde-964b-56f860424605"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1235"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Cui astat"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "5"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "3b6db48f-dfe6-4dde-964b-56f860424605"
+    },
+    {
+      "@value": "Pa 1235-187v-5"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1235"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1235-187v-5"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/3b6db48f-dfe6-4dde-964b-56f860424605"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-187v-5/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/3b6db48f-dfe6-4dde-964b-56f860424605"
+    }
+  ]
+}

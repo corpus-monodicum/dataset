@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1235-242-12",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Anna Sanda"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "243"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "4"
+    }
+  ],
+  "http://monodicum/Melodie_Standard": [
+    {
+      "@value": "Iusti epulentur"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 53, 223"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1235-242-12"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM III"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Vincentius"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "242"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "b8757095-3cdb-48b3-ac10-d70258ce8009"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1235"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Praecelsa saeclis colitur"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "12"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 1235-242-12"
+    },
+    {
+      "@value": "b8757095-3cdb-48b3-ac10-d70258ce8009"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1235"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1235-242-12"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/b8757095-3cdb-48b3-ac10-d70258ce8009"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-242-12/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/b8757095-3cdb-48b3-ac10-d70258ce8009"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Civ_101-85-15",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/%C3%9Cberlieferungszustand": [
+    {
+      "@value": "Ende fehlt"
+    }
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Isabel Kraft"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "85"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "17"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Civ 101-85-4S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Planctus Mariae / Mary's Lament"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Civ 101-85-15"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-3"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Feria VI in Parasceve"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "85"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "193e1683-80ac-43a0-a150-93da4d86f4cb"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Civ 101"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Munda caro"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "15"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "193e1683-80ac-43a0-a150-93da4d86f4cb"
+    },
+    {
+      "@value": "Civ 101-85-15"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Civ_101"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Civ 101-85-15"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/193e1683-80ac-43a0-a150-93da4d86f4cb"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Civ_101/documents/Civ_101-85-15/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/193e1683-80ac-43a0-a150-93da4d86f4cb"
+    }
+  ]
+}

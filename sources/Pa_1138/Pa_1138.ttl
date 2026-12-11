@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Pa_1138>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque nationale de France" ;
+    <http://monodicum/sourceBibliotheksort> "Paris" ;
+    <http://monodicum/sourceBibliothekssignatur> "Lat. 1138" ;
+    <http://monodicum/sourceCantus_century> "11." ;
+    <http://monodicum/sourceCantus_siglum> "Pa 1138" ;
+    <http://monodicum/sourceDatierung> "11. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Aquitanien" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen aquitanischer Herkunft" ;
+    <http://monodicum/sourceId> "Pa 1138" ;
+    <http://monodicum/sourceJahrhundert> "11." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Pa 1138" ;
+    <http://monodicum/sourceQuellentyp> "Sequentiar" ;
+    dcterms:identifier "Pa 1138" ;
+    dcterms:title "Pa 1138" ;
+    owl:sameAs <http://monodicum/Pa+1138> .

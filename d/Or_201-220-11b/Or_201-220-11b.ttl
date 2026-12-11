@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Or_201-220-11b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "220" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/Referenz_auf_Spiel> "Or 201-215-7-aS" ;
+    <http://monodicum/SpielName> "Play of the Innocents" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Or 201-220-11b" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Innocentes" ;
+    <http://monodicum/documentFoliostart> "220" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Te deum" ;
+    <http://monodicum/documentId> "8dc272eb-0123-4732-9f25-eb7b57c02a00" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Or 201" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Te deum laudamus*" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "8dc272eb-0123-4732-9f25-eb7b57c02a00", "Or 201-220-11b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Or_201> ;
+    dcterms:title "Or 201-220-11b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8dc272eb-0123-4732-9f25-eb7b57c02a00>, <https://corpus-monodicum.github.io/dataset/sources/Or_201/documents/Or_201-220-11b/index.html> ;
+    owl:sameAs <http://monodicum/8dc272eb-0123-4732-9f25-eb7b57c02a00> .

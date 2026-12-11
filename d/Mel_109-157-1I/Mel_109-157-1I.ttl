@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mel_109-157-1I>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "157" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 23" ;
+    <http://monodicum/Startposition> "I" ;
+    <http://monodicum/documentBibliographischerverweis> "CT XII, 94: 1 2 3 4 5 6" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mel 109-157-1I" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Beata Maria virgo" ;
+    <http://monodicum/documentFoliostart> "157" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "96bd7cbf-5801-4af8-aeba-81db6b357620" ;
+    <http://monodicum/documentKommentar> "Vor Korrketur" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mel 109" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Spiritus et alme" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "96bd7cbf-5801-4af8-aeba-81db6b357620", "Mel 109-157-1I" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mel_109> ;
+    dcterms:title "Mel 109-157-1I" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/96bd7cbf-5801-4af8-aeba-81db6b357620>, <https://corpus-monodicum.github.io/dataset/sources/Mel_109/documents/Mel_109-157-1I/index.html> ;
+    owl:sameAs <http://monodicum/96bd7cbf-5801-4af8-aeba-81db6b357620> .

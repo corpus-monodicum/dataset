@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1118-209v-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "210v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "In omnem terram" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 183; AH 53, 211" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1118-209v-9" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "209v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "520ab35b-3a0e-4036-ad36-d2b96f655404" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1118" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laude iucunda" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "520ab35b-3a0e-4036-ad36-d2b96f655404", "Pa 1118-209v-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1118> ;
+    dcterms:title "Pa 1118-209v-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/520ab35b-3a0e-4036-ad36-d2b96f655404>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1118/documents/Pa_1118-209v-9/index.html> ;
+    owl:sameAs <http://monodicum/520ab35b-3a0e-4036-ad36-d2b96f655404> .

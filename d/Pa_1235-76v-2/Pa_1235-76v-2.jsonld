@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1235-76v-2",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "76v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "4"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AMS 80"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1235-76v-2"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Pascha"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "76v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Antiphon"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Communio"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "df424145-22b0-4a2d-8a1c-6a92f1526698"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1235"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Pascha nostrum ... alleluia"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "2"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 1235-76v-2"
+    },
+    {
+      "@value": "df424145-22b0-4a2d-8a1c-6a92f1526698"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1235"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1235-76v-2"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/df424145-22b0-4a2d-8a1c-6a92f1526698"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-76v-2/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/df424145-22b0-4a2d-8a1c-6a92f1526698"
+    }
+  ]
+}

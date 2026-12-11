@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-164v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "164v" ;
+    <http://monodicum/Endzeile> "13" ;
+    <http://monodicum/Melodie_Standard> "Mater" ;
+    <http://monodicum/Nachtragsschicht> "A" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 104" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-164v-1" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Assumptio Mariae" ;
+    <http://monodicum/documentFoliostart> "164v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "36af7698-1413-4def-941b-d5598868354c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Congaudent angelorum chori" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "36af7698-1413-4def-941b-d5598868354c", "Aa 13-164v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-164v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/36af7698-1413-4def-941b-d5598868354c>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-164v-1/index.html> ;
+    owl:sameAs <http://monodicum/36af7698-1413-4def-941b-d5598868354c> .

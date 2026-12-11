@@ -1,0 +1,159 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Ei_366-15-9b",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/%C3%9Cberlieferungszustand": [
+    {
+      "@value": "Abschnitt im Inneren fehlt; Ende fehlt"
+    }
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "16a"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "3"
+    }
+  ],
+  "http://monodicum/Melodie_Quelle": [
+    {
+      "@value": "Amoena"
+    }
+  ],
+  "http://monodicum/Melodie_Standard": [
+    {
+      "@value": "Amoena"
+    }
+  ],
+  "http://monodicum/Startposition": [
+    {
+      "@value": "b"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 53, 54"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Ei 366-15-9b"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM III"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Sabbatum post Pascha"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "15"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textlos"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "39f668e5-2a9e-44a0-9c39-92172dbf7c45"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Ei 366"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Alleluia"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "9"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "39f668e5-2a9e-44a0-9c39-92172dbf7c45"
+    },
+    {
+      "@value": "Ei 366-15-9b"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Ei_366"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ei 366-15-9b"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/39f668e5-2a9e-44a0-9c39-92172dbf7c45"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-15-9b/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/39f668e5-2a9e-44a0-9c39-92172dbf7c45"
+    }
+  ]
+}

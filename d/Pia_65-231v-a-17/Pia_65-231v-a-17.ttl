@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pia_65-231v-a-17>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "In medio" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "231v-b" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Ioh ev intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ioh ev intr 56 A 42 B 57 C D (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pia 65-231v-a-17" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "231v-a" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "492db93e-8ac5-4873-a135-886013b7cb31" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pia 65" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ille qui dixit" ;
+    <http://monodicum/documentZeilenstart> "17" ;
+    dcterms:identifier "492db93e-8ac5-4873-a135-886013b7cb31", "Pia 65-231v-a-17" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pia_65> ;
+    dcterms:title "Pia 65-231v-a-17" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/492db93e-8ac5-4873-a135-886013b7cb31>, <https://corpus-monodicum.github.io/dataset/sources/Pia_65/documents/Pia_65-231v-a-17/index.html> ;
+    owl:sameAs <http://monodicum/492db93e-8ac5-4873-a135-886013b7cb31> .

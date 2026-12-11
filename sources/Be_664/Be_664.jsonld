@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Be_664",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Staatsbibliothek PKB"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Berlin"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Ms. lat. 4° 664"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "12."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Be 664"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "12. Jh, 2. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Augustinerinnenstift"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Stuben (Mosel)"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Be 664"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "12."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Be 664"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Graduale, Kyriale, Sequentiar"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Be 664"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Be 664"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Be+664"
+    }
+  ]
+}

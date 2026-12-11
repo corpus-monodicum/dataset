@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_289-116-2a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "116" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ma 289-115v-11S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 289-116-2a" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "116" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "64e17987-43f9-40a9-8263-e80572181f3d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 289" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Venite nolite timere" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "64e17987-43f9-40a9-8263-e80572181f3d", "Ma 289-116-2a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_289> ;
+    dcterms:title "Ma 289-116-2a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/64e17987-43f9-40a9-8263-e80572181f3d>, <https://corpus-monodicum.github.io/dataset/sources/Ma_289/documents/Ma_289-116-2a/index.html> ;
+    owl:sameAs <http://monodicum/64e17987-43f9-40a9-8263-e80572181f3d> .

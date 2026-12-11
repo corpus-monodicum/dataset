@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pia_65-201a-4",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Michael Klaper"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "201a"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "11"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AMS 122"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pia 65-201a-4"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-4"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Petrus et Paulus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "201a"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Antiphon"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "f5fa4dab-3d90-42e2-9b1d-02fa1a7bad95"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pia 65"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Nunc scio vere"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "4"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pia 65-201a-4"
+    },
+    {
+      "@value": "f5fa4dab-3d90-42e2-9b1d-02fa1a7bad95"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pia_65"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pia 65-201a-4"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/f5fa4dab-3d90-42e2-9b1d-02fa1a7bad95"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pia_65/documents/Pia_65-201a-4/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/f5fa4dab-3d90-42e2-9b1d-02fa1a7bad95"
+    }
+  ]
+}

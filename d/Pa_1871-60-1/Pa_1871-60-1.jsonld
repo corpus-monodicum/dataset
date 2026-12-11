@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1871-60-1",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Ordinariumsgesänge"
+    }
+  ],
+  "http://monodicum/Cantus_ID": [
+    {
+      "@value": "509502"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "60v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "10"
+    }
+  ],
+  "http://monodicum/Melodiennummer_Katalog": [
+    {
+      "@value": "Bosse 39"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "CT XII, 38: 1 2 3 5 35 29 6 17 8 36 30 37"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1871-60-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "60"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Gloria"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "tropiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "4861c372-0165-48e6-a753-7e7b69c4a02d"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1871"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Laus tua deus"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "1"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "4861c372-0165-48e6-a753-7e7b69c4a02d"
+    },
+    {
+      "@value": "Pa 1871-60-1"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1871"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1871-60-1"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/4861c372-0165-48e6-a753-7e7b69c4a02d"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-60-1/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/4861c372-0165-48e6-a753-7e7b69c4a02d"
+    }
+  ]
+}

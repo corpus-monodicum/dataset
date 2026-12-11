@@ -1,0 +1,134 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_778-15-2",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Ordinariumsgesänge"
+    }
+  ],
+  "http://monodicum/Cantus_ID": [
+    {
+      "@value": "509501"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "15"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "3"
+    }
+  ],
+  "http://monodicum/Melodiennummer_Katalog": [
+    {
+      "@value": "Melnicki 195: 1A 1B 1C 2A 2B 2C 3A 3B 3C"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 778-15-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "15"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Kyrie"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "untropiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "de8de1d4-5f8e-495e-afac-a2609f34643b"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 778"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Kyrie eleyson"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "2"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 778-15-2"
+    },
+    {
+      "@value": "de8de1d4-5f8e-495e-afac-a2609f34643b"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_778"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 778-15-2"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/de8de1d4-5f8e-495e-afac-a2609f34643b"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_778/documents/Pa_778-15-2/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/de8de1d4-5f8e-495e-afac-a2609f34643b"
+    }
+  ]
+}

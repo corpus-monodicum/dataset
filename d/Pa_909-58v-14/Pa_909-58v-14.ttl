@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_909-58v-14>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Posuisti" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "59" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/FestUndGattung> "Posuisti off" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "Posuisti off 7 A 19 B 8 C D (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 909-58v-14" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Androchius" ;
+    <http://monodicum/documentFoliostart> "58v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "2c009f2d-2c78-4fbf-a3b2-deb79172599e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 909" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gloriosus es deus" ;
+    <http://monodicum/documentZeilenstart> "14" ;
+    dcterms:identifier "2c009f2d-2c78-4fbf-a3b2-deb79172599e", "Pa 909-58v-14" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_909> ;
+    dcterms:title "Pa 909-58v-14" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2c009f2d-2c78-4fbf-a3b2-deb79172599e>, <https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-58v-14/index.html> ;
+    owl:sameAs <http://monodicum/2c009f2d-2c78-4fbf-a3b2-deb79172599e> .

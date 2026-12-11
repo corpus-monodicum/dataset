@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Rou_222-43v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "43v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Referenz_auf_Spiel> "Rou 222-43-19S" ;
+    <http://monodicum/SpielName> "Journey to Emmaus" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Rou 222-43v-4" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Vesper" ;
+    <http://monodicum/documentFesttag> "Feria II post Pascha" ;
+    <http://monodicum/documentFoliostart> "43v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Alleluia" ;
+    <http://monodicum/documentId> "7405b72c-359f-4a50-989b-6354510363bc" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Rou 222" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia Nonne cor nostrum" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "7405b72c-359f-4a50-989b-6354510363bc", "Rou 222-43v-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Rou_222> ;
+    dcterms:title "Rou 222-43v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7405b72c-359f-4a50-989b-6354510363bc>, <https://corpus-monodicum.github.io/dataset/sources/Rou_222/documents/Rou_222-43v-4/index.html> ;
+    owl:sameAs <http://monodicum/7405b72c-359f-4a50-989b-6354510363bc> .

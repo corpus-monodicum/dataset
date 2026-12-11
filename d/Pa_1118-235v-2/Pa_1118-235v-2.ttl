@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1118-235v-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "236v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Standard> "Nova gratia" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Ende ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 225" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1118-235v-2" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "235v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "b5629cc0-9a59-4085-8824-21bd4fe7bae7" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1118" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Exsultet elegantis" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "Pa 1118-235v-2", "b5629cc0-9a59-4085-8824-21bd4fe7bae7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1118> ;
+    dcterms:title "Pa 1118-235v-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b5629cc0-9a59-4085-8824-21bd4fe7bae7>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1118/documents/Pa_1118-235v-2/index.html> ;
+    owl:sameAs <http://monodicum/b5629cc0-9a59-4085-8824-21bd4fe7bae7> .

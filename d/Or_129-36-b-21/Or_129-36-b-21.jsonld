@@ -1,0 +1,134 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Or_129-36-b-21",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "36b"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "21"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Or 129-36-b-14S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Easter play / Osterspiel"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Or 129-36-b-21"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Pascha"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "36-b"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "278fba62-b0ee-407f-9d12-a42b63798a51"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Or 129"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Deo gratias"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "21"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "278fba62-b0ee-407f-9d12-a42b63798a51"
+    },
+    {
+      "@value": "Or 129-36-b-21"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Or_129"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Or 129-36-b-21"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/278fba62-b0ee-407f-9d12-a42b63798a51"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Or_129/documents/Or_129-36-b-21/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/278fba62-b0ee-407f-9d12-a42b63798a51"
+    }
+  ]
+}

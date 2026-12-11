@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_47-208-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Gaudeamus omnes" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "208v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/documentBibliographischerverweis> "Gaud 53 A 145 B 54 C D (CT IX)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 47-208-9" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Assumptio Mariae" ;
+    <http://monodicum/documentFoliostart> "208" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "f061128c-4b8c-490b-adfd-e4a2ccb2fd64" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 47" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Nos sinus ecclesiae matris" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "Pad 47-208-9", "f061128c-4b8c-490b-adfd-e4a2ccb2fd64" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_47> ;
+    dcterms:title "Pad 47-208-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f061128c-4b8c-490b-adfd-e4a2ccb2fd64>, <https://corpus-monodicum.github.io/dataset/sources/Pad_47/documents/Pad_47-208-9/index.html> ;
+    owl:sameAs <http://monodicum/f061128c-4b8c-490b-adfd-e4a2ccb2fd64> .

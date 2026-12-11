@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/K%C3%B6n_D-287v-a-15>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Kön D-26a-13" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "287v-b" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/FestUndGattung> "Innoc intr" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Teilweise ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "Innoc intr 10 A B C (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Kön D-287v-a-15" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Innocentes" ;
+    <http://monodicum/documentFoliostart> "287v-a" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "44e53770-5653-45e1-a8c1-f5b920c5ee3c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Kön D" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie te domine" ;
+    <http://monodicum/documentZeilenstart> "15" ;
+    dcterms:identifier "44e53770-5653-45e1-a8c1-f5b920c5ee3c", "Kön D-287v-a-15" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/K%C3%B6n_D> ;
+    dcterms:title "Kön D-287v-a-15" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/44e53770-5653-45e1-a8c1-f5b920c5ee3c>, <https://corpus-monodicum.github.io/dataset/sources/K%C3%B6n_D/documents/K%C3%B6n_D-287v-a-15/index.html> ;
+    owl:sameAs <http://monodicum/44e53770-5653-45e1-a8c1-f5b920c5ee3c> .

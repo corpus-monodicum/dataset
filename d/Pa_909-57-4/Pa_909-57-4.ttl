@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_909-57-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Posuisti" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "57" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Posuisti off" ;
+    <http://monodicum/documentBibliographischerverweis> "Posuisti off 6 A B 5 C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 909-57-4" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Martinus" ;
+    <http://monodicum/documentFoliostart> "57" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "596b62bb-f7c6-41fe-83f2-4b54848aed78" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 909" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Celse deus" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "596b62bb-f7c6-41fe-83f2-4b54848aed78", "Pa 909-57-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_909> ;
+    dcterms:title "Pa 909-57-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/596b62bb-f7c6-41fe-83f2-4b54848aed78>, <https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-57-4/index.html> ;
+    owl:sameAs <http://monodicum/596b62bb-f7c6-41fe-83f2-4b54848aed78> .

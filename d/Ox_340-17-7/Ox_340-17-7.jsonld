@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Ox_340-17-7",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Isabel Kraft"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "17"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "15"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Nat III intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Nat III intr 25 A (CT I)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Ox 340-17-7"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "3. Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Nativitas domini"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "17"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "ff0b27c3-5cc1-4223-bc70-f8f7ae30bbee"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Ox 340"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Hodie cantandus est"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "7"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Ox 340-17-7"
+    },
+    {
+      "@value": "ff0b27c3-5cc1-4223-bc70-f8f7ae30bbee"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Ox_340"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ox 340-17-7"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/ff0b27c3-5cc1-4223-bc70-f8f7ae30bbee"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Ox_340/documents/Ox_340-17-7/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/ff0b27c3-5cc1-4223-bc70-f8f7ae30bbee"
+    }
+  ]
+}

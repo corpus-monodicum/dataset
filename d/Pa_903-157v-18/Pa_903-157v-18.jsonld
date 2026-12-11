@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_903-157v-18",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Statuit)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "David Catalunya"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "158"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "11"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Statuit intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Statuit intr 184 A 112 E  [mel I D ext] 127 A 132 B 133 C 134 D F [mel I B] 131 A 128 B 129 C 130 D (CT X)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 903-157v-18"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Martialis"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "157v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "84e9955f-038c-4069-b6ad-1b58bbdf4687"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 903"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Iam patronis"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "18"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "84e9955f-038c-4069-b6ad-1b58bbdf4687"
+    },
+    {
+      "@value": "Pa 903-157v-18"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_903"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 903-157v-18"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/84e9955f-038c-4069-b6ad-1b58bbdf4687"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-157v-18/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/84e9955f-038c-4069-b6ad-1b58bbdf4687"
+    }
+  ]
+}

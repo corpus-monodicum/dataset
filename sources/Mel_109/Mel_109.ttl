@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Mel_109>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Benediktinerstift" ;
+    <http://monodicum/sourceBibliotheksort> "Melk" ;
+    <http://monodicum/sourceBibliothekssignatur> "Cod. 109 (1056)" ;
+    <http://monodicum/sourceCantus_century> "14." ;
+    <http://monodicum/sourceCantus_siglum> "Mel 109" ;
+    <http://monodicum/sourceDatierung> "14. Jh (um 1310)" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Sankt Emmeram" ;
+    <http://monodicum/sourceHerkunftsort> "Regensburg" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Mel 109" ;
+    <http://monodicum/sourceJahrhundert> "14." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Mel 109" ;
+    <http://monodicum/sourceQuellentyp> "Graduale, Sequentiar" ;
+    dcterms:identifier "Mel 109" ;
+    dcterms:title "Mel 109" ;
+    owl:sameAs <http://monodicum/Mel+109> .

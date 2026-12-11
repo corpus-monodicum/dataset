@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ba_12-16v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "17" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "Eia turma" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 16" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ba 12-16v-4" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Octava nativitatis" ;
+    <http://monodicum/documentFoliostart> "16v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "a675a4a1-f625-4334-b399-f1a8fba24cfd" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ba 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Eia recolamus ... piis" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "Ba 12-16v-4", "a675a4a1-f625-4334-b399-f1a8fba24cfd" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ba_12> ;
+    dcterms:title "Ba 12-16v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a675a4a1-f625-4334-b399-f1a8fba24cfd>, <https://corpus-monodicum.github.io/dataset/sources/Ba_12/documents/Ba_12-16v-4/index.html> ;
+    owl:sameAs <http://monodicum/a675a4a1-f625-4334-b399-f1a8fba24cfd> .

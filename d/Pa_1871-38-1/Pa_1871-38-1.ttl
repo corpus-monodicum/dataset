@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-38-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Constitues)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "38" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/FestUndGattung> "Constitues off" ;
+    <http://monodicum/documentBibliographischerverweis> "Constitues off 17 A 18 B 19 C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-38-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Andreas" ;
+    <http://monodicum/documentFoliostart> "38" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "0fc2b889-3673-4eab-a5ad-eeb8adff6789" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Christe tuos" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "0fc2b889-3673-4eab-a5ad-eeb8adff6789", "Pa 1871-38-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-38-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/0fc2b889-3673-4eab-a5ad-eeb8adff6789>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-38-1/index.html> ;
+    owl:sameAs <http://monodicum/0fc2b889-3673-4eab-a5ad-eeb8adff6789> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_909-40-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Nunc scio" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "41" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Nunc scio vere intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nunc scio vere intr 50 A 51 D 52 I 25 A 14 D 15 E 16 G 17 I 53 K [mel III F] 13 A [mel 1] C [mel 2] 38 D 39 F [mel 4] H [mel 5] 40 I L [mel III B] 54 A 55 D 56 G M 42 A 30 B 31 D 32 E 33 G 34 I N (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 909-40-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "40" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "5b5bfb6b-bad4-4eb8-b8e4-42fea99b9c2e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 909" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce dies adest" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "5b5bfb6b-bad4-4eb8-b8e4-42fea99b9c2e", "Pa 909-40-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_909> ;
+    dcterms:title "Pa 909-40-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/5b5bfb6b-bad4-4eb8-b8e4-42fea99b9c2e>, <https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-40-1/index.html> ;
+    owl:sameAs <http://monodicum/5b5bfb6b-bad4-4eb8-b8e4-42fea99b9c2e> .

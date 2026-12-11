@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-20v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "20v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 12" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-20v-6" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "20v" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Communio" ;
+    <http://monodicum/documentId> "c2a86226-08a4-4cfb-9352-13ad517341da" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Video caelos apertos" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Pro 12-20v-6", "c2a86226-08a4-4cfb-9352-13ad517341da" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-20v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c2a86226-08a4-4cfb-9352-13ad517341da>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-20v-6/index.html> ;
+    owl:sameAs <http://monodicum/c2a86226-08a4-4cfb-9352-13ad517341da> .

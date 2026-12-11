@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_909-21v-3",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Resurrexi"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "(unlisted editor)"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "24"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "4"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Resurr intr"
+    }
+  ],
+  "http://monodicum/Zusatz_zu_Textinitium": [
+    {
+      "@value": "9 Tropenelemente ohne Notation"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Resurr intr Q A (CT III, S. 217-218) A 50 A 51 C 52 D 64 A 65 C 66 D 88 A 89 C 90 D 91 F 92 A 46 C 47 D 48 F 49 A 93 C 94 D 57 F 95 A 96 C 97 D 98 F 99 A 82 C 81 D 45 A 100 G 101 H 58 A 59 B 60 C 61 D 62 E 63 F (CT III)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 909-21v-3"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Pascha"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "21v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "1f3f7af3-3089-4364-ac4b-21520587cdde"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 909"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Quem quaeritis in sepulchro"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "3"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "1f3f7af3-3089-4364-ac4b-21520587cdde"
+    },
+    {
+      "@value": "Pa 909-21v-3"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_909"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 909-21v-3"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/1f3f7af3-3089-4364-ac4b-21520587cdde"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-21v-3/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/1f3f7af3-3089-4364-ac4b-21520587cdde"
+    }
+  ]
+}

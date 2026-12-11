@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/NY_905-II%2C_103-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "NY 905-II, 91-1" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "II, 103" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodie_Quelle> "II, 103" ;
+    <http://monodicum/documentBibliographischerverweis> "Gaud 1 (CT IX)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "NY 905-II, 103-4" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas Mariae" ;
+    <http://monodicum/documentFoliostart> "II, 103" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "d28e4dd0-a843-49c5-ac72-3ab29a9e404b" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "NY 905" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Nativitatem venerandam" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "NY 905-II, 103-4", "d28e4dd0-a843-49c5-ac72-3ab29a9e404b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/NY_905> ;
+    dcterms:title "NY 905-II, 103-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d28e4dd0-a843-49c5-ac72-3ab29a9e404b>, <https://corpus-monodicum.github.io/dataset/sources/NY_905/documents/NY_905-II__103-4/index.html> ;
+    owl:sameAs <http://monodicum/d28e4dd0-a843-49c5-ac72-3ab29a9e404b> .

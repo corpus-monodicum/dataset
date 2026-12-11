@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Pa_1064>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque nationale de France" ;
+    <http://monodicum/sourceBibliotheksort> "Paris" ;
+    <http://monodicum/sourceBibliothekssignatur> "Nouv. acq. lat. 1064" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Pa 1064" ;
+    <http://monodicum/sourceDatierung> "12. Jh" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+7" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Kathedrale Saint-Pierre" ;
+    <http://monodicum/sourceHerkunftsort> "Beauvais" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen französischer Herkunft" ;
+    <http://monodicum/sourceId> "Pa 1064" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Pa 1064" ;
+    <http://monodicum/sourceQuellentyp> "Liturgisches Spiel, Prozessionar" ;
+    dcterms:identifier "Pa 1064" ;
+    dcterms:title "Pa 1064" ;
+    owl:sameAs <http://monodicum/Pa+1064> .

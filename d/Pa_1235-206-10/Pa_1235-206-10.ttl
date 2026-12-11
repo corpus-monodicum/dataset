@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-206-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "206" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 24" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-206-10" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "206" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "bdf727d0-3b5b-484f-8f16-20719ba1f839" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "Pa 1235-206-10", "bdf727d0-3b5b-484f-8f16-20719ba1f839" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-206-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/bdf727d0-3b5b-484f-8f16-20719ba1f839>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-206-10/index.html> ;
+    owl:sameAs <http://monodicum/bdf727d0-3b5b-484f-8f16-20719ba1f839> .

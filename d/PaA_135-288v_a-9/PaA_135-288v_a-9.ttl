@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/PaA_135-288v_a-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "288v a" ;
+    <http://monodicum/Endzeile> "13" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 114" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 47, 416" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "PaA 135-288v a-9" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "288v a" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "af115672-ee0e-4201-acfa-3d3840181fe4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "PaA 135" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Flos de flore" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "PaA 135-288v a-9", "af115672-ee0e-4201-acfa-3d3840181fe4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/PaA_135> ;
+    dcterms:title "PaA 135-288v a-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/af115672-ee0e-4201-acfa-3d3840181fe4>, <https://corpus-monodicum.github.io/dataset/sources/PaA_135/documents/PaA_135-288v_a-9/index.html> ;
+    owl:sameAs <http://monodicum/af115672-ee0e-4201-acfa-3d3840181fe4> .

@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Ei_610>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Stiftsbibliothek" ;
+    <http://monodicum/sourceBibliotheksort> "Einsiedeln" ;
+    <http://monodicum/sourceBibliothekssignatur> "Cod. 610" ;
+    <http://monodicum/sourceCantus_century> "14." ;
+    <http://monodicum/sourceCantus_siglum> "Ei 610" ;
+    <http://monodicum/sourceDatierung> "14. Jh 1. Hälfte" ;
+    <http://monodicum/sourceHerkunftsort> "Einsiedeln" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Ei 610" ;
+    <http://monodicum/sourceJahrhundert> "14." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Ei 610" ;
+    <http://monodicum/sourceQuellentyp> "Tropar (Fragment)" ;
+    dcterms:identifier "Ei 610" ;
+    dcterms:title "Ei 610" ;
+    owl:sameAs <http://monodicum/Ei+610> .

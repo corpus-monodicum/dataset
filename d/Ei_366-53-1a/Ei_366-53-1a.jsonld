@@ -1,0 +1,159 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Ei_366-53-1a",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/%C3%9Cberlieferungszustand": [
+    {
+      "@value": "Beginn fehlt"
+    }
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "53"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "1"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Ei 366-53-1-aS"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Magi play"
+    }
+  ],
+  "http://monodicum/Startposition": [
+    {
+      "@value": "a"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "CAO 4224"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Ei 366-53-1a"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Matutin"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "53"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Antiphon"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "5acd3a5c-914b-4900-b6dc-d069f9c91ce0"
+    }
+  ],
+  "http://monodicum/documentKommentar": [
+    {
+      "@value": "1"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Ei 366"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Pastores dicite*"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "1"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "5acd3a5c-914b-4900-b6dc-d069f9c91ce0"
+    },
+    {
+      "@value": "Ei 366-53-1a"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Ei_366"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ei 366-53-1a"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/5acd3a5c-914b-4900-b6dc-d069f9c91ce0"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-53-1a/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/5acd3a5c-914b-4900-b6dc-d069f9c91ce0"
+    }
+  ]
+}

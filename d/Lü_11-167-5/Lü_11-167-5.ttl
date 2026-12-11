@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/L%C3%BC_11-167-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "167v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 213" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Lü 11-167-5" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Beata Maria virgo" ;
+    <http://monodicum/documentFoliostart> "167" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "59ad8334-1633-443f-85d3-2d0389705571" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Lü 11" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gaude Maria templum" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "59ad8334-1633-443f-85d3-2d0389705571", "Lü 11-167-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/L%C3%BC_11> ;
+    dcterms:title "Lü 11-167-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/59ad8334-1633-443f-85d3-2d0389705571>, <https://corpus-monodicum.github.io/dataset/sources/L%C3%BC_11/documents/L%C3%BC_11-167-5/index.html> ;
+    owl:sameAs <http://monodicum/59ad8334-1633-443f-85d3-2d0389705571> .

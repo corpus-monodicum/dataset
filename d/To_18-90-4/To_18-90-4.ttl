@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/To_18-90-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pascha nostrum" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "90" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/FestUndGattung> "Resurr com" ;
+    <http://monodicum/documentBibliographischerverweis> "Resurr com 10 A 11 B 12 C (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "To 18-90-4" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "90" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "2e7c3c1d-6b11-4276-bf6c-2f4f34a0e45a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "To 18" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laus honor … regi nostro" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "2e7c3c1d-6b11-4276-bf6c-2f4f34a0e45a", "To 18-90-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/To_18> ;
+    dcterms:title "To 18-90-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2e7c3c1d-6b11-4276-bf6c-2f4f34a0e45a>, <https://corpus-monodicum.github.io/dataset/sources/To_18/documents/To_18-90-4/index.html> ;
+    owl:sameAs <http://monodicum/2e7c3c1d-6b11-4276-bf6c-2f4f34a0e45a> .

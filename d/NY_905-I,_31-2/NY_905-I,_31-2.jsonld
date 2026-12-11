@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/NY_905-I%2C_31-2",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Isabel Kraft"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "I, 31"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "8"
+    }
+  ],
+  "http://monodicum/Melodie_Quelle": [
+    {
+      "@value": "I, 31"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AMS 14"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "NY 905-I, 31-2"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Iohannes Evangelista"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "I, 31"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Antiphon"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "bf6fd909-6caa-445e-9dc8-03496919ffd6"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "NY 905"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "In medio ecclesiae"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "2"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "NY 905-I, 31-2"
+    },
+    {
+      "@value": "bf6fd909-6caa-445e-9dc8-03496919ffd6"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/NY_905"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "NY 905-I, 31-2"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/bf6fd909-6caa-445e-9dc8-03496919ffd6"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/NY_905/documents/NY_905-I__31-2/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/bf6fd909-6caa-445e-9dc8-03496919ffd6"
+    }
+  ]
+}

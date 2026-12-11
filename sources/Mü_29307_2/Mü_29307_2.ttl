@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/M%C3%BC_29307_2>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bayerische Staatsbibliothek" ;
+    <http://monodicum/sourceBibliotheksort> "München" ;
+    <http://monodicum/sourceBibliothekssignatur> "Clm 29307(2" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Mü 29307(2" ;
+    <http://monodicum/sourceDatierung> "12. Jh 2. Hälfte" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+1" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Augustiner-Chorherrenstift" ;
+    <http://monodicum/sourceHerkunftsort> "Freising (Diözese) möglicherweise Indersdorf" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Mü 29307(2" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Mü 29307(2" ;
+    <http://monodicum/sourceQuellentyp> "Fragment: Prozessionsantiphonen, Introitus-Tropen, Ordinariumsmelodien mit Tropen" ;
+    dcterms:identifier "Mü 29307(2" ;
+    dcterms:title "Mü 29307(2" ;
+    owl:sameAs <http://monodicum/Mü+29307(2> .

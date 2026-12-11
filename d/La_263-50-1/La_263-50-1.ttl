@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-50-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "50" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 48" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 47, 5" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-50-1" ;
+    <http://monodicum/documentDruckausgabe> "I-1" ;
+    <http://monodicum/documentFeier> "Vesper" ;
+    <http://monodicum/documentFesttag> "Feria IV post Pascha" ;
+    <http://monodicum/documentFoliostart> "50" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "c7d86ea5-88af-4639-b282-afccbe2886ee" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie fons bonitatis*" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "La 263-50-1", "c7d86ea5-88af-4639-b282-afccbe2886ee" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-50-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c7d86ea5-88af-4639-b282-afccbe2886ee>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-50-1/index.html> ;
+    owl:sameAs <http://monodicum/c7d86ea5-88af-4639-b282-afccbe2886ee> .

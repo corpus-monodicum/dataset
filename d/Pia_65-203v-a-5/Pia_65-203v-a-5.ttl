@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pia_65-203v-a-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "203v-a" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 12" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pia 65-203v-a-5" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "203v-a" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "d73b3717-5650-4b3a-adad-fd670d669e8e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pia 65" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Etenim sederunt" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "Pia 65-203v-a-5", "d73b3717-5650-4b3a-adad-fd670d669e8e" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pia_65> ;
+    dcterms:title "Pia 65-203v-a-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d73b3717-5650-4b3a-adad-fd670d669e8e>, <https://corpus-monodicum.github.io/dataset/sources/Pia_65/documents/Pia_65-203v-a-5/index.html> ;
+    owl:sameAs <http://monodicum/d73b3717-5650-4b3a-adad-fd670d669e8e> .

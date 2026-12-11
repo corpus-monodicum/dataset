@@ -1,0 +1,28 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_289-128-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Lieder" ;
+    <http://monodicum/Editor> "Konstantin Voigt" ;
+    <http://monodicum/Endseite> "128v" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 289-128-8" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "128" ;
+    <http://monodicum/documentGattung1> "Lied" ;
+    <http://monodicum/documentGattung2> "Benedicamus" ;
+    <http://monodicum/documentId> "7641b79c-fa4a-4e61-8f75-8adb3724aa79" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 289" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Congaudet turba fidelium" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "7641b79c-fa4a-4e61-8f75-8adb3724aa79", "Ma 289-128-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_289> ;
+    dcterms:title "Ma 289-128-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7641b79c-fa4a-4e61-8f75-8adb3724aa79>, <https://corpus-monodicum.github.io/dataset/sources/Ma_289/documents/Ma_289-128-8/index.html> ;
+    owl:sameAs <http://monodicum/7641b79c-fa4a-4e61-8f75-8adb3724aa79> .

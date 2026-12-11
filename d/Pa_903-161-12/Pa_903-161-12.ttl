@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-161-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Dicit Andreas)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "161v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "Dicit Andreas com" ;
+    <http://monodicum/documentBibliographischerverweis> "Dicit Andreas com 2 A 3 B (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-161-12" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Andreas" ;
+    <http://monodicum/documentFoliostart> "161" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "78ec97e5-496c-4797-aae3-133b7d8d8704" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ut meruit" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "78ec97e5-496c-4797-aae3-133b7d8d8704", "Pa 903-161-12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-161-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/78ec97e5-496c-4797-aae3-133b7d8d8704>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-161-12/index.html> ;
+    owl:sameAs <http://monodicum/78ec97e5-496c-4797-aae3-133b7d8d8704> .

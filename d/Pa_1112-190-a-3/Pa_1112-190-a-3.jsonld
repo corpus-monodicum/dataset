@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1112-190-a-3",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Anna Sanda"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "190a"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "3"
+    }
+  ],
+  "http://monodicum/Zusatz_zu_Textinitium": [
+    {
+      "@value": "Nur Incipit mit Notation"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 55, 179"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1112-190-a-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Decollatio Iohannis Baptistae"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "190-a"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "c4b786d5-45c1-44e9-8836-07e9510d5771"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1112"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Praecursorem ... Huius ortum*"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "3"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 1112-190-a-3"
+    },
+    {
+      "@value": "c4b786d5-45c1-44e9-8836-07e9510d5771"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1112"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1112-190-a-3"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/c4b786d5-45c1-44e9-8836-07e9510d5771"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-190-a-3/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/c4b786d5-45c1-44e9-8836-07e9510d5771"
+    }
+  ]
+}

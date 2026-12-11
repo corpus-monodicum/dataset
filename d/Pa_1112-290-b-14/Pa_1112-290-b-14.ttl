@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1112-290-b-14>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "290b" ;
+    <http://monodicum/Endzeile> "14" ;
+    <http://monodicum/Melodie_Standard> "Aurea" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 228" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1112-290-b-14" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Vincula Petri" ;
+    <http://monodicum/documentFoliostart> "290-b" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "26187194-5171-45d5-aa2e-8bb336f1f5d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1112" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Clare sanctorum*" ;
+    <http://monodicum/documentZeilenstart> "14" ;
+    dcterms:identifier "26187194-5171-45d5-aa2e-8bb336f1f5d", "Pa 1112-290-b-14" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1112> ;
+    dcterms:title "Pa 1112-290-b-14" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/26187194-5171-45d5-aa2e-8bb336f1f5d>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-290-b-14/index.html> ;
+    owl:sameAs <http://monodicum/26187194-5171-45d5-aa2e-8bb336f1f5d> .

@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_903-160v-11",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Posuisti)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "David Catalunya"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "161"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "1"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Posuisti off"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Posuisti off 6 A 5 B (CT X)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 903-160v-11"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Martinus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "160v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Offertorium-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "fd31d9b1-4d3a-4fc6-a9f4-f77dcac1ca52"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 903"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Celse deus"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "11"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 903-160v-11"
+    },
+    {
+      "@value": "fd31d9b1-4d3a-4fc6-a9f4-f77dcac1ca52"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_903"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 903-160v-11"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/fd31d9b1-4d3a-4fc6-a9f4-f77dcac1ca52"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-160v-11/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/fd31d9b1-4d3a-4fc6-a9f4-f77dcac1ca52"
+    }
+  ]
+}

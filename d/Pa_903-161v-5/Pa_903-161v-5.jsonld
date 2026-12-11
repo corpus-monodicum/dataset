@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_903-161v-5",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Laetabitur)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "David Catalunya"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "161v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "8"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Laetabitur intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Laetabitur intr 12 A 14 B 13 C 15 D E (CT X)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 903-161v-5"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Martyres"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "161v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "1115b76a-410e-4c9a-87d4-e5ce20ce92fd"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 903"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Psallite eia quod"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "5"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "1115b76a-410e-4c9a-87d4-e5ce20ce92fd"
+    },
+    {
+      "@value": "Pa 903-161v-5"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_903"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 903-161v-5"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/1115b76a-410e-4c9a-87d4-e5ce20ce92fd"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-161v-5/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/1115b76a-410e-4c9a-87d4-e5ce20ce92fd"
+    }
+  ]
+}

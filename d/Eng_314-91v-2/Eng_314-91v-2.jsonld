@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Eng_314-91v-2",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "(Ad te levavi)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Isabel Kraft"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "91v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "7"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Adv I intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Adv I intr 18^CM A 19^CM B 20^CM C 21^CM A (CT X B, S. 513)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Eng 314-91v-2"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Dominica I adventus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "91v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "100c657f-5eb5-4c9f-a962-42e4a8172ece"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Eng 314"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Ecce regum"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "2"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "100c657f-5eb5-4c9f-a962-42e4a8172ece"
+    },
+    {
+      "@value": "Eng 314-91v-2"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Eng_314"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Eng 314-91v-2"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/100c657f-5eb5-4c9f-a962-42e4a8172ece"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Eng_314/documents/Eng_314-91v-2/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/100c657f-5eb5-4c9f-a962-42e4a8172ece"
+    }
+  ]
+}

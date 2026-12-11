@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_909-47v-1",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Gaudeamus"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "(unlisted editor)"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "49"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "2"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Gaud 100 A 101 C 102 D 45 A 46 D 47 E 49a A 50 B 51 C 103 D 52b E 58 A 59 B 98 D 60 E 104 A 82b C 56c D 57b E F 48 A 36 B 72 D 39 E (CT IX)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 909-47v-1"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Assumptio Mariae"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "47v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "710f63f8-cc58-488e-9975-d140ca109eb1"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 909"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Aulam sanctam"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "1"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "710f63f8-cc58-488e-9975-d140ca109eb1"
+    },
+    {
+      "@value": "Pa 909-47v-1"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_909"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 909-47v-1"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/710f63f8-cc58-488e-9975-d140ca109eb1"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-47v-1/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/710f63f8-cc58-488e-9975-d140ca109eb1"
+    }
+  ]
+}

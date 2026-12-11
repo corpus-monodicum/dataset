@@ -1,0 +1,27 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_289-143v-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Lieder" ;
+    <http://monodicum/Editor> "Konstantin Voigt" ;
+    <http://monodicum/Endseite> "144v" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 289-143v-12" ;
+    <http://monodicum/documentFoliostart> "143v" ;
+    <http://monodicum/documentGattung1> "Lied" ;
+    <http://monodicum/documentGattung2> "Conductus" ;
+    <http://monodicum/documentId> "0bdc8455-0d8d-4a67-a837-3e2b2a70caee" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 289" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Natali regis gloriae" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "0bdc8455-0d8d-4a67-a837-3e2b2a70caee", "Ma 289-143v-12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_289> ;
+    dcterms:title "Ma 289-143v-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/0bdc8455-0d8d-4a67-a837-3e2b2a70caee>, <https://corpus-monodicum.github.io/dataset/sources/Ma_289/documents/Ma_289-143v-12/index.html> ;
+    owl:sameAs <http://monodicum/0bdc8455-0d8d-4a67-a837-3e2b2a70caee> .

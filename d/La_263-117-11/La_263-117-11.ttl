@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-117-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "117v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 209" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-117-11" ;
+    <http://monodicum/documentDruckausgabe> "I-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "117" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "d5bc25f1-dacf-4888-b256-ebc6d449165f" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agnus dei" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "La 263-117-11", "d5bc25f1-dacf-4888-b256-ebc6d449165f" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-117-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d5bc25f1-dacf-4888-b256-ebc6d449165f>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-117-11/index.html> ;
+    owl:sameAs <http://monodicum/d5bc25f1-dacf-4888-b256-ebc6d449165f> .

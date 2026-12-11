@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_16-247-2a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "247" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 39: 1A" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 16-247-2a" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "247" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "621a20d8-bdaf-4c4b-be7f-468615dba01a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 16" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson*" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "621a20d8-bdaf-4c4b-be7f-468615dba01a", "Pad 16-247-2a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_16> ;
+    dcterms:title "Pad 16-247-2a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/621a20d8-bdaf-4c4b-be7f-468615dba01a>, <https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-247-2a/index.html> ;
+    owl:sameAs <http://monodicum/621a20d8-bdaf-4c4b-be7f-468615dba01a> .

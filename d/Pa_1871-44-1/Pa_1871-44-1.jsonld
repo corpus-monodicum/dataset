@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1871-44-1",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Ordinariumsgesänge"
+    }
+  ],
+  "http://monodicum/Cantus_ID": [
+    {
+      "@value": "509501"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "44v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "2"
+    }
+  ],
+  "http://monodicum/Melodiennummer_Katalog": [
+    {
+      "@value": "Melnicki 55"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 47, 2: 1A 1B 1C 2A 2C 2B 3A 3B 3C 3C2 3D"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1871-44-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "44"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Kyrie"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "tropiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "b9554a47-3fd4-448b-a0f0-289c403fb51c"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1871"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Te Christe rex"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "1"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 1871-44-1"
+    },
+    {
+      "@value": "b9554a47-3fd4-448b-a0f0-289c403fb51c"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1871"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1871-44-1"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/b9554a47-3fd4-448b-a0f0-289c403fb51c"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-44-1/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/b9554a47-3fd4-448b-a0f0-289c403fb51c"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Ben_34-241v-18",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "(Beatus Martinus)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "242"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "1"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Beatus Martinus intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Beatus Martinus intr 5 A 6 B 7 C (CT X)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Ben 34-241v-18"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Martinus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "241v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "06f40fff-0dd9-4feb-b896-005ac8e3b1e3"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Ben 34"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Nihil carnale"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "18"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "06f40fff-0dd9-4feb-b896-005ac8e3b1e3"
+    },
+    {
+      "@value": "Ben 34-241v-18"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Ben_34"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ben 34-241v-18"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/06f40fff-0dd9-4feb-b896-005ac8e3b1e3"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-241v-18/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/06f40fff-0dd9-4feb-b896-005ac8e3b1e3"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mod_16-14-5b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "14" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 39" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mod 16-14-5b" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "14" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "803a9576-4ce7-4dc8-a48f-e6cb4b7fb707" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mod 16" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gloria in excelsis*" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "803a9576-4ce7-4dc8-a48f-e6cb4b7fb707", "Mod 16-14-5b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mod_16> ;
+    dcterms:title "Mod 16-14-5b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/803a9576-4ce7-4dc8-a48f-e6cb4b7fb707>, <https://corpus-monodicum.github.io/dataset/sources/Mod_16/documents/Mod_16-14-5b/index.html> ;
+    owl:sameAs <http://monodicum/803a9576-4ce7-4dc8-a48f-e6cb4b7fb707> .

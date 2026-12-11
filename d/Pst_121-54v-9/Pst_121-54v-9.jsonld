@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pst_121-54v-9",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "55v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "10"
+    }
+  ],
+  "http://monodicum/Melodie_Standard": [
+    {
+      "@value": "Iustus ut palma maior"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 7, 141"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pst 121-54v-9"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Iohannes Baptista"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "54v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "0c1c820f-77de-4e22-b2a9-60d8ff39a92c"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pst 121"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Nativitas praecursoris"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "9"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "0c1c820f-77de-4e22-b2a9-60d8ff39a92c"
+    },
+    {
+      "@value": "Pst 121-54v-9"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pst_121"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pst 121-54v-9"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/0c1c820f-77de-4e22-b2a9-60d8ff39a92c"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pst_121/documents/Pst_121-54v-9/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/0c1c820f-77de-4e22-b2a9-60d8ff39a92c"
+    }
+  ]
+}

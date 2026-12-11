@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Rou_222-43-21>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "43v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Referenz_auf_Spiel> "Rou 222-43-19S" ;
+    <http://monodicum/SpielName> "Journey to Emmaus" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 81" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Rou 222-43-21" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Vesper" ;
+    <http://monodicum/documentFesttag> "Feria II post Pascha" ;
+    <http://monodicum/documentFoliostart> "43" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Graduale" ;
+    <http://monodicum/documentId> "a6a118b0-5ab9-4371-b6d8-03c3fb8e7969" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Rou 222" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Haec dies" ;
+    <http://monodicum/documentZeilenstart> "21" ;
+    dcterms:identifier "Rou 222-43-21", "a6a118b0-5ab9-4371-b6d8-03c3fb8e7969" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Rou_222> ;
+    dcterms:title "Rou 222-43-21" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a6a118b0-5ab9-4371-b6d8-03c3fb8e7969>, <https://corpus-monodicum.github.io/dataset/sources/Rou_222/documents/Rou_222-43-21/index.html> ;
+    owl:sameAs <http://monodicum/a6a118b0-5ab9-4371-b6d8-03c3fb8e7969> .

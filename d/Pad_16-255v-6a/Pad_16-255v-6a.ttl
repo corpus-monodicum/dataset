@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_16-255v-6a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "255v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 58: 1A" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 16-255v-6a" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Assumptio Mariae" ;
+    <http://monodicum/documentFoliostart> "255v" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "551c8d0f-3da3-4cc8-bee1-6bc77e1d115f" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 16" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson*" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "551c8d0f-3da3-4cc8-bee1-6bc77e1d115f", "Pad 16-255v-6a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_16> ;
+    dcterms:title "Pad 16-255v-6a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/551c8d0f-3da3-4cc8-bee1-6bc77e1d115f>, <https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-255v-6a/index.html> ;
+    owl:sameAs <http://monodicum/551c8d0f-3da3-4cc8-bee1-6bc77e1d115f> .

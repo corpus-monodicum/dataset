@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Be_40608-18-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Puer natus" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "18" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/FestUndGattung> "Nat III intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nat III intr 33 A 31 B 32 C (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Be 40608-18-5" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "18" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "ace44598-f412-4f50-a412-5698f0e85b0d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Be 40608" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce adest" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "Be 40608-18-5", "ace44598-f412-4f50-a412-5698f0e85b0d" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Be_40608> ;
+    dcterms:title "Be 40608-18-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ace44598-f412-4f50-a412-5698f0e85b0d>, <https://corpus-monodicum.github.io/dataset/sources/Be_40608/documents/Be_40608-18-5/index.html> ;
+    owl:sameAs <http://monodicum/ace44598-f412-4f50-a412-5698f0e85b0d> .

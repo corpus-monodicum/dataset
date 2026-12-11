@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1871-22v-6",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "(Confirma)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "David Catalunya"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "22v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "8"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Pent off"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Pent off 11 A 12 B 13 C 14 D (CT III)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1871-22v-6"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Pentecoste"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "22v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Offertorium-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "e0d8691f-3ac4-4656-aa11-7b8460eaf908"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1871"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Pangite iam socii"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "6"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 1871-22v-6"
+    },
+    {
+      "@value": "e0d8691f-3ac4-4656-aa11-7b8460eaf908"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1871"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1871-22v-6"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/e0d8691f-3ac4-4656-aa11-7b8460eaf908"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-22v-6/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/e0d8691f-3ac4-4656-aa11-7b8460eaf908"
+    }
+  ]
+}

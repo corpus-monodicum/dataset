@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1107-145v-b-13>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1107 146a-9-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "146a" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/FestUndGattung> "Resurr com" ;
+    <http://monodicum/documentBibliographischerverweis> "Resurr com 10 A 11 B 12 C (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1107-145v-b-13" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "145v-b" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "9df8da76-aa6d-4144-9c56-b75848101edd" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1107" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laus honor … regi nostro" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "9df8da76-aa6d-4144-9c56-b75848101edd", "Pa 1107-145v-b-13" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1107> ;
+    dcterms:title "Pa 1107-145v-b-13" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9df8da76-aa6d-4144-9c56-b75848101edd>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1107/documents/Pa_1107-145v-b-13/index.html> ;
+    owl:sameAs <http://monodicum/9df8da76-aa6d-4144-9c56-b75848101edd> .

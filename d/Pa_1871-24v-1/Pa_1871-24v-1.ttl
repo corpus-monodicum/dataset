@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-24v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Nunc scio)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "25v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/FestUndGattung> "Nunc scio vere intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nunc scio vere intr 74 A 50 A 25 A 14 C 15 D 16 F 17 G 53 H [mel III G] 13 A [mel 1] B 38 C 39 E 40 G I [mel III B] 29 A 30 B [mel 2] 31 C [mel 3] 32 D 33 F 34 G (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-24v-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "24v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "dea4f190-21f6-4179-b15c-66fc5f9cd5ae" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Petri clavigeri cari" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 1871-24v-1", "dea4f190-21f6-4179-b15c-66fc5f9cd5ae" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-24v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/dea4f190-21f6-4179-b15c-66fc5f9cd5ae>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-24v-1/index.html> ;
+    owl:sameAs <http://monodicum/dea4f190-21f6-4179-b15c-66fc5f9cd5ae> .

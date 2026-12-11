@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Civ_101",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Museo Archeologico Nazionale"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Cividale"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Ms. CI"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "14., 15."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Civ 101"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "15. Jh"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Kathedrale Santa Maria Assunta"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Cividale del Friuli"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen italienischer Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Civ 101"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "14., 15."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Civ 101"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Prozessionar, liturgische Spiele"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Civ 101"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Civ 101"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Civ+101"
+    }
+  ]
+}

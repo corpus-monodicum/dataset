@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pst_121-13-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "14v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Celebranda" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 40, 2" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pst 121-13-9" ;
+    <http://monodicum/documentFeier> "Prim" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "13" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "6a3b7fa5-821d-456e-a658-62c625ab6a78" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pst 121" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Benignissima domini" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "6a3b7fa5-821d-456e-a658-62c625ab6a78", "Pst 121-13-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pst_121> ;
+    dcterms:title "Pst 121-13-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6a3b7fa5-821d-456e-a658-62c625ab6a78>, <https://corpus-monodicum.github.io/dataset/sources/Pst_121/documents/Pst_121-13-9/index.html> ;
+    owl:sameAs <http://monodicum/6a3b7fa5-821d-456e-a658-62c625ab6a78> .

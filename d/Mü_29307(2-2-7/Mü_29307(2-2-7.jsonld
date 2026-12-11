@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/M%C3%BC_29307%282-2-7",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "(Resurrexi)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Isabel Kraft"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "2"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "10"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Resurr intr"
+    }
+  ],
+  "http://monodicum/Zusatz_zu_Textinitium": [
+    {
+      "@value": "Ohne Notation"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Resurr intr 129 A 38 A (CT III)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Mü 29307(2-2-7"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Pascha"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "2"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "52391de1-2961-4a11-8235-aad5d73d1d9a"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Mü 29307(2"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Hodie resurrexit dominus"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "7"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "52391de1-2961-4a11-8235-aad5d73d1d9a"
+    },
+    {
+      "@value": "Mü 29307(2-2-7"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/M%C3%BC_29307_2"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Mü 29307(2-2-7"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/52391de1-2961-4a11-8235-aad5d73d1d9a"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/M%C3%BC_29307_2/documents/M%C3%BC_29307_2-2-7/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/52391de1-2961-4a11-8235-aad5d73d1d9a"
+    }
+  ]
+}

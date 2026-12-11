@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Ass_695-201-1",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/%C3%9Cberlieferungszustand": [
+    {
+      "@value": "Abschnitt im Inneren fehlt"
+    }
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Anna Sanda"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "201v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "8"
+    }
+  ],
+  "http://monodicum/Melodie_Standard": [
+    {
+      "@value": "–"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 44, 215"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Ass 695-201-1"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM III"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Maglorius"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "201"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "0cb4221d-34c1-4b02-bc60-15b882858438"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Ass 695"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Ad honorem patris"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "1"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "0cb4221d-34c1-4b02-bc60-15b882858438"
+    },
+    {
+      "@value": "Ass 695-201-1"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Ass_695"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ass 695-201-1"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/0cb4221d-34c1-4b02-bc60-15b882858438"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Ass_695/documents/Ass_695-201-1/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/0cb4221d-34c1-4b02-bc60-15b882858438"
+    }
+  ]
+}

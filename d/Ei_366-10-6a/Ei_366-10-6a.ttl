@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-10-6a>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Abschnitt im Inneren fehlt; Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "10a" ;
+    <http://monodicum/Endzeile> "16" ;
+    <http://monodicum/Melodie_Standard> "Hodie Maria virgo" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 107" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-10-6a" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Assumptio Mariae" ;
+    <http://monodicum/documentFoliostart> "10" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textlos" ;
+    <http://monodicum/documentId> "748a2f18-7463-47e0-aeeb-41648564549" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "748a2f18-7463-47e0-aeeb-41648564549", "Ei 366-10-6a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-10-6a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/748a2f18-7463-47e0-aeeb-41648564549>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-10-6a/index.html> ;
+    owl:sameAs <http://monodicum/748a2f18-7463-47e0-aeeb-41648564549> .

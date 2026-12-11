@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Tsa_135-13-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "13v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 21" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Tsa 135-13-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "13" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "e89dc6a7-ca30-4128-a3b4-4de6dd114478" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Tsa 135" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gloria in excelsis" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "Tsa 135-13-2", "e89dc6a7-ca30-4128-a3b4-4de6dd114478" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Tsa_135> ;
+    dcterms:title "Tsa 135-13-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e89dc6a7-ca30-4128-a3b4-4de6dd114478>, <https://corpus-monodicum.github.io/dataset/sources/Tsa_135/documents/Tsa_135-13-2/index.html> ;
+    owl:sameAs <http://monodicum/e89dc6a7-ca30-4128-a3b4-4de6dd114478> .

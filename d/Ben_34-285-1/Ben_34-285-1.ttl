@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-285-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Beginn fehlt" ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "285" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 226" ;
+    <http://monodicum/documentBibliographischerverweis> "CT VII, 138: 2a 2b 3a 3b 4a 4b" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-285-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "285" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "38f179b5-a518-4a52-a892-80975d705a83" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Salvifica" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "38f179b5-a518-4a52-a892-80975d705a83", "Ben 34-285-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-285-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/38f179b5-a518-4a52-a892-80975d705a83>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-285-1/index.html> ;
+    owl:sameAs <http://monodicum/38f179b5-a518-4a52-a892-80975d705a83> .

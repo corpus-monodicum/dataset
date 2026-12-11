@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pro_12-46v-7",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Pro 12 46v-10-"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "46v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "9"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Diff 3 A 9 B (CT IX)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pro 12-46v-7"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Purificatio Mariae"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "46v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Offertorium-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "ec9356d3-6e00-43c9-a2b9-9405f39e65f0"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pro 12"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Salve sancta dei"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "7"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pro 12-46v-7"
+    },
+    {
+      "@value": "ec9356d3-6e00-43c9-a2b9-9405f39e65f0"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pro_12"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pro 12-46v-7"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/ec9356d3-6e00-43c9-a2b9-9405f39e65f0"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-46v-7/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/ec9356d3-6e00-43c9-a2b9-9405f39e65f0"
+    }
+  ]
+}

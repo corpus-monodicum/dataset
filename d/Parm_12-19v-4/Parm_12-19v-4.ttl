@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Parm_12-19v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Ecce advenit)" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "19v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Epiph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Epiph intr 51 (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Parm 12-19v-4" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "19v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "32dbb0f6-08ad-4819-832a-faa94c4c4e2e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Parm 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie descendit Christus" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "32dbb0f6-08ad-4819-832a-faa94c4c4e2e", "Parm 12-19v-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Parm_12> ;
+    dcterms:title "Parm 12-19v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/32dbb0f6-08ad-4819-832a-faa94c4c4e2e>, <https://corpus-monodicum.github.io/dataset/sources/Parm_12/documents/Parm_12-19v-4/index.html> ;
+    owl:sameAs <http://monodicum/32dbb0f6-08ad-4819-832a-faa94c4c4e2e> .

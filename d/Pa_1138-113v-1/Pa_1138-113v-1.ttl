@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1138-113v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "115v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Mater sequentiarum" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 98; AH 53, 97" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1138-113v-1" ;
+    <http://monodicum/documentFoliostart> "113v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "a542550f-610e-49f5-9e24-ba681bd63af6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1138" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alle caeleste necnon" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 1138-113v-1", "a542550f-610e-49f5-9e24-ba681bd63af6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1138> ;
+    dcterms:title "Pa 1138-113v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a542550f-610e-49f5-9e24-ba681bd63af6>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1138/documents/Pa_1138-113v-1/index.html> ;
+    owl:sameAs <http://monodicum/a542550f-610e-49f5-9e24-ba681bd63af6> .

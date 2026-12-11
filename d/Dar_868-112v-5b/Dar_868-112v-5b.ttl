@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Dar_868-112v-5b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "112v" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 18: 1A 2A 3A 3C" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Dar 868-112v-5b" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "112v" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "9e454dfc-1823-4746-9e1b-a72e472d8900" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Dar 868" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "9e454dfc-1823-4746-9e1b-a72e472d8900", "Dar 868-112v-5b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Dar_868> ;
+    dcterms:title "Dar 868-112v-5b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9e454dfc-1823-4746-9e1b-a72e472d8900>, <https://corpus-monodicum.github.io/dataset/sources/Dar_868/documents/Dar_868-112v-5b/index.html> ;
+    owl:sameAs <http://monodicum/9e454dfc-1823-4746-9e1b-a72e472d8900> .

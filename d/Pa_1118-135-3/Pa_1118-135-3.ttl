@@ -1,0 +1,28 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1118-135-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "135" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodie_Standard> "Maris stella" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1118-135-3" ;
+    <http://monodicum/documentFoliostart> "135" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textlos" ;
+    <http://monodicum/documentId> "9cf1d5d1-a9da-4a8a-8780-9a03a32aa9d1" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1118" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "9cf1d5d1-a9da-4a8a-8780-9a03a32aa9d1", "Pa 1118-135-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1118> ;
+    dcterms:title "Pa 1118-135-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9cf1d5d1-a9da-4a8a-8780-9a03a32aa9d1>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1118/documents/Pa_1118-135-3/index.html> ;
+    owl:sameAs <http://monodicum/9cf1d5d1-a9da-4a8a-8780-9a03a32aa9d1> .

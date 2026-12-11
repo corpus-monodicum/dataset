@@ -1,0 +1,129 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1871-169v-5",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "170"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "2"
+    }
+  ],
+  "http://monodicum/Melodie_Standard": [
+    {
+      "@value": "(Almiflua caelorum)"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 7, 124"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1871-169v-5"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "169v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "5ec160ca-e748-4d28-8bbc-866f95a00067"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1871"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Haec est festivitas"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "5"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "5ec160ca-e748-4d28-8bbc-866f95a00067"
+    },
+    {
+      "@value": "Pa 1871-169v-5"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1871"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1871-169v-5"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/5ec160ca-e748-4d28-8bbc-866f95a00067"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-169v-5/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/5ec160ca-e748-4d28-8bbc-866f95a00067"
+    }
+  ]
+}

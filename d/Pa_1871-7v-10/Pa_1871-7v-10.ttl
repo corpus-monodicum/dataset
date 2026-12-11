@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-7v-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Iustus ut palma Off.)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "8" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/FestUndGattung> "Ioh ev off" ;
+    <http://monodicum/documentBibliographischerverweis> "Ioh ev off 19^BC A 13 B 20 C D E F B (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-7v-10" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "7v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "7fc4b93b-5b70-4556-b307-12a3abf4e3ac" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Psallite dilecto meruit" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "7fc4b93b-5b70-4556-b307-12a3abf4e3ac", "Pa 1871-7v-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-7v-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7fc4b93b-5b70-4556-b307-12a3abf4e3ac>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-7v-10/index.html> ;
+    owl:sameAs <http://monodicum/7fc4b93b-5b70-4556-b307-12a3abf4e3ac> .

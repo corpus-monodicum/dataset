@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pad_16-243v-5a",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Ordinariumsgesänge"
+    }
+  ],
+  "http://monodicum/Cantus_ID": [
+    {
+      "@value": "509504"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "243v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "5"
+    }
+  ],
+  "http://monodicum/Melodiennummer_Katalog": [
+    {
+      "@value": "Thannabaur 32"
+    }
+  ],
+  "http://monodicum/Startposition": [
+    {
+      "@value": "a"
+    }
+  ],
+  "http://monodicum/Zusatz_zu_Textinitium": [
+    {
+      "@value": "Nur Incipit mit Notation"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pad 16-243v-5a"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Dedicatio ecclesiae"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "243v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sanctus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "untropiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "03c5eff4-20f9-488a-a733-27a2b84d63e9"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pad 16"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Sanctus ... dominus deus*"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "5"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "03c5eff4-20f9-488a-a733-27a2b84d63e9"
+    },
+    {
+      "@value": "Pad 16-243v-5a"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pad_16"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pad 16-243v-5a"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/03c5eff4-20f9-488a-a733-27a2b84d63e9"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-243v-5a/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/03c5eff4-20f9-488a-a733-27a2b84d63e9"
+    }
+  ]
+}

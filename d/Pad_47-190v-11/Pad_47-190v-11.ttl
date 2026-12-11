@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_47-190v-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "De ventre" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "191v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "De ventre intr" ;
+    <http://monodicum/documentBibliographischerverweis> "De ventre intr 71 A 74 B 75 C 76 D 72 E 31 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 47-190v-11" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Baptista" ;
+    <http://monodicum/documentFoliostart> "190v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "f2491224-279f-4d84-9e25-84a81a0b9c89" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 47" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Clara iam nobis" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "Pad 47-190v-11", "f2491224-279f-4d84-9e25-84a81a0b9c89" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_47> ;
+    dcterms:title "Pad 47-190v-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f2491224-279f-4d84-9e25-84a81a0b9c89>, <https://corpus-monodicum.github.io/dataset/sources/Pad_47/documents/Pad_47-190v-11/index.html> ;
+    owl:sameAs <http://monodicum/f2491224-279f-4d84-9e25-84a81a0b9c89> .

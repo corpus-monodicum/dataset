@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-245-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Constitues)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "245" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/FestUndGattung> "Constitues off" ;
+    <http://monodicum/documentBibliographischerverweis> "Constitues off 15 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-245-8" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "245" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "f355cade-aa80-41ab-9ab4-4076d87cae8a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Mundum velut" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "Apt 17-245-8", "f355cade-aa80-41ab-9ab4-4076d87cae8a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-245-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f355cade-aa80-41ab-9ab4-4076d87cae8a>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-245-8/index.html> ;
+    owl:sameAs <http://monodicum/f355cade-aa80-41ab-9ab4-4076d87cae8a> .

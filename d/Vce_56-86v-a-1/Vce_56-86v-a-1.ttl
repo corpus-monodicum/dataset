@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Vce_56-86v-a-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Resurrexi" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "86v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/FestUndGattung> "Resurr intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Resurr intr Q B D I (CT III, S. 217-220)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Vce 56-86v-a-1" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "86v-a" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "f69106bf-241f-4a30-affe-ace8eefdb550" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Vce 56" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem quaeritis in sepulchro" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Vce 56-86v-a-1", "f69106bf-241f-4a30-affe-ace8eefdb550" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Vce_56> ;
+    dcterms:title "Vce 56-86v-a-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f69106bf-241f-4a30-affe-ace8eefdb550>, <https://corpus-monodicum.github.io/dataset/sources/Vce_56/documents/Vce_56-86v-a-1/index.html> ;
+    owl:sameAs <http://monodicum/f69106bf-241f-4a30-affe-ace8eefdb550> .

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-222-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "222v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 2" ;
+    <http://monodicum/documentBibliographischerverweis> "CT XII, 100: 1 2 3 4 5 26" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-222-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Assumptio Mariae" ;
+    <http://monodicum/documentFoliostart> "222" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "46bac251-ce88-4456-97d4-f811ec9130c4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ut possimus consequi" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "46bac251-ce88-4456-97d4-f811ec9130c4", "Ben 34-222-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-222-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/46bac251-ce88-4456-97d4-f811ec9130c4>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-222-2/index.html> ;
+    owl:sameAs <http://monodicum/46bac251-ce88-4456-97d4-f811ec9130c4> .

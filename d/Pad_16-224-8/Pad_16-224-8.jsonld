@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pad_16-224-8",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Ordinariumsgesänge"
+    }
+  ],
+  "http://monodicum/Cantus_ID": [
+    {
+      "@value": "509505"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "224v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "7"
+    }
+  ],
+  "http://monodicum/Melodiennummer_Katalog": [
+    {
+      "@value": "Schildbach 226"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "CT IV, 63: Ic 1 A 2 B C 3"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pad 16-224-8"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "3. Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Nativitas domini"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "224"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Agnus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "tropiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "4ee15906-4a26-4d7c-a378-f5046cd203ac"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pad 16"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Hodie natus est nobis"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "8"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "4ee15906-4a26-4d7c-a378-f5046cd203ac"
+    },
+    {
+      "@value": "Pad 16-224-8"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pad_16"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pad 16-224-8"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/4ee15906-4a26-4d7c-a378-f5046cd203ac"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-224-8/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/4ee15906-4a26-4d7c-a378-f5046cd203ac"
+    }
+  ]
+}

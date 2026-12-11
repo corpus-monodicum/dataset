@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Sol_596-113-3",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "113"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "3"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Sol 596-109-3S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Pentecost"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Sol 596-113-3"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Prozession"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Pentecoste"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "113"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Oratio"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "10dd2a15-42e2-47dd-a6bd-abad78fb1d07"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Sol 596"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "3"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "10dd2a15-42e2-47dd-a6bd-abad78fb1d07"
+    },
+    {
+      "@value": "Sol 596-113-3"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Sol_596"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Sol 596-113-3"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/10dd2a15-42e2-47dd-a6bd-abad78fb1d07"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Sol_596/documents/Sol_596-113-3/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/10dd2a15-42e2-47dd-a6bd-abad78fb1d07"
+    }
+  ]
+}

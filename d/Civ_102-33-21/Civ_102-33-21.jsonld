@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Civ_102-33-21",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "33v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "2"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Civ 102-32v-10S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Good Friday / Adoration of the Cross"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "CAO 8450"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Civ 102-33-21"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Officium adorande crucis"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Feria VI in Parasceve"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "33"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "a6c8d0c7-6e97-4aa4-a2dd-8c3ea4e14913"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Civ 102"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Agios o theos*"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "21"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Civ 102-33-21"
+    },
+    {
+      "@value": "a6c8d0c7-6e97-4aa4-a2dd-8c3ea4e14913"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Civ_102"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Civ 102-33-21"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/a6c8d0c7-6e97-4aa4-a2dd-8c3ea4e14913"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Civ_102/documents/Civ_102-33-21/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/a6c8d0c7-6e97-4aa4-a2dd-8c3ea4e14913"
+    }
+  ]
+}

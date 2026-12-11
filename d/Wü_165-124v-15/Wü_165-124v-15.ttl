@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/W%C3%BC_165-124v-15>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Terribilis" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "126" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "Ded intr" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Einsatzmarken ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "Ded intr 18 A 19 B 20 C (CT VIII)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Wü 165-124v-15" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "124v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "3ba31331-9c6b-4931-96f2-435b76c0e7a7" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Wü 165" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus evigilans" ;
+    <http://monodicum/documentZeilenstart> "15" ;
+    dcterms:identifier "3ba31331-9c6b-4931-96f2-435b76c0e7a7", "Wü 165-124v-15" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/W%C3%BC_165> ;
+    dcterms:title "Wü 165-124v-15" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/3ba31331-9c6b-4931-96f2-435b76c0e7a7>, <https://corpus-monodicum.github.io/dataset/sources/W%C3%BC_165/documents/W%C3%BC_165-124v-15/index.html> ;
+    owl:sameAs <http://monodicum/3ba31331-9c6b-4931-96f2-435b76c0e7a7> .

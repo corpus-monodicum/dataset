@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-30v-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "31" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Vox exsultationis" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 112" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-30v-10" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Omnes sancti" ;
+    <http://monodicum/documentFoliostart> "30v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "4cc3b4d3-d04d-44be-9bcb-399fc9fc629f" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Omnes sancti seraphin" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "4cc3b4d3-d04d-44be-9bcb-399fc9fc629f", "Ut 417-30v-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-30v-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4cc3b4d3-d04d-44be-9bcb-399fc9fc629f>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-30v-10/index.html> ;
+    owl:sameAs <http://monodicum/4cc3b4d3-d04d-44be-9bcb-399fc9fc629f> .

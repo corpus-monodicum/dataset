@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_909-21-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Responsum" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "21" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/documentBibliographischerverweis> "Resp 4 A B A (CT IX)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 909-21-9" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "21" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "307422e8-be51-4095-ac24-e986685155ec" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 909" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Felix qui meruit" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "307422e8-be51-4095-ac24-e986685155ec", "Pa 909-21-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_909> ;
+    dcterms:title "Pa 909-21-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/307422e8-be51-4095-ac24-e986685155ec>, <https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-21-9/index.html> ;
+    owl:sameAs <http://monodicum/307422e8-be51-4095-ac24-e986685155ec> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-109-14>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Aa 13-65-1" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "109v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/FestUndGattung> "Pent intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Pent intr 74 A 75 B 76 C 77 D E A F 42 A (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-109-14" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "109" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "2d81d902-a866-4116-9955-42e507858719" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Par patri" ;
+    <http://monodicum/documentZeilenstart> "14" ;
+    dcterms:identifier "2d81d902-a866-4116-9955-42e507858719", "Aa 13-109-14" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-109-14" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2d81d902-a866-4116-9955-42e507858719>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-109-14/index.html> ;
+    owl:sameAs <http://monodicum/2d81d902-a866-4116-9955-42e507858719> .

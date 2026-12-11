@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-160v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Statuit)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "160v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Statuit intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Statuit intr 46 A 47 B 48 C 49 D E 108 A F [mel I A var] 104 A 105 B 106 C 107 D (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-160v-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Martinus" ;
+    <http://monodicum/documentFoliostart> "160v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "25241c99-ebdd-4dc1-9726-e94e061fe47b" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Martinus meritis" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "25241c99-ebdd-4dc1-9726-e94e061fe47b", "Pa 903-160v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-160v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/25241c99-ebdd-4dc1-9726-e94e061fe47b>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-160v-1/index.html> ;
+    owl:sameAs <http://monodicum/25241c99-ebdd-4dc1-9726-e94e061fe47b> .

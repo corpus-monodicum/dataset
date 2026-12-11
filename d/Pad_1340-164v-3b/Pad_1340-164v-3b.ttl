@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_1340-164v-3b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "Ite missa est" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "164v" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodiennummer_Katalog> "Eifrig/Pfisterer 144" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 1340-164v-3b" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Beata Maria virgo" ;
+    <http://monodicum/documentFoliostart> "164v" ;
+    <http://monodicum/documentGattung1> "Ite missa est" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "940047db-7e04-4059-a017-cbe16c39e16e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 1340" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ite missa est" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "940047db-7e04-4059-a017-cbe16c39e16e", "Pad 1340-164v-3b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_1340> ;
+    dcterms:title "Pad 1340-164v-3b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/940047db-7e04-4059-a017-cbe16c39e16e>, <https://corpus-monodicum.github.io/dataset/sources/Pad_1340/documents/Pad_1340-164v-3b/index.html> ;
+    owl:sameAs <http://monodicum/940047db-7e04-4059-a017-cbe16c39e16e> .

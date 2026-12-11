@@ -1,0 +1,129 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_778-199-6",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "199v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "4"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 54, 218"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 778-199-6"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "199"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "8049fe9c-b5d7-4e5a-9443-0064cb91f5a3"
+    }
+  ],
+  "http://monodicum/documentKommentar": [
+    {
+      "@value": "Nachtrag"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 778"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Verbum bonum"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "6"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "8049fe9c-b5d7-4e5a-9443-0064cb91f5a3"
+    },
+    {
+      "@value": "Pa 778-199-6"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_778"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 778-199-6"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/8049fe9c-b5d7-4e5a-9443-0064cb91f5a3"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_778/documents/Pa_778-199-6/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/8049fe9c-b5d7-4e5a-9443-0064cb91f5a3"
+    }
+  ]
+}

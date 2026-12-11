@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/M%C3%BC_29307%282-2v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "2v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 57: 1A 1B 2A 2B 3A 3B 3C" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mü 29307(2-2v-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "2v" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "6984379d-2bb0-4e5e-895b-7a472f0d41f6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mü 29307(2" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "6984379d-2bb0-4e5e-895b-7a472f0d41f6", "Mü 29307(2-2v-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/M%C3%BC_29307_2> ;
+    dcterms:title "Mü 29307(2-2v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6984379d-2bb0-4e5e-895b-7a472f0d41f6>, <https://corpus-monodicum.github.io/dataset/sources/M%C3%BC_29307_2/documents/M%C3%BC_29307_2-2v-4/index.html> ;
+    owl:sameAs <http://monodicum/6984379d-2bb0-4e5e-895b-7a472f0d41f6> .

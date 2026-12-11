@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_905-320-14",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Ordinariumsgesänge"
+    }
+  ],
+  "http://monodicum/Cantus_ID": [
+    {
+      "@value": "509505"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Charles M. Atkinson"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "320v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "8"
+    }
+  ],
+  "http://monodicum/Melodiennummer_Katalog": [
+    {
+      "@value": "Schildbach 254"
+    }
+  ],
+  "http://monodicum/Nachtragsschicht": [
+    {
+      "@value": "Nachtrag aus dem 15. Jh."
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 905-320-14"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Adventus; Septuagesima; Quadragesima"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "320"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Agnus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "untropiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "8f6b588f-cb13-4ff6-8373-00fe0f4b10b1"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 905"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Agnus dei"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "14"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "8f6b588f-cb13-4ff6-8373-00fe0f4b10b1"
+    },
+    {
+      "@value": "Pa 905-320-14"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_905"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 905-320-14"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/8f6b588f-cb13-4ff6-8373-00fe0f4b10b1"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_905/documents/Pa_905-320-14/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/8f6b588f-cb13-4ff6-8373-00fe0f4b10b1"
+    }
+  ]
+}

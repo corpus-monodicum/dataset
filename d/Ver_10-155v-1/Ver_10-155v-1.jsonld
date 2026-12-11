@@ -1,0 +1,159 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Ver_10-155v-1",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/%C3%9Cberlieferungszustand": [
+    {
+      "@value": "Aufzeichnung unterbrochen"
+    }
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "(Puer natus)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "156"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "2"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Nat III intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Nat III intr 25 A (CT I)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Ver 10-155v-1"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "3. Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Nativitas domini"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "155v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "6b52e13d-6b7d-49f0-9f0c-8f07d0cf86a0"
+    }
+  ],
+  "http://monodicum/documentKommentar": [
+    {
+      "@value": "25.12. IK: Aufzeichnung zVischen Zeile 5 155v und Zeile 1, 156, durch Beginn des Tropenkomplexes \"Cui astat\" unterbrochen."
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Ver 10"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Hodie cantandus est"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "1"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "6b52e13d-6b7d-49f0-9f0c-8f07d0cf86a0"
+    },
+    {
+      "@value": "Ver 10-155v-1"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Ver_10"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ver 10-155v-1"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/6b52e13d-6b7d-49f0-9f0c-8f07d0cf86a0"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Ver_10/documents/Ver_10-155v-1/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/6b52e13d-6b7d-49f0-9f0c-8f07d0cf86a0"
+    }
+  ]
+}

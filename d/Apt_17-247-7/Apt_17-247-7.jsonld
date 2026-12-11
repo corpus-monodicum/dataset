@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Apt_17-247-7",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "(Confessio)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "David Catalunya"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "250"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "7"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Confessio intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Confessio intr 56 A 52 B 53 C 54 D 55 A 57 B 58 C 59 D 38 A 39 C 40 D E [mel III H] 48 A 49 C 50 D 25 A 26 B 27 C 28 D 60 A 17 C 16 D (CT X)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Apt 17-247-7"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Laurentius"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "247"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "12881c3d-0ccf-4b24-a6f7-afe94f3d48ff"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Apt 17"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Festivo cultu"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "7"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "12881c3d-0ccf-4b24-a6f7-afe94f3d48ff"
+    },
+    {
+      "@value": "Apt 17-247-7"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Apt_17"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Apt 17-247-7"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/12881c3d-0ccf-4b24-a6f7-afe94f3d48ff"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-247-7/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/12881c3d-0ccf-4b24-a6f7-afe94f3d48ff"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-154-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Quasi modo)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "154" ;
+    <http://monodicum/Endzeile> "19" ;
+    <http://monodicum/FestUndGattung> "Oct pasch intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Oct pasch intr 8 A 9 B 10 C 11 D E F (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-154-11" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Octava Paschae" ;
+    <http://monodicum/documentFoliostart> "154" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "1038dc76-6113-4462-9b40-21d4e4b5e1ed" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce omnes" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "1038dc76-6113-4462-9b40-21d4e4b5e1ed", "Pa 903-154-11" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-154-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1038dc76-6113-4462-9b40-21d4e4b5e1ed>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-154-11/index.html> ;
+    owl:sameAs <http://monodicum/1038dc76-6113-4462-9b40-21d4e4b5e1ed> .

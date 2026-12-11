@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Nvr_G3>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Archivio Storico Diocesano" ;
+    <http://monodicum/sourceBibliotheksort> "Novara" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. G3" ;
+    <http://monodicum/sourceCantus_century> "13., 14." ;
+    <http://monodicum/sourceCantus_siglum> "Nvr G3" ;
+    <http://monodicum/sourceDatierung> "13. Jh – 14. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Borgosesia" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Nvr G3" ;
+    <http://monodicum/sourceJahrhundert> "13., 14." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Nvr G3" ;
+    <http://monodicum/sourceQuellentyp> "Graduale, Tropar" ;
+    dcterms:identifier "Nvr G3" ;
+    dcterms:title "Nvr G3" ;
+    owl:sameAs <http://monodicum/Nvr+G3> .

@@ -1,0 +1,129 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Or_129-46-a-15",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "46"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "15"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Or 129-46-a-11S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Ascension play"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Or 129-46-a-15"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Ascensio domini"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "46-a"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Oratio"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "72df2c10-16b7-48d0-83b8-5a9d4a3a9e1f"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Or 129"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "15"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "72df2c10-16b7-48d0-83b8-5a9d4a3a9e1f"
+    },
+    {
+      "@value": "Or 129-46-a-15"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Or_129"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Or 129-46-a-15"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/72df2c10-16b7-48d0-83b8-5a9d4a3a9e1f"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Or_129/documents/Or_129-46-a-15/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/72df2c10-16b7-48d0-83b8-5a9d4a3a9e1f"
+    }
+  ]
+}

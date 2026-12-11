@@ -6,9 +6,10 @@ Corpus Monodicum (CM) is a digital edition of medieval monophonic chant, transmi
 
 This dataset is a complete, self-contained copy of the published edition data. It contains:
 
-- **7,096 chants**, each transcribed syllable by syllable and neume by neume from its manuscript, with the text, comments and variant readings, plus the metadata of the chant (genre, feast, folio, editors).
+- **6,970 chants**, each transcribed syllable by syllable and neume by neume from its manuscript, with the text, comments and variant readings, plus the metadata of the chant (genre, feast, folio, editors).
 - **117 sources**: the manuscripts that transmit the chants, with library, shelfmark, dating, place of origin, links to digital images (IIIF) and a written description.
 - **Notation documentations** of selected manuscripts: how the neume signs of a manuscript correspond to the transcription (`notation/` folder of a source): a Markdown text, the table of the neume patterns as an SVG image (`patterns/patterns.svg`), and the HTML page of corpus-monodicum.de. Photos of the manuscripts are not part of the dataset because the image rights are unclear: the HTML page shows the manuscript lines from the IIIF servers of the libraries where it could determine the page, and a notice where it could not.
+- **Transcription equivalents** of those manuscripts, as data (`<source>.annotations.json`): the table that assigns a reference number to each neume pattern, and the marked line regions on the manuscript pages with the neume signs found in them, linked to the chants. The data are not images; they refer to the images of the libraries by IIIF.
 - **Contributors**: everybody who worked on the data, with roles and the sources they are credited for.
 
 The edition is made with Monodi, the project's editing software. Everything that Monodi stores is kept here unchanged in JSON files (*lossless*). The same data also exist in two standard formats for tools that do not know Monodi:
@@ -31,24 +32,23 @@ The edition is published at the Center for Philology and Digitality (ZPD) of the
 
 The digital edition corpus of the whole project comprises annotated transcriptions of around 5,000 chants or chant complexes of various genres (Kyrie, Gloria, Sanctus, Agnus, tropes, sequences, songs and plays) with texts in Latin, from over 200 mostly handwritten sources of the 12th to 16th centuries of English, Norman, French, German, Italian, Aquitanian and Catalan origin.
 
-This dataset holds 7,096 chants from 117 sources, each with at least one transcribed chant, dated from the 10th to the 16th century. The chants by genre (field `gattung1` of the document metadata; the values are German terms of the data):
+This dataset holds 6,970 chants from 117 sources, each with at least one transcribed chant, dated from the 10th to the 16th century. The chants by genre (field `gattung1` of the document metadata; the values are German terms of the data):
 
 | `gattung1` | Meaning | Chants |
 |---|---|---:|
-| Sequenz | sequence | 2,340 |
-| Spiele-Passus | passage of a liturgical play | 1,419 |
-| Tropus | trope (addition to a chant of the Mass) | 953 |
+| Sequenz | sequence | 2,339 |
+| Spiele-Passus | passage of a liturgical play | 1,403 |
+| Tropus | trope (addition to a chant of the Mass) | 921 |
 | Kyrie | chant of the Ordinary of the Mass | 602 |
-| Antiphon | antiphon | 463 |
 | Gloria | chant of the Ordinary of the Mass | 451 |
 | Sanctus | chant of the Ordinary of the Mass | 402 |
-| Agnus | Agnus Dei, chant of the Ordinary of the Mass | 314 |
+| Antiphon | antiphon | 389 |
+| Agnus | Agnus Dei, chant of the Ordinary of the Mass | 312 |
 | Ite missa est | dismissal of the Mass | 65 |
 | Lied | song | 45 |
 | Credo | chant of the Ordinary of the Mass | 19 |
 | Benedicamus | Benedicamus Domino, dismissal chant | 17 |
 | Requiescant |  | 4 |
-| (none) |  | 1 |
 | Humiliate vos |  | 1 |
 
 ## Where to start
@@ -140,7 +140,8 @@ A source description (`<source>.description.md`) has these parts: layout and fol
 
 ## Not generated
 
-- `ds.document_page`: 27 chant pages have no picture (the chant has no notes, or the drawing failed)
+- `ds.document_landing`: 4 printed IDs occur more than once (8 documents), so these documents have no permanent path and no page; first: Ma 289-140v-2, PaA 135-152a-23, Pad 1340-163-6a, Pad 1340-163-6b
+- `ds.document_page`: 7 chant pages have no picture (the chant has no notes, or the drawing failed)
 
 ## Integrity
 

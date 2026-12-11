@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_909-37v-6",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Factus est"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "(unlisted editor)"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "37v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "10"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Pent com"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Pent com 5 A 6 B (CT III)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 909-37v-6"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-3"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Pentecoste"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "37v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Communio-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "777a898f-2b33-4679-accc-d34f9be5a58b"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 909"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Dum essent"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "6"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "777a898f-2b33-4679-accc-d34f9be5a58b"
+    },
+    {
+      "@value": "Pa 909-37v-6"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_909"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 909-37v-6"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/777a898f-2b33-4679-accc-d34f9be5a58b"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-37v-6/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/777a898f-2b33-4679-accc-d34f9be5a58b"
+    }
+  ]
+}

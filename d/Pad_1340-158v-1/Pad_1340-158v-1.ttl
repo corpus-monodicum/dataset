@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_1340-158v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "158v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 47: 1A 1B 1C 2A 2B 2C 3A 3B 3C" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 1340-158v-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "158v" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "7b20ad2e-f920-46cb-b912-6f108ce4d864" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 1340" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "7b20ad2e-f920-46cb-b912-6f108ce4d864", "Pad 1340-158v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_1340> ;
+    dcterms:title "Pad 1340-158v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7b20ad2e-f920-46cb-b912-6f108ce4d864>, <https://corpus-monodicum.github.io/dataset/sources/Pad_1340/documents/Pad_1340-158v-1/index.html> ;
+    owl:sameAs <http://monodicum/7b20ad2e-f920-46cb-b912-6f108ce4d864> .

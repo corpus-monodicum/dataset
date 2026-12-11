@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Gr_807-167v-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Gr 807-18v-3" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "168" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/FestUndGattung> "Ioh ev intr" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Teilweise ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "Ioh ev intr 15 A 17 B 16 C 18 D E 19 F 20 A (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Gr 807-167v-8" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "167v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "9aee040c-623c-4d3e-9867-a6efd16eb9a1" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Gr 807" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quoniam dominus" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "9aee040c-623c-4d3e-9867-a6efd16eb9a1", "Gr 807-167v-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Gr_807> ;
+    dcterms:title "Gr 807-167v-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9aee040c-623c-4d3e-9867-a6efd16eb9a1>, <https://corpus-monodicum.github.io/dataset/sources/Gr_807/documents/Gr_807-167v-8/index.html> ;
+    owl:sameAs <http://monodicum/9aee040c-623c-4d3e-9867-a6efd16eb9a1> .

@@ -1,0 +1,129 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_1138-74v-3",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Sequenzen"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Andreas Pfisterer"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "75v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "3"
+    }
+  ],
+  "http://monodicum/Melodie_Standard": [
+    {
+      "@value": "Post partum"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 53, 98"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 1138-74v-3"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "74v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sequenz"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Textiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "504add77-e6a1-496a-8494-f52a56dfee42"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 1138"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Hac clara die"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "3"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "504add77-e6a1-496a-8494-f52a56dfee42"
+    },
+    {
+      "@value": "Pa 1138-74v-3"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_1138"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1138-74v-3"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/504add77-e6a1-496a-8494-f52a56dfee42"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_1138/documents/Pa_1138-74v-3/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/504add77-e6a1-496a-8494-f52a56dfee42"
+    }
+  ]
+}

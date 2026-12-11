@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Ma_19421-15-1",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Ordinariumsgesänge"
+    }
+  ],
+  "http://monodicum/Cantus_ID": [
+    {
+      "@value": "509501"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "David Hiley"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "15"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "15"
+    }
+  ],
+  "http://monodicum/Melodiennummer_Katalog": [
+    {
+      "@value": "Melnicki 48"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AH 47, 5"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Ma 19421-15-1"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "I-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "15"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Kyrie"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "tropiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "145dd78a-2763-4b3d-b845-33b7f1d7a44e"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Ma 19421"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Kyrie fons bonitatis"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "1"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "145dd78a-2763-4b3d-b845-33b7f1d7a44e"
+    },
+    {
+      "@value": "Ma 19421-15-1"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Ma_19421"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ma 19421-15-1"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/145dd78a-2763-4b3d-b845-33b7f1d7a44e"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Ma_19421/documents/Ma_19421-15-1/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/145dd78a-2763-4b3d-b845-33b7f1d7a44e"
+    }
+  ]
+}

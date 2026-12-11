@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mod_7-158-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Nunc scio" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "158v" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Nunc scio intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nunc scio intr 80 13 A 38 B 39 C 40 D E F (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mod 7-158-4" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "158" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "20ba764e-0d4c-430b-803a-78836ed2c825" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mod 7" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie Simon" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "20ba764e-0d4c-430b-803a-78836ed2c825", "Mod 7-158-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mod_7> ;
+    dcterms:title "Mod 7-158-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/20ba764e-0d4c-430b-803a-78836ed2c825>, <https://corpus-monodicum.github.io/dataset/sources/Mod_7/documents/Mod_7-158-4/index.html> ;
+    owl:sameAs <http://monodicum/20ba764e-0d4c-430b-803a-78836ed2c825> .

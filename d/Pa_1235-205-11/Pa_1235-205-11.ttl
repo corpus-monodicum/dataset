@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-205-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "205" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pa 1235-205-8S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/documentBibliographischerverweis> "CT III (Resurr intr B, S. 218)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-205-11" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "205" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "d61afc49-3908-41b4-aef5-cb48cae1a42e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia resurrexit dominus" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "Pa 1235-205-11", "d61afc49-3908-41b4-aef5-cb48cae1a42e" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-205-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d61afc49-3908-41b4-aef5-cb48cae1a42e>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-205-11/index.html> ;
+    owl:sameAs <http://monodicum/d61afc49-3908-41b4-aef5-cb48cae1a42e> .

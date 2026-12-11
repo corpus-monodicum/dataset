@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pre_2-10v-12",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/%C3%9Cberlieferungszustand": [
+    {
+      "@value": "Abschnitt im Inneren fehlt"
+    }
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "(In medio)"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Isabel Kraft"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "11"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "9"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Ioh ev intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Ioh ev intr 15 A 16 B 17 C 18 D 19 E 20 (CT I)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pre 2-10v-12"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Iohannes Evangelista"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "10v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "c49b1ca1-075d-4249-bd3b-f38b9d528a1b"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pre 2"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Quoniam dominus"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "12"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pre 2-10v-12"
+    },
+    {
+      "@value": "c49b1ca1-075d-4249-bd3b-f38b9d528a1b"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pre_2"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pre 2-10v-12"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/c49b1ca1-075d-4249-bd3b-f38b9d528a1b"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pre_2/documents/Pre_2-10v-12/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/c49b1ca1-075d-4249-bd3b-f38b9d528a1b"
+    }
+  ]
+}

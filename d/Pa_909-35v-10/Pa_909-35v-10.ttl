@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_909-35v-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Spiritus" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "37" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/FestUndGattung> "Pent intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Pent intr 43 A 61 C 62 A 20 B 21 C 22 D 27 E 41 F G 48 A 49 B 50 C 51 D 52 F 23 A 25 C 24 F H 63 A 34 C 35 D 26 A 15 B 16 C 17 D \"G\" (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 909-35v-10" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "35v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "cea2d75b-8778-4e29-abcd-bee6dffe6c68" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 909" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Inclita refulget" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "Pa 909-35v-10", "cea2d75b-8778-4e29-abcd-bee6dffe6c68" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_909> ;
+    dcterms:title "Pa 909-35v-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/cea2d75b-8778-4e29-abcd-bee6dffe6c68>, <https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-35v-10/index.html> ;
+    owl:sameAs <http://monodicum/cea2d75b-8778-4e29-abcd-bee6dffe6c68> .

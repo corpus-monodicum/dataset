@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Civ_41>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Museo Archeologico Nazionale" ;
+    <http://monodicum/sourceBibliotheksort> "Cividale" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. XLI" ;
+    <http://monodicum/sourceCantus_century> "14." ;
+    <http://monodicum/sourceCantus_siglum> "Civ 41" ;
+    <http://monodicum/sourceDatierung> "14. Jh 2. Hälfte" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Kathedrale Santa Maria Assunta" ;
+    <http://monodicum/sourceHerkunftsort> "Cividale del Friuli" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Civ 41" ;
+    <http://monodicum/sourceJahrhundert> "14." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Civ 41" ;
+    dcterms:identifier "Civ 41" ;
+    dcterms:title "Civ 41" ;
+    owl:sameAs <http://monodicum/Civ+41> .

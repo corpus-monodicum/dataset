@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-240-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1235-29-1-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "240v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Statuit intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Statuit intr 46 A 47 B 48 C 49 D 25 A 26 B 27 C 28 D 6 E 7 F 8 A 16 B 4 C 17 D (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-240-7" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Martinus" ;
+    <http://monodicum/documentFoliostart> "240" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "725148dc-1406-4e98-9291-aac7537c6b79" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Martinus meritis" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "725148dc-1406-4e98-9291-aac7537c6b79", "Pa 1235-240-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-240-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/725148dc-1406-4e98-9291-aac7537c6b79>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-240-7/index.html> ;
+    owl:sameAs <http://monodicum/725148dc-1406-4e98-9291-aac7537c6b79> .

@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ass_695-45-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "45" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 56" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ass 695-45-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "45" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "1aadbfbd-d09d-4cd0-90a2-fd796971cca7" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ass 695" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus … dominus deus" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "1aadbfbd-d09d-4cd0-90a2-fd796971cca7", "Ass 695-45-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ass_695> ;
+    dcterms:title "Ass 695-45-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1aadbfbd-d09d-4cd0-90a2-fd796971cca7>, <https://corpus-monodicum.github.io/dataset/sources/Ass_695/documents/Ass_695-45-6/index.html> ;
+    owl:sameAs <http://monodicum/1aadbfbd-d09d-4cd0-90a2-fd796971cca7> .

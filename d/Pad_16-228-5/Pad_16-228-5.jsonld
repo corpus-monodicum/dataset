@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pad_16-228-5",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Ecce advenit"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Michael Klaper"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "228v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "7"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Epiph intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Epiph intr 15 A 17 B 18 C D 64 A 40 A (CT I)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pad 16-228-5"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-4"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Epiphania"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "228"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "8f000b8a-d950-493c-aabf-277e40849659"
+    }
+  ],
+  "http://monodicum/documentKommentar": [
+    {
+      "@value": "olim 224"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pad 16"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Ecclesiae sponsus"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "5"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "8f000b8a-d950-493c-aabf-277e40849659"
+    },
+    {
+      "@value": "Pad 16-228-5"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pad_16"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pad 16-228-5"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/8f000b8a-d950-493c-aabf-277e40849659"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-228-5/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/8f000b8a-d950-493c-aabf-277e40849659"
+    }
+  ]
+}

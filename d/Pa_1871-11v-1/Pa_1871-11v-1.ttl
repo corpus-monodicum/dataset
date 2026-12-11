@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-11v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Diffusa)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "11v" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/documentBibliographischerverweis> "Diff 4 A 11 B C 9 D (CT IX)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-11v-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "11v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "82bb6d83-d61f-4980-bb4c-977a8fcae1cb" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Aurea Davitico" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "82bb6d83-d61f-4980-bb4c-977a8fcae1cb", "Pa 1871-11v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-11v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/82bb6d83-d61f-4980-bb4c-977a8fcae1cb>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-11v-1/index.html> ;
+    owl:sameAs <http://monodicum/82bb6d83-d61f-4980-bb4c-977a8fcae1cb> .

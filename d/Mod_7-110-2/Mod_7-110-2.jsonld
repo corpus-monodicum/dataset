@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Mod_7-110-2",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Michael Klaper"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "110"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "9"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Resurr com"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Resurr com 10 A 11 B 12 C D E (CT III)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Mod 7-110-2"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-4"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Pascha"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "110"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Communio-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "011dcd19-7c06-412c-b4eb-f3ce0b844b2f"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Mod 7"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Laus honor … regi nostro"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "2"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "011dcd19-7c06-412c-b4eb-f3ce0b844b2f"
+    },
+    {
+      "@value": "Mod 7-110-2"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Mod_7"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Mod 7-110-2"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/011dcd19-7c06-412c-b4eb-f3ce0b844b2f"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Mod_7/documents/Mod_7-110-2/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/011dcd19-7c06-412c-b4eb-f3ce0b844b2f"
+    }
+  ]
+}

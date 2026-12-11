@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-56-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "56" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ei 366-55-4S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-56-3" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "56" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "b189e746-19ef-47e0-9d9f-45f3a0651fba" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ad monumentum venimus" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "Ei 366-56-3", "b189e746-19ef-47e0-9d9f-45f3a0651fba" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-56-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b189e746-19ef-47e0-9d9f-45f3a0651fba>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-56-3/index.html> ;
+    owl:sameAs <http://monodicum/b189e746-19ef-47e0-9d9f-45f3a0651fba> .

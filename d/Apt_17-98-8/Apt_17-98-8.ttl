@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-98-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Reges Tharsis)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "99" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Epiph off" ;
+    <http://monodicum/documentBibliographischerverweis> "Epiph off 29 A (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-98-8" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "98" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "def1520a-f7a3-4573-9981-6d018a61efe9" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Regi Christo" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "Apt 17-98-8", "def1520a-f7a3-4573-9981-6d018a61efe9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-98-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/def1520a-f7a3-4573-9981-6d018a61efe9>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-98-8/index.html> ;
+    owl:sameAs <http://monodicum/def1520a-f7a3-4573-9981-6d018a61efe9> .

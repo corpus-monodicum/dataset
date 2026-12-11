@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/NY_905>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "The Morgan Library & Museum" ;
+    <http://monodicum/sourceBibliotheksort> "New York" ;
+    <http://monodicum/sourceBibliothekssignatur> "M. 905 (\"Gänsebuch\")" ;
+    <http://monodicum/sourceCantus_century> "16." ;
+    <http://monodicum/sourceCantus_siglum> "NY 905" ;
+    <http://monodicum/sourceDatierung> "16. Jh (1507 Band I, 1510 Band II)" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Sankt Lorenz" ;
+    <http://monodicum/sourceHerkunftsort> "Nürnberg" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "NY 905" ;
+    <http://monodicum/sourceJahrhundert> "16." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "NY 905" ;
+    <http://monodicum/sourceQuellentyp> "Graduale mit Tropen und Sequenzen, Kyriale mit Tropen (zwei Bände)" ;
+    dcterms:identifier "NY 905" ;
+    dcterms:title "NY 905" ;
+    owl:sameAs <http://monodicum/NY+905> .

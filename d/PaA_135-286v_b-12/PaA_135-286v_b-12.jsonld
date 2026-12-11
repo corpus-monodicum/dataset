@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/PaA_135-286v_b-12",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Ordinariumsgesänge"
+    }
+  ],
+  "http://monodicum/Cantus_ID": [
+    {
+      "@value": "509504"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "(unlisted editor)"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "287a"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "11"
+    }
+  ],
+  "http://monodicum/Melodiennummer_Katalog": [
+    {
+      "@value": "Thannabaur 49"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "CT VII, 20"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "PaA 135-286v b-12"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "286v b"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Sanctus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "tropiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "e53e3f6d-6a7a-48da-85d2-16733ca7d0e9"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "PaA 135"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Consolator peccatoris"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "12"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "PaA 135-286v b-12"
+    },
+    {
+      "@value": "e53e3f6d-6a7a-48da-85d2-16733ca7d0e9"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/PaA_135"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "PaA 135-286v b-12"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/e53e3f6d-6a7a-48da-85d2-16733ca7d0e9"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/PaA_135/documents/PaA_135-286v_b-12/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/e53e3f6d-6a7a-48da-85d2-16733ca7d0e9"
+    }
+  ]
+}

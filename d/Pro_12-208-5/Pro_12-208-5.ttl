@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-208-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pro 12 207v-10-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "208" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/FestUndGattung> "Gaudeamus intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Gaudeamus intr 33 34 A 35 B (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-208-5" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Omnes sancti" ;
+    <http://monodicum/documentFoliostart> "208" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "11a13526-61ab-48e3-989b-d7c0dcda4446" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie mundo festivus ... omnium sanctorum" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "11a13526-61ab-48e3-989b-d7c0dcda4446", "Pro 12-208-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-208-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/11a13526-61ab-48e3-989b-d7c0dcda4446>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-208-5/index.html> ;
+    owl:sameAs <http://monodicum/11a13526-61ab-48e3-989b-d7c0dcda4446> .

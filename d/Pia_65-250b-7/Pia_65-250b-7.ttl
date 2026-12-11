@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pia_65-250b-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Terribilis" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "250b" ;
+    <http://monodicum/Endzeile> "19" ;
+    <http://monodicum/FestUndGattung> "Ded intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ded intr 127 A 128 B 129 C D A E A (CT VIII)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pia 65-250b-7" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "250b" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "b5d255a7-261e-48cf-8249-f94dc14466fd" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pia 65" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie fratres haec aula" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Pia 65-250b-7", "b5d255a7-261e-48cf-8249-f94dc14466fd" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pia_65> ;
+    dcterms:title "Pia 65-250b-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b5d255a7-261e-48cf-8249-f94dc14466fd>, <https://corpus-monodicum.github.io/dataset/sources/Pia_65/documents/Pia_65-250b-7/index.html> ;
+    owl:sameAs <http://monodicum/b5d255a7-261e-48cf-8249-f94dc14466fd> .

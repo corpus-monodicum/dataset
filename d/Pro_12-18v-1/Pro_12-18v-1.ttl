@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-18v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "18v" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 11" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-18v-1" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "18v" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Communio" ;
+    <http://monodicum/documentId> "3b1944b3-485c-4ac2-93ee-786b62425293" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Viderunt omnes" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "3b1944b3-485c-4ac2-93ee-786b62425293", "Pro 12-18v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-18v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/3b1944b3-485c-4ac2-93ee-786b62425293>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-18v-1/index.html> ;
+    owl:sameAs <http://monodicum/3b1944b3-485c-4ac2-93ee-786b62425293> .

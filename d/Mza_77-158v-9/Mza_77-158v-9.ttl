@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mza_77-158v-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Nunc scio" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "159" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "Nunc scio vere intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nunc scio vere intr 80 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mza 77-158v-9" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "158v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "148cd0b7-348d-4910-a8e8-9f217bf7bb3c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mza 77" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Beatissimus Petrus" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "148cd0b7-348d-4910-a8e8-9f217bf7bb3c", "Mza 77-158v-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mza_77> ;
+    dcterms:title "Mza 77-158v-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/148cd0b7-348d-4910-a8e8-9f217bf7bb3c>, <https://corpus-monodicum.github.io/dataset/sources/Mza_77/documents/Mza_77-158v-9/index.html> ;
+    owl:sameAs <http://monodicum/148cd0b7-348d-4910-a8e8-9f217bf7bb3c> .

@@ -1,0 +1,92 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Lo_2615",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "British Library"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "London"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Ms. Egerton 2615"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "13."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Lo 2615"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "13. Jh (1227–1234)"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Kathedrale Saint-Pierre"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Beauvais"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen französischer Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Lo 2615"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "13."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Lo 2615"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Lo 2615"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Lo 2615"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Lo+2615"
+    }
+  ]
+}

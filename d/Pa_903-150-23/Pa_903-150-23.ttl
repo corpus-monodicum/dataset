@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-150-23>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Ecce advenit)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "150v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/FestUndGattung> "Epiph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Epiph intr 79 A 89 B 81 C 82 E F [mel II B var1] 63 A 64 C 65 D [mel II E] G 72 A 74 C 75 D (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-150-23" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "150" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "14cdf308-d0ee-4511-a434-ddc2b5a0c93b" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Haec est praeclara dies" ;
+    <http://monodicum/documentZeilenstart> "23" ;
+    dcterms:identifier "14cdf308-d0ee-4511-a434-ddc2b5a0c93b", "Pa 903-150-23" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-150-23" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/14cdf308-d0ee-4511-a434-ddc2b5a0c93b>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-150-23/index.html> ;
+    owl:sameAs <http://monodicum/14cdf308-d0ee-4511-a434-ddc2b5a0c93b> .

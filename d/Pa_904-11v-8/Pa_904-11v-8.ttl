@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_904-11v-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Endseite> "11v" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pa 904-10v-9S" ;
+    <http://monodicum/SpielName> "Christmas play" ;
+    <http://monodicum/documentDokumenten_id> "Pa 904-11v-8" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "11v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Te deum" ;
+    <http://monodicum/documentId> "20b82cd5-3490-4111-9ef4-ef62c7671e78" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 904" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Te deum laudamus*" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "20b82cd5-3490-4111-9ef4-ef62c7671e78", "Pa 904-11v-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_904> ;
+    dcterms:title "Pa 904-11v-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/20b82cd5-3490-4111-9ef4-ef62c7671e78>, <https://corpus-monodicum.github.io/dataset/sources/Pa_904/documents/Pa_904-11v-8/index.html> ;
+    owl:sameAs <http://monodicum/20b82cd5-3490-4111-9ef4-ef62c7671e78> .

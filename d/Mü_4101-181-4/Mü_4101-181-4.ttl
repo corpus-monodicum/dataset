@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/M%C3%BC_4101-181-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "181" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 177" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mü 4101-181-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "181" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "b4ce507e-cb46-4745-8305-4edb6af1b521" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mü 4101" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus ... dominus deus" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "Mü 4101-181-4", "b4ce507e-cb46-4745-8305-4edb6af1b521" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/M%C3%BC_4101> ;
+    dcterms:title "Mü 4101-181-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b4ce507e-cb46-4745-8305-4edb6af1b521>, <https://corpus-monodicum.github.io/dataset/sources/M%C3%BC_4101/documents/M%C3%BC_4101-181-4/index.html> ;
+    owl:sameAs <http://monodicum/b4ce507e-cb46-4745-8305-4edb6af1b521> .

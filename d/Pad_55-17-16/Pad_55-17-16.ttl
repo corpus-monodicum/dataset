@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_55-17-16>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "17v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pad 55-12v-4S" ;
+    <http://monodicum/SpielName> "Presentation of Jesus" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 55-17-16" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFeier> "Prozession" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "17" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "348dcb54-c0bd-421b-8471-dac72310a8f5" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 55" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Suscipiens Symeon" ;
+    <http://monodicum/documentZeilenstart> "16" ;
+    dcterms:identifier "348dcb54-c0bd-421b-8471-dac72310a8f5", "Pad 55-17-16" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_55> ;
+    dcterms:title "Pad 55-17-16" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/348dcb54-c0bd-421b-8471-dac72310a8f5>, <https://corpus-monodicum.github.io/dataset/sources/Pad_55/documents/Pad_55-17-16/index.html> ;
+    owl:sameAs <http://monodicum/348dcb54-c0bd-421b-8471-dac72310a8f5> .

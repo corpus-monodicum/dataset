@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-23v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "23v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 29" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-23v-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Octava Agnetis" ;
+    <http://monodicum/documentFoliostart> "23v" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Offertorium" ;
+    <http://monodicum/documentId> "ed0bf222-6906-406a-8fe3-7e5fbcf00422" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Diffusa est gratia" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 903-23v-1", "ed0bf222-6906-406a-8fe3-7e5fbcf00422" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-23v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ed0bf222-6906-406a-8fe3-7e5fbcf00422>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-23v-1/index.html> ;
+    owl:sameAs <http://monodicum/ed0bf222-6906-406a-8fe3-7e5fbcf00422> .

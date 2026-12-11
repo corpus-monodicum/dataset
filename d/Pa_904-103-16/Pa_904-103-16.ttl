@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_904-103-16>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "103" ;
+    <http://monodicum/Endzeile> "17" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pa 904-102v-14S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 4883" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 904-103-16" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Prozession" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "103" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "5ac8e4bb-44b3-4fe5-aaf7-fc90809391e6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 904" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Si diligeretis me" ;
+    <http://monodicum/documentZeilenstart> "16" ;
+    dcterms:identifier "5ac8e4bb-44b3-4fe5-aaf7-fc90809391e6", "Pa 904-103-16" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_904> ;
+    dcterms:title "Pa 904-103-16" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/5ac8e4bb-44b3-4fe5-aaf7-fc90809391e6>, <https://corpus-monodicum.github.io/dataset/sources/Pa_904/documents/Pa_904-103-16/index.html> ;
+    owl:sameAs <http://monodicum/5ac8e4bb-44b3-4fe5-aaf7-fc90809391e6> .

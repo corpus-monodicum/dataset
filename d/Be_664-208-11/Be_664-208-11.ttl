@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Be_664-208-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "208v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 23" ;
+    <http://monodicum/documentBibliographischerverweis> "CT XII, 94: 1 2 3 4 5 6" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Be 664-208-11" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "208" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "eb305762-f514-4555-8895-b0ebacfe0373" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Be 664" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Spiritus et alme" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "Be 664-208-11", "eb305762-f514-4555-8895-b0ebacfe0373" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Be_664> ;
+    dcterms:title "Be 664-208-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/eb305762-f514-4555-8895-b0ebacfe0373>, <https://corpus-monodicum.github.io/dataset/sources/Be_664/documents/Be_664-208-11/index.html> ;
+    owl:sameAs <http://monodicum/eb305762-f514-4555-8895-b0ebacfe0373> .

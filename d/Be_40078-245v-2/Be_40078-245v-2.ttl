@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Be_40078-245v-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Be 40078-20-6" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "246" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Steph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph intr 16 A 17 B 18 C 19 D 20 E F 21 G A (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Be 40078-245v-2" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "245v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "4d07c6be-aa8e-49d9-aa07-62113d8da5a5" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Be 40078" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Domine Iesu Christe" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "4d07c6be-aa8e-49d9-aa07-62113d8da5a5", "Be 40078-245v-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Be_40078> ;
+    dcterms:title "Be 40078-245v-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4d07c6be-aa8e-49d9-aa07-62113d8da5a5>, <https://corpus-monodicum.github.io/dataset/sources/Be_40078/documents/Be_40078-245v-2/index.html> ;
+    owl:sameAs <http://monodicum/4d07c6be-aa8e-49d9-aa07-62113d8da5a5> .

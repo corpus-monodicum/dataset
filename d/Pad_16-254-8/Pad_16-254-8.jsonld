@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pad_16-254-8",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Confessio"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Michael Klaper"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "254v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "1"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Confessio intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Confessio intr 16 A 17 B (CT X)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pad 16-254-8"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-4"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Laurentius"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "254"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "0600483d-fb7b-4132-9ab7-988f844aa228"
+    }
+  ],
+  "http://monodicum/documentKommentar": [
+    {
+      "@value": "olim 250"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pad 16"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Vox domino"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "8"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "0600483d-fb7b-4132-9ab7-988f844aa228"
+    },
+    {
+      "@value": "Pad 16-254-8"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pad_16"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pad 16-254-8"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/0600483d-fb7b-4132-9ab7-988f844aa228"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-254-8/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/0600483d-fb7b-4132-9ab7-988f844aa228"
+    }
+  ]
+}

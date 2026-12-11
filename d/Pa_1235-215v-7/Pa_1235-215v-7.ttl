@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-215v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1235-88v-1-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "216" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Ascens intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ascens intr 25 A 19 B 20 C D A E 22 A 23 B 24 C (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-215v-7" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Ascensio domini" ;
+    <http://monodicum/documentFoliostart> "215v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "d90dd00b-d263-467a-8e7a-26456385d782" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem creditis super astra" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Pa 1235-215v-7", "d90dd00b-d263-467a-8e7a-26456385d782" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-215v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d90dd00b-d263-467a-8e7a-26456385d782>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-215v-7/index.html> ;
+    owl:sameAs <http://monodicum/d90dd00b-d263-467a-8e7a-26456385d782> .

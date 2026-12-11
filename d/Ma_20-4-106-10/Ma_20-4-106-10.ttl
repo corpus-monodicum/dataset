@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_20-4-106-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "106" ;
+    <http://monodicum/Endzeile> "13" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ma 20-4-105v-3S" ;
+    <http://monodicum/SpielName> "Journey to Emmaus" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 3690" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 20-4-106-10" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Vesper" ;
+    <http://monodicum/documentFesttag> "Pascha; Feria II post Pascha" ;
+    <http://monodicum/documentFoliostart> "106" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "4e987ef5-c0e9-4820-b518-9b8bc3c5402b" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 20-4" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Mane nobiscum" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "4e987ef5-c0e9-4820-b518-9b8bc3c5402b", "Ma 20-4-106-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_20-4> ;
+    dcterms:title "Ma 20-4-106-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4e987ef5-c0e9-4820-b518-9b8bc3c5402b>, <https://corpus-monodicum.github.io/dataset/sources/Ma_20-4/documents/Ma_20-4-106-10/index.html> ;
+    owl:sameAs <http://monodicum/4e987ef5-c0e9-4820-b518-9b8bc3c5402b> .

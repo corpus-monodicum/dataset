@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-263-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "265" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodie_Standard> "Fulgens praeclara" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 35" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-263-7" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "263" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "e5e38f7e-e976-4e6d-962b-1578292c7651" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Fulgens praeclara" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Pro 12-263-7", "e5e38f7e-e976-4e6d-962b-1578292c7651" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-263-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e5e38f7e-e976-4e6d-962b-1578292c7651>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-263-7/index.html> ;
+    owl:sameAs <http://monodicum/e5e38f7e-e976-4e6d-962b-1578292c7651> .

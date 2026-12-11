@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/PaSG_117-24v-10a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "24v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Referenz_auf_Spiel> "PaSG 117-24v-10-aS" ;
+    <http://monodicum/SpielName> "Christmas play" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "PaSG 117-24v-10a" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFeier> "1. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "24v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Versikel" ;
+    <http://monodicum/documentId> "4a248240-be4c-4f4e-bf3c-7fb037609cfa" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "PaSG 117" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Deus in adiutorium meum*" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "4a248240-be4c-4f4e-bf3c-7fb037609cfa", "PaSG 117-24v-10a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/PaSG_117> ;
+    dcterms:title "PaSG 117-24v-10a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4a248240-be4c-4f4e-bf3c-7fb037609cfa>, <https://corpus-monodicum.github.io/dataset/sources/PaSG_117/documents/PaSG_117-24v-10a/index.html> ;
+    owl:sameAs <http://monodicum/4a248240-be4c-4f4e-bf3c-7fb037609cfa> .

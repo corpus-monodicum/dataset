@@ -1,0 +1,28 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_289-126v-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Lieder" ;
+    <http://monodicum/Editor> "Konstantin Voigt" ;
+    <http://monodicum/Endseite> "126v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 289-126v-3" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "126v" ;
+    <http://monodicum/documentGattung1> "Lied" ;
+    <http://monodicum/documentGattung2> "Benedicamus" ;
+    <http://monodicum/documentId> "4fa41167-e3ca-4f8a-a30b-f69e5fb8a38d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 289" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Verbum patris hodie" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "4fa41167-e3ca-4f8a-a30b-f69e5fb8a38d", "Ma 289-126v-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_289> ;
+    dcterms:title "Ma 289-126v-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4fa41167-e3ca-4f8a-a30b-f69e5fb8a38d>, <https://corpus-monodicum.github.io/dataset/sources/Ma_289/documents/Ma_289-126v-3/index.html> ;
+    owl:sameAs <http://monodicum/4fa41167-e3ca-4f8a-a30b-f69e5fb8a38d> .

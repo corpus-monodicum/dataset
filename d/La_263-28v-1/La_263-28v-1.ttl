@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-28v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "28v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 142" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 47, 13" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-28v-1" ;
+    <http://monodicum/documentDruckausgabe> "I-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "28v" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "076cecad-ba03-4c66-ab8c-733e242d2bbc" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie deus sempiterne" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "076cecad-ba03-4c66-ab8c-733e242d2bbc", "La 263-28v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-28v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/076cecad-ba03-4c66-ab8c-733e242d2bbc>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-28v-1/index.html> ;
+    owl:sameAs <http://monodicum/076cecad-ba03-4c66-ab8c-733e242d2bbc> .

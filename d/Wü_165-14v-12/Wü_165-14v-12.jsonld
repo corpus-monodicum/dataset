@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/W%C3%BC_165-14v-12",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Anima nostra"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Isabel Kraft"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "15"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "2"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Innoc off"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Innoc off 1 (CT I)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Wü 165-14v-12"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Innocentes"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "14v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Offertorium-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "23bc6db9-7fba-4e50-a823-c75a68f7a322"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Wü 165"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Gaudeamus laetantes"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "12"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "23bc6db9-7fba-4e50-a823-c75a68f7a322"
+    },
+    {
+      "@value": "Wü 165-14v-12"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/W%C3%BC_165"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Wü 165-14v-12"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/23bc6db9-7fba-4e50-a823-c75a68f7a322"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/W%C3%BC_165/documents/W%C3%BC_165-14v-12/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/23bc6db9-7fba-4e50-a823-c75a68f7a322"
+    }
+  ]
+}

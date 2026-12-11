@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Gr_807-167-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Gr 807-15v-7" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "167v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Steph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph intr 16 A 17 B 18 C 19 D 20 E F 6 G 21 A (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Gr 807-167-9" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "167" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "07dead31-3450-49f8-896b-5088c8ee1c4d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Gr 807" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Domine Iesu Christe" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "07dead31-3450-49f8-896b-5088c8ee1c4d", "Gr 807-167-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Gr_807> ;
+    dcterms:title "Gr 807-167-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/07dead31-3450-49f8-896b-5088c8ee1c4d>, <https://corpus-monodicum.github.io/dataset/sources/Gr_807/documents/Gr_807-167-9/index.html> ;
+    owl:sameAs <http://monodicum/07dead31-3450-49f8-896b-5088c8ee1c4d> .

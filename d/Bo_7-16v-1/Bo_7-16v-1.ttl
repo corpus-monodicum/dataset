@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Bo_7-16v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "16v" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 87: 1" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Bo 7-16v-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "16v" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "69b705c6-1ef9-4df4-9e6e-0b26accab9b8" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Bo 7" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agnus dei" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "69b705c6-1ef9-4df4-9e6e-0b26accab9b8", "Bo 7-16v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Bo_7> ;
+    dcterms:title "Bo 7-16v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/69b705c6-1ef9-4df4-9e6e-0b26accab9b8>, <https://corpus-monodicum.github.io/dataset/sources/Bo_7/documents/Bo_7-16v-1/index.html> ;
+    owl:sameAs <http://monodicum/69b705c6-1ef9-4df4-9e6e-0b26accab9b8> .

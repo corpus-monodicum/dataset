@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_904-14-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "14" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pa 904-13v-10S" ;
+    <http://monodicum/SpielName> "Christmas play" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 2498" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 904-14-10" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Laudes" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "14" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "f8bf78ac-b3be-4651-b03e-3cc4e8babaec" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 904" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce completa sunt" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "Pa 904-14-10", "f8bf78ac-b3be-4651-b03e-3cc4e8babaec" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_904> ;
+    dcterms:title "Pa 904-14-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f8bf78ac-b3be-4651-b03e-3cc4e8babaec>, <https://corpus-monodicum.github.io/dataset/sources/Pa_904/documents/Pa_904-14-10/index.html> ;
+    owl:sameAs <http://monodicum/f8bf78ac-b3be-4651-b03e-3cc4e8babaec> .

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-20v-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Etenim)" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "21" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "Steph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph intr 90 A 30 B 45 C 32 D (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-20v-10" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "20v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "26ff9165-99e8-4d47-8530-ca05ff6154df" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Servieram" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "26ff9165-99e8-4d47-8530-ca05ff6154df", "Ben 34-20v-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-20v-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/26ff9165-99e8-4d47-8530-ca05ff6154df>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-20v-10/index.html> ;
+    owl:sameAs <http://monodicum/26ff9165-99e8-4d47-8530-ca05ff6154df> .

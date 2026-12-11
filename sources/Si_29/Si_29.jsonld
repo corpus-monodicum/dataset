@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Si_29",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Archives du Chapitre"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Sion (Sitten)"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Ms. 29"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "13."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Si 29"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "13. Jh 2. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Basilique de Valère (Valeria)"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Sion (Sitten)"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen französischer Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Si 29"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "13."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Si 29"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Graduale mit Tropus, Kyriale mit Tropen, Sequentiar"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Si 29"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Si 29"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Si+29"
+    }
+  ]
+}

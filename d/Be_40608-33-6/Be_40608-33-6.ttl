@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Be_40608-33-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "33" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 18" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Be 40608-33-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "33" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "3ce20e0f-a7d9-40cd-bc11-5133377c14f1" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Be 40608" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce advenit" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "3ce20e0f-a7d9-40cd-bc11-5133377c14f1", "Be 40608-33-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Be_40608> ;
+    dcterms:title "Be 40608-33-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/3ce20e0f-a7d9-40cd-bc11-5133377c14f1>, <https://corpus-monodicum.github.io/dataset/sources/Be_40608/documents/Be_40608-33-6/index.html> ;
+    owl:sameAs <http://monodicum/3ce20e0f-a7d9-40cd-bc11-5133377c14f1> .

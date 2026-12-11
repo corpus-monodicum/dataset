@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Mza_11-114v-5",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Michael Klaper"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "114v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "8"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AMS 122"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Mza 11-114v-5"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-4"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Petrus et Paulus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "114v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Antiphon"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "b4f7fe8d-56e3-473d-b9eb-9ec7df4f1684"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Mza 11"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Nunc scio vere"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "5"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Mza 11-114v-5"
+    },
+    {
+      "@value": "b4f7fe8d-56e3-473d-b9eb-9ec7df4f1684"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Mza_11"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Mza 11-114v-5"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/b4f7fe8d-56e3-473d-b9eb-9ec7df4f1684"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Mza_11/documents/Mza_11-114v-5/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/b4f7fe8d-56e3-473d-b9eb-9ec7df4f1684"
+    }
+  ]
+}

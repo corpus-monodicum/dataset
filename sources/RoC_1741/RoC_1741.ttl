@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/RoC_1741>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Casanatense" ;
+    <http://monodicum/sourceBibliotheksort> "Rom" ;
+    <http://monodicum/sourceBibliothekssignatur> "1741" ;
+    <http://monodicum/sourceCantus_century> "11." ;
+    <http://monodicum/sourceCantus_siglum> "RoC 1741" ;
+    <http://monodicum/sourceDatierung> "11. Jh Ende" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Abtei S. Silvestro" ;
+    <http://monodicum/sourceHerkunftsort> "Nonantola" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "RoC 1741" ;
+    <http://monodicum/sourceJahrhundert> "11." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "RoC 1741" ;
+    <http://monodicum/sourceQuellentyp> "Tropar" ;
+    dcterms:identifier "RoC 1741" ;
+    dcterms:title "RoC 1741" ;
+    owl:sameAs <http://monodicum/RoC+1741> .

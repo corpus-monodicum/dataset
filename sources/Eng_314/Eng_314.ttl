@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Eng_314>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Stiftsbibliothek" ;
+    <http://monodicum/sourceBibliotheksort> "Engelberg" ;
+    <http://monodicum/sourceBibliothekssignatur> "Cod. 314" ;
+    <http://monodicum/sourceCantus_century> "14., 15." ;
+    <http://monodicum/sourceCantus_siglum> "Eng 314" ;
+    <http://monodicum/sourceDatierung> "14. Jh – 15. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Engelberg" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Eng 314" ;
+    <http://monodicum/sourceJahrhundert> "14., 15." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Eng 314" ;
+    <http://monodicum/sourceQuellentyp> "Sammlung lateinischer liturgischer und deutscher Gesänge" ;
+    dcterms:identifier "Eng 314" ;
+    dcterms:title "Eng 314" ;
+    owl:sameAs <http://monodicum/Eng+314> .

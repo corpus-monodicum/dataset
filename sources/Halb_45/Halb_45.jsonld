@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Halb_45",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Domschatz"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Halberstadt"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Inv.-Nr. 45"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "13., 14."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Halb 45"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "13. Jh 1. Hälfte, 14. Jh 1. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Dom"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Halberstadt"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Halb 45"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "13., 14."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Halb 45"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Cantatorium mit Tropen, Sequenzen"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Halb 45"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Halb 45"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Halb+45"
+    }
+  ]
+}

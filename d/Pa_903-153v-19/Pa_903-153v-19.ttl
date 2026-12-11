@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-153v-19>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Aqua sapientiae)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "153v" ;
+    <http://monodicum/Endzeile> "25" ;
+    <http://monodicum/FestUndGattung> "Fer III intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Fer III intr 7 A 8 B 9 C D E (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-153v-19" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Feria III post Pascha" ;
+    <http://monodicum/documentFoliostart> "153v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "e60b4525-0574-4aed-8a7c-5fd5b9fe6851" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Discipulis dominus" ;
+    <http://monodicum/documentZeilenstart> "19" ;
+    dcterms:identifier "Pa 903-153v-19", "e60b4525-0574-4aed-8a7c-5fd5b9fe6851" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-153v-19" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e60b4525-0574-4aed-8a7c-5fd5b9fe6851>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-153v-19/index.html> ;
+    owl:sameAs <http://monodicum/e60b4525-0574-4aed-8a7c-5fd5b9fe6851> .

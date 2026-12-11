@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-50v-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "51" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 36" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 47, 34: 1A 1B 1C 2A 2B 2C 3A 3B 3C" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-50v-11" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "50v" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "6081eb95-1b61-4cca-b656-8cc0aecb80f4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Princeps astrigeram" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "6081eb95-1b61-4cca-b656-8cc0aecb80f4", "Pa 1871-50v-11" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-50v-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6081eb95-1b61-4cca-b656-8cc0aecb80f4>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-50v-11/index.html> ;
+    owl:sameAs <http://monodicum/6081eb95-1b61-4cca-b656-8cc0aecb80f4> .

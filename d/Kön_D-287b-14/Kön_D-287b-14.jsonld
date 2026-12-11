@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/K%C3%B6n_D-287b-14",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "Kön D-25-a-12"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Isabel Kraft"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "287v-a"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "14"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Ioh ev intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Ioh ev intr 15 A 16 B 17 C 18 D E 19 F 20 A (CT I)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Kön D-287b-14"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Iohannes Evangelista"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "287b"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "c8a7007e-2f8b-4028-a138-092d283e10ca"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Kön D"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Quoniam dominus"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "14"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Kön D-287b-14"
+    },
+    {
+      "@value": "c8a7007e-2f8b-4028-a138-092d283e10ca"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/K%C3%B6n_D"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Kön D-287b-14"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/c8a7007e-2f8b-4028-a138-092d283e10ca"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/K%C3%B6n_D/documents/K%C3%B6n_D-287b-14/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/c8a7007e-2f8b-4028-a138-092d283e10ca"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/To_18-135v-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Abschnitt im Inneren fehlt" ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "To 18-135v-7-" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "135v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/FestUndGattung> "Gaudeamus intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Gaudeamus intr 33 34 (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "To 18-135v-11" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Omnes sancti" ;
+    <http://monodicum/documentFoliostart> "135v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "1ad923fd-b546-4e57-a73d-727d010ba648" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "To 18" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie mundo festivus ... omnium sanctorum" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "1ad923fd-b546-4e57-a73d-727d010ba648", "To 18-135v-11" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/To_18> ;
+    dcterms:title "To 18-135v-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1ad923fd-b546-4e57-a73d-727d010ba648>, <https://corpus-monodicum.github.io/dataset/sources/To_18/documents/To_18-135v-11/index.html> ;
+    owl:sameAs <http://monodicum/1ad923fd-b546-4e57-a73d-727d010ba648> .

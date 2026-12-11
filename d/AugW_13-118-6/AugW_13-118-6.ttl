@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/AugW_13-118-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "118" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 18: 1A 2A 3A" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "AugW 13-118-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "118" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "20eaedf2-d71e-4d5c-8907-9056aa7ce1ad" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "AugW 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "20eaedf2-d71e-4d5c-8907-9056aa7ce1ad", "AugW 13-118-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/AugW_13> ;
+    dcterms:title "AugW 13-118-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/20eaedf2-d71e-4d5c-8907-9056aa7ce1ad>, <https://corpus-monodicum.github.io/dataset/sources/AugW_13/documents/AugW_13-118-6/index.html> ;
+    owl:sameAs <http://monodicum/20eaedf2-d71e-4d5c-8907-9056aa7ce1ad> .

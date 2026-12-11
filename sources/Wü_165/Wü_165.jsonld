@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/W%C3%BC_165",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Universitätsbibliothek"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Würzburg"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "M. p. th. f. 165"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "14."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Wü 165"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "14. Jh 2. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Stift Haug"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Würzburg"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Wü 165"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "14."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Wü 165"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Graduale mit Tropen, Kyriale mit Tropen, Sequentiar"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Wü 165"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Wü 165"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Wü+165"
+    }
+  ]
+}

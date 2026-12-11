@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-168-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Benedicite)" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "168" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/FestUndGattung> "Benedicite dominum intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Benedicite dominum intr 60 A 61 B 62 C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-168-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Inventio Michaelis" ;
+    <http://monodicum/documentFoliostart> "168" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "7fb97210-1e79-4aaa-b3c3-d40368e7aaca" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Qui patris in caelo" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "7fb97210-1e79-4aaa-b3c3-d40368e7aaca", "Ben 34-168-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-168-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7fb97210-1e79-4aaa-b3c3-d40368e7aaca>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-168-1/index.html> ;
+    owl:sameAs <http://monodicum/7fb97210-1e79-4aaa-b3c3-d40368e7aaca> .

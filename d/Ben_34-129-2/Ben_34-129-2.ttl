@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-129-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "129" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 81" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-129-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Feria II post Pascha" ;
+    <http://monodicum/documentFoliostart> "129" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "586104da-28f8-4e71-9fb5-106aa5f4ee69" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Introduxit" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "586104da-28f8-4e71-9fb5-106aa5f4ee69", "Ben 34-129-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-129-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/586104da-28f8-4e71-9fb5-106aa5f4ee69>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-129-2/index.html> ;
+    owl:sameAs <http://monodicum/586104da-28f8-4e71-9fb5-106aa5f4ee69> .

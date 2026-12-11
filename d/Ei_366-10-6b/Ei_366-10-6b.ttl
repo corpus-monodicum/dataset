@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-10-6b>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Abschnitt im Inneren fehlt; Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "10b" ;
+    <http://monodicum/Endzeile> "16" ;
+    <http://monodicum/Melodie_Standard> "Hodie Maria virgo" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 107" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-10-6b" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Assumptio Mariae" ;
+    <http://monodicum/documentFoliostart> "10" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "df5f1d74-436c-4022-8eab-a23e15034f1c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Aurea virga primae" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Ei 366-10-6b", "df5f1d74-436c-4022-8eab-a23e15034f1c" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-10-6b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/df5f1d74-436c-4022-8eab-a23e15034f1c>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-10-6b/index.html> ;
+    owl:sameAs <http://monodicum/df5f1d74-436c-4022-8eab-a23e15034f1c> .

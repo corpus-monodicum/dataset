@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/K%C3%B6n_D",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Katholische Pfarrei Sankt Remigius"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Königswinter"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "ohne Signatur (\"Drachenfels-Missale\")"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "13., 15."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Kön D"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "13. Jh 1. Hälfte (und 15. Jh)"
+    }
+  ],
+  "http://monodicum/sourceFoliooffset": [
+    {
+      "@value": "pageNr+1"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Stift Sankt Cassius"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Kölner Raum, möglicherweise Bonn"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Kön D"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "13., 15."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Kön D"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Missale, Tropar (Fragment), Kyriale, Sequentiar"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Kön D"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Kön D"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Kön+D"
+    }
+  ]
+}

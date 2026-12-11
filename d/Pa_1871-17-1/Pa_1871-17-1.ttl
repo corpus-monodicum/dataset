@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-17-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Introduxit)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "17v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/FestUndGattung> "Fer II intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Fer II intr 18^1 A 1 A 2 B 3 C D 26 A 27 B 28 C 23 A 24 B 25 C (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-17-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Feria II post Pascha" ;
+    <http://monodicum/documentFoliostart> "17" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "eaeae515-1d06-462e-a4ee-afc1b225ccc8" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Haec est nimis ... festa" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 1871-17-1", "eaeae515-1d06-462e-a4ee-afc1b225ccc8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-17-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/eaeae515-1d06-462e-a4ee-afc1b225ccc8>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-17-1/index.html> ;
+    owl:sameAs <http://monodicum/eaeae515-1d06-462e-a4ee-afc1b225ccc8> .

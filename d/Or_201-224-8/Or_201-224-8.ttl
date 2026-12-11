@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Or_201-224-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Endseite> "224" ;
+    <http://monodicum/Endzeile> "14" ;
+    <http://monodicum/Referenz_auf_Spiel> "Or 201-220-16S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 1813" ;
+    <http://monodicum/documentDokumenten_id> "Or 201-224-8" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "224" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "bb028f01-eb33-4174-87c0-79cdd2128c78" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Or 201" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Cito euntes" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "Or 201-224-8", "bb028f01-eb33-4174-87c0-79cdd2128c78" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Or_201> ;
+    dcterms:title "Or 201-224-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/bb028f01-eb33-4174-87c0-79cdd2128c78>, <https://corpus-monodicum.github.io/dataset/sources/Or_201/documents/Or_201-224-8/index.html> ;
+    owl:sameAs <http://monodicum/bb028f01-eb33-4174-87c0-79cdd2128c78> .

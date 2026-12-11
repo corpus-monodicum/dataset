@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Be_664-166-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "166" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 161: 1 3" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Be 664-166-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "166" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "0f6e3f93-e799-4aa0-a9a2-b1451dcd5ac6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Be 664" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agnus dei" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "0f6e3f93-e799-4aa0-a9a2-b1451dcd5ac6", "Be 664-166-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Be_664> ;
+    dcterms:title "Be 664-166-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/0f6e3f93-e799-4aa0-a9a2-b1451dcd5ac6>, <https://corpus-monodicum.github.io/dataset/sources/Be_664/documents/Be_664-166-4/index.html> ;
+    owl:sameAs <http://monodicum/0f6e3f93-e799-4aa0-a9a2-b1451dcd5ac6> .

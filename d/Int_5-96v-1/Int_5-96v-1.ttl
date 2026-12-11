@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Int_5-96v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "96v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Mihi autem intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Mihi autem intr 58 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Int 5-96v-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Andreas" ;
+    <http://monodicum/documentFoliostart> "96v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "cce4455f-203b-44b6-be20-19266b9c0ea4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Int 5" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie beatissimus" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Int 5-96v-1", "cce4455f-203b-44b6-be20-19266b9c0ea4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Int_5> ;
+    dcterms:title "Int 5-96v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/cce4455f-203b-44b6-be20-19266b9c0ea4>, <https://corpus-monodicum.github.io/dataset/sources/Int_5/documents/Int_5-96v-1/index.html> ;
+    owl:sameAs <http://monodicum/cce4455f-203b-44b6-be20-19266b9c0ea4> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-7-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(In medio)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "7v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/FestUndGattung> "Ioh ev intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ioh ev intr 24 A 27 B 28 C D 30 A 31 B 32 C E 25 A 36 B 37 C F 44 A 45 B 46 C 41 A (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-7-9" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "7" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "1c4a9b25-73fe-4a4a-9fe2-97bbf8de6010" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce iam Iohannis" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "1c4a9b25-73fe-4a4a-9fe2-97bbf8de6010", "Pa 1871-7-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-7-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1c4a9b25-73fe-4a4a-9fe2-97bbf8de6010>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-7-9/index.html> ;
+    owl:sameAs <http://monodicum/1c4a9b25-73fe-4a4a-9fe2-97bbf8de6010> .

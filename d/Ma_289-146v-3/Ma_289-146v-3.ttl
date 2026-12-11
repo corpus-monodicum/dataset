@@ -1,0 +1,27 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_289-146v-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Lieder" ;
+    <http://monodicum/Editor> "Konstantin Voigt" ;
+    <http://monodicum/Endseite> "146v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 289-146v-3" ;
+    <http://monodicum/documentFoliostart> "146v" ;
+    <http://monodicum/documentGattung1> "Lied" ;
+    <http://monodicum/documentGattung2> "Conductus" ;
+    <http://monodicum/documentId> "963fa6ac-e68c-4319-9c2b-5a0df0734098" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 289" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Dei patris unicae" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "963fa6ac-e68c-4319-9c2b-5a0df0734098", "Ma 289-146v-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_289> ;
+    dcterms:title "Ma 289-146v-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/963fa6ac-e68c-4319-9c2b-5a0df0734098>, <https://corpus-monodicum.github.io/dataset/sources/Ma_289/documents/Ma_289-146v-3/index.html> ;
+    owl:sameAs <http://monodicum/963fa6ac-e68c-4319-9c2b-5a0df0734098> .

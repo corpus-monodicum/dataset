@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-60-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "60v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 39" ;
+    <http://monodicum/documentBibliographischerverweis> "CT XII, 38: 1 2 3 5 35 29 6 17 8 36 30 37" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-60-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "60" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "4861c372-0165-48e6-a753-7e7b69c4a02d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laus tua deus" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "4861c372-0165-48e6-a753-7e7b69c4a02d", "Pa 1871-60-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-60-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4861c372-0165-48e6-a753-7e7b69c4a02d>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-60-1/index.html> ;
+    owl:sameAs <http://monodicum/4861c372-0165-48e6-a753-7e7b69c4a02d> .

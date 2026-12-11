@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Or_201-222-29b",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "222"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "30"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Or 201-220-16S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Easter play / Osterspiel"
+    }
+  ],
+  "http://monodicum/Startposition": [
+    {
+      "@value": "b"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Or 201-222-29b"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Matutin"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Pascha"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "222"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "66aade20-8a8d-4ade-b22b-2d7706330f14"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Or 201"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Imo ut praedixit"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "29"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "66aade20-8a8d-4ade-b22b-2d7706330f14"
+    },
+    {
+      "@value": "Or 201-222-29b"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Or_201"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Or 201-222-29b"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/66aade20-8a8d-4ade-b22b-2d7706330f14"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Or_201/documents/Or_201-222-29b/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/66aade20-8a8d-4ade-b22b-2d7706330f14"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Aa_13>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Domarchiv" ;
+    <http://monodicum/sourceBibliotheksort> "Aachen" ;
+    <http://monodicum/sourceBibliothekssignatur> "Hs. G 13" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceDatierung> "12. Jh 2. Hälfte" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Marienstift" ;
+    <http://monodicum/sourceHerkunftsort> "Aachen" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Aa 13" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Aa 13" ;
+    <http://monodicum/sourceQuellentyp> "Graduale, Tropar, Kyriale mit Tropen, Sequentiar" ;
+    dcterms:identifier "Aa 13" ;
+    dcterms:title "Aa 13" ;
+    owl:sameAs <http://monodicum/Aa+13> .

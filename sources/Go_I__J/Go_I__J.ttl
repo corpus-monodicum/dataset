@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Go_I__J>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca del Seminario Centrale" ;
+    <http://monodicum/sourceBibliotheksort> "Gorizia" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. I (J)" ;
+    <http://monodicum/sourceCantus_century> "14." ;
+    <http://monodicum/sourceCantus_siglum> "Go I (J)" ;
+    <http://monodicum/sourceDatierung> "14. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Aquileia" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Go I (J)" ;
+    <http://monodicum/sourceJahrhundert> "14." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Go I (J)" ;
+    <http://monodicum/sourceQuellentyp> "Tropar, Sequentiar" ;
+    dcterms:identifier "Go I (J)" ;
+    dcterms:title "Go I (J)" ;
+    owl:sameAs <http://monodicum/Go+I+(J)> .

@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Lo_2615-107-14",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "107v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "2"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Lo 2615-95-1S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Play of Daniel"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Lo 2615-107-14"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Matutin"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Octava nativitatis"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "107"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "d614000f-cae0-4b5c-92fe-cfdf3e018fbc"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Lo 2615"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Tene putas Daniel"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "14"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Lo 2615-107-14"
+    },
+    {
+      "@value": "d614000f-cae0-4b5c-92fe-cfdf3e018fbc"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Lo_2615"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Lo 2615-107-14"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/d614000f-cae0-4b5c-92fe-cfdf3e018fbc"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Lo_2615/documents/Lo_2615-107-14/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/d614000f-cae0-4b5c-92fe-cfdf3e018fbc"
+    }
+  ]
+}

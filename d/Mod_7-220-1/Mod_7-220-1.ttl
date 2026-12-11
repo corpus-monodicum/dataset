@@ -1,0 +1,35 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mod_7-220-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Beginn fehlt" ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Laetabitur" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "220" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Laetabitur intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Laetabitur intr 8 A 9 B (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mod 7-220-1" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Martyres" ;
+    <http://monodicum/documentFoliostart> "220" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "2147c145-b50d-44b9-aeea-00a12cf730ac" ;
+    <http://monodicum/documentKommentar> "Beginn fehlt, Lakune" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mod 7" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Flagrans nam" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "2147c145-b50d-44b9-aeea-00a12cf730ac", "Mod 7-220-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mod_7> ;
+    dcterms:title "Mod 7-220-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2147c145-b50d-44b9-aeea-00a12cf730ac>, <https://corpus-monodicum.github.io/dataset/sources/Mod_7/documents/Mod_7-220-1/index.html> ;
+    owl:sameAs <http://monodicum/2147c145-b50d-44b9-aeea-00a12cf730ac> .

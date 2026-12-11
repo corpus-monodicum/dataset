@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/M%C3%BCU_156-253-19",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Bezugsgesang": [
+    {
+      "@value": "MüU 156-19v-7"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Isabel Kraft"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "253"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "24"
+    }
+  ],
+  "http://monodicum/FestUndGattung": [
+    {
+      "@value": "Statuit intr"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "Statuit intr 19 A (CT X)"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "MüU 156-253-19"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Martinus"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "253"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus-Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "bc869fb2-00fe-4348-8b30-0602a4bf509b"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "MüU 156"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Hodie laetemur fratres"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "19"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "MüU 156-253-19"
+    },
+    {
+      "@value": "bc869fb2-00fe-4348-8b30-0602a4bf509b"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/M%C3%BCU_156"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "MüU 156-253-19"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/bc869fb2-00fe-4348-8b30-0602a4bf509b"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/M%C3%BCU_156/documents/M%C3%BCU_156-253-19/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/bc869fb2-00fe-4348-8b30-0602a4bf509b"
+    }
+  ]
+}

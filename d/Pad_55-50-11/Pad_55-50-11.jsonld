@@ -1,0 +1,134 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pad_55-50-11",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "50v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "4"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Pad 55-49-15S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Ascension play"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pad 55-50-11"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-3"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Ascensio domini"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "50"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "156fa2bd-c813-4fda-809e-b7f70d23db49"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pad 55"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Quare sic aspicitis"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "11"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "156fa2bd-c813-4fda-809e-b7f70d23db49"
+    },
+    {
+      "@value": "Pad 55-50-11"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pad_55"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pad 55-50-11"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/156fa2bd-c813-4fda-809e-b7f70d23db49"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pad_55/documents/Pad_55-50-11/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/156fa2bd-c813-4fda-809e-b7f70d23db49"
+    }
+  ]
+}

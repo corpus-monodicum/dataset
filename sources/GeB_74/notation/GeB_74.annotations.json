@@ -1,0 +1,456 @@
+{
+  "type": "cm-manuscript-export",
+  "schemaVersion": 2,
+  "exportedAt": "2026-11-11T11:32:10.578Z",
+  "exportedManuscripts": [
+    "GeB 74"
+  ],
+  "data": {
+    "personalTables": [
+      {
+        "id": "t_399a6cf5-f81c-4d83-866d-7a33a062988b",
+        "name": "GeB 74",
+        "source": "GeB 74",
+        "notes": "",
+        "patterns": [],
+        "rows": [
+          {
+            "pattern": "*",
+            "customId": "10",
+            "notes": ""
+          },
+          {
+            "pattern": "*e",
+            "customId": "11",
+            "notes": ""
+          },
+          {
+            "pattern": "[*d]",
+            "customId": "20",
+            "notes": ""
+          },
+          {
+            "pattern": "[*du]",
+            "customId": "21",
+            "notes": ""
+          },
+          {
+            "pattern": "[*duu]",
+            "customId": "22",
+            "notes": ""
+          },
+          {
+            "pattern": "[*dedu]",
+            "customId": "24",
+            "notes": ""
+          },
+          {
+            "pattern": "*dd",
+            "customId": "30",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]",
+            "customId": "40",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ud]",
+            "customId": "41",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]dd",
+            "customId": "42",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uu]",
+            "customId": "43",
+            "notes": ""
+          },
+          {
+            "pattern": "*O",
+            "customId": "70",
+            "notes": ""
+          },
+          {
+            "pattern": "*eO",
+            "customId": "71",
+            "notes": ""
+          },
+          {
+            "pattern": "[*udeO]",
+            "customId": "73",
+            "notes": ""
+          },
+          {
+            "pattern": "*Odd",
+            "customId": "74",
+            "notes": ""
+          },
+          {
+            "pattern": "[*dL]",
+            "customId": "10+/20-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uL]",
+            "customId": "10+/40-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*dedL]",
+            "customId": "23+",
+            "notes": ""
+          },
+          {
+            "pattern": "[*udL]",
+            "customId": "40+/41-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*deOdL]",
+            "customId": "72+",
+            "notes": ""
+          }
+        ],
+        "isPublished": true
+      }
+    ],
+    "regions": {
+      "GeB 74_10r": [
+        {
+          "id": "r_97036c79-619e-49bb-86f7-4ea6f1846b16",
+          "name": "Line 8",
+          "points": "11.76,44.36 69.70,44.36 69.70,50.45 11.76,50.45",
+          "canvas": {
+            "index": 32,
+            "label": "10r"
+          }
+        },
+        {
+          "id": "r_1024f033-425a-4b08-9bf9-b853c3e23145",
+          "name": "Line 10",
+          "points": "11.93,55.82 68.49,55.82 68.49,60.47 11.93,60.47",
+          "canvas": {
+            "index": 32,
+            "label": "10r"
+          }
+        },
+        {
+          "id": "r_5fccb709-57bd-4b14-9d1c-b8ee901ce858",
+          "name": "Line 9",
+          "points": "11.98,50.28 70.53,50.28 70.53,55.59 11.98,55.59",
+          "canvas": {
+            "index": 32,
+            "label": "10r"
+          }
+        }
+      ],
+      "GeB 74_80r": [
+        {
+          "id": "r_bcaadea9-dead-499e-a20a-053aec9100f3",
+          "name": "Line 3",
+          "points": "10.39,19.80 68.03,19.80 68.03,25.27 10.39,25.27",
+          "canvas": {
+            "index": 172,
+            "label": "80r"
+          }
+        },
+        {
+          "id": "r_01c91794-632e-4d7e-8ae8-b851927cd552",
+          "name": "Line 2",
+          "points": "10.25,15.84 65.04,15.84 65.04,19.99 10.25,19.99",
+          "canvas": {
+            "index": 172,
+            "label": "80r"
+          }
+        }
+      ],
+      "GeB 74_11r": [
+        {
+          "id": "r_85db45f8-0e14-44a5-83d0-1cd05c818be4",
+          "name": "Line 1",
+          "points": "10.35,8.27 67.66,8.27 67.66,14.46 10.35,14.46",
+          "canvas": {
+            "index": 34,
+            "label": "11r"
+          }
+        },
+        {
+          "id": "r_cd3f8ae4-4dd7-479c-8d88-7212e656798e",
+          "name": "Line 2",
+          "points": "10.29,14.12 68.14,14.12 68.14,19.61 10.29,19.61",
+          "canvas": {
+            "index": 34,
+            "label": "11r"
+          }
+        }
+      ]
+    },
+    "regionItems": {
+      "r_97036c79-619e-49bb-86f7-4ea6f1846b16": [
+        {
+          "id": "i_bfe10101-e448-4f7a-8a22-3af517d3b696",
+          "pattern": "*e",
+          "points": "16.53,47.33 18.58,47.33 18.58,48.24 16.53,48.24",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|8|Pu-|G4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_531cb3d3-1177-45c4-8a94-7149551e1c59",
+          "pattern": "[*d]",
+          "points": "24.26,45.74 26.19,45.74 26.19,47.10 24.26,47.10",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|8|tus|C5-B4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_ab5fb3d5-2c5b-470c-affe-965a2ec8d611",
+          "pattern": "[*u]",
+          "points": "30.39,45.05 31.98,45.05 31.98,46.27 30.39,46.27",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|8|no-|C5-D5"
+          },
+          "variant": ""
+        }
+      ],
+      "r_1024f033-425a-4b08-9bf9-b853c3e23145": [
+        {
+          "id": "i_fb114dca-b8a0-4d28-bccd-0dbc8d355c27",
+          "pattern": "[*dedu]",
+          "points": "59.62,56.57 63.05,56.57 63.05,58.72 59.62,58.72",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|10|tu-|B4-A4-A4-G4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_2a646af3-1d07-4eb8-abbb-0b16a0791f77",
+          "pattern": "[*uL]",
+          "points": "32.67,57.38 34.44,57.38 34.44,58.72 32.67,58.72",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|10|um|G4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_78f4c624-68d4-458a-be15-67343e8a6252",
+          "pattern": "[*dedL]",
+          "points": "35.44,57.53 38.43,57.53 38.43,59.08 35.44,59.08",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|10|sem-|A4-G4-G4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_39d78b0b-96ed-4a52-a103-07054fb20388",
+          "pattern": "[*deOdL]",
+          "points": "52.52,57.38 55.29,57.38 55.29,58.86 52.52,58.86",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|10|in|A4-G4-G4-F4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_5fccb709-57bd-4b14-9d1c-b8ee901ce858": [
+        {
+          "id": "i_b0719ac3-a3f9-4464-815a-c3b6f3eebf1a",
+          "pattern": "*eO",
+          "points": "22.66,52.05 25.53,52.05 25.53,53.05 22.66,53.05",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|9|ma-|A4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_df7f2aca-687d-47ec-a3c1-2b65c9c63758",
+          "pattern": "*",
+          "points": "15.77,50.83 16.80,50.83 16.80,52.05 15.77,52.05",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|9|de-|C5"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_278a2b66-3a20-44e1-ac85-220bfa0bdf7d",
+          "pattern": "*",
+          "points": "27.25,52.89 28.86,52.89 28.86,53.66 27.25,53.66",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|9|gnus|G4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_59f09c63-d3bd-42e0-b059-e3566f3316a8",
+          "pattern": "*",
+          "points": "46.42,52.82 47.91,52.82 47.91,53.58 46.42,53.58",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|9|nes|G4"
+          },
+          "variant": "c"
+        },
+        {
+          "id": "i_c72bb7e6-08e0-45a6-a6c3-b9420efbf208",
+          "pattern": "[*d]",
+          "points": "41.25,52.36 42.75,52.36 42.75,53.66 41.25,53.66",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|9|mur|A4-G4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_74af851b-f861-4a36-b2eb-b6f3acaee148",
+          "pattern": "[*d]",
+          "points": "38.38,52.28 40.45,52.28 40.45,53.58 38.38,53.58",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|9|te-|A4-G4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_79de38d6-ee8e-4768-a101-169eadba9e73",
+          "pattern": "[*udL]",
+          "points": "19.79,50.29 22.20,50.29 22.20,51.36 19.79,51.36",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|9|rex|C5-D5-C5"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_9e6642db-85b4-43fb-9565-b1a31531b3e6",
+          "pattern": "[*ud]",
+          "points": "51.47,51.59 53.54,51.59 53.54,52.89 51.47,52.89",
+          "linkData": {
+            "sysId": "GeB 74-10-8|10r|9|Pu-|A4-B4-A4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_bcaadea9-dead-499e-a20a-053aec9100f3": [
+        {
+          "id": "i_ad360e73-2a4b-48db-a32b-5bcab352426c",
+          "pattern": "[*duu]",
+          "points": "17.76,20.92 20.02,20.92 20.02,22.50 17.76,22.50",
+          "linkData": {
+            "sysId": "GeB 74-79v-1|80r|3|tu-|G4-F4-G4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_4ab12a95-0e78-4973-9dd1-0c2eedfe68f5",
+          "pattern": "[*udeO]",
+          "points": "38.02,21.28 40.53,21.28 40.53,23.72 38.02,23.72",
+          "linkData": {
+            "sysId": "GeB 74-79v-1|80r|3|le-|D4-G4-F4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_46ba48a6-ef7d-47b8-a30f-403c7104a52a",
+          "pattern": "*",
+          "points": "51.95,20.37 53.20,20.37 53.20,21.89 51.95,21.89",
+          "linkData": {
+            "sysId": "GeB 74-79v-1|80r|3|Do-|A4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_65812abd-8eb9-43cb-9a70-244e1f802ed6",
+          "pattern": "*",
+          "points": "57.89,20.55 59.06,20.55 59.06,21.10 57.89,21.10",
+          "linkData": {
+            "sysId": "GeB 74-79v-1|80r|3|pro-|A4"
+          },
+          "variant": "c"
+        }
+      ],
+      "r_01c91794-632e-4d7e-8ae8-b851927cd552": [
+        {
+          "id": "i_de532351-9c44-410d-b47c-3ab393921532",
+          "pattern": "*Odd",
+          "points": "38.72,17.21 39.90,17.21 39.90,19.00 38.72,19.00",
+          "linkData": {
+            "sysId": "GeB 74-79v-1|80r|2|mi-|E4-D4-C4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_368916ac-694e-4306-89e0-b9c2070193d0",
+          "pattern": "[*uu]",
+          "points": "40.65,16.57 42.69,16.57 42.69,18.50 40.65,18.50",
+          "linkData": {
+            "sysId": "GeB 74-79v-1|80r|2|ra-|D4-E4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_255c8187-7e65-478e-8f2f-4b2bab6e91d8",
+          "pattern": "[*du]",
+          "points": "58.70,16.50 60.31,16.50 60.31,18.50 58.70,18.50",
+          "linkData": {
+            "sysId": "GeB 74-79v-1|80r|2|sci-|E4-D4-F4"
+          },
+          "variant": "a"
+        }
+      ],
+      "r_85db45f8-0e14-44a5-83d0-1cd05c818be4": [
+        {
+          "id": "i_e2fe382d-79bd-4dde-b54c-ef5eb43a6e88",
+          "pattern": "[*u]dd",
+          "points": "60.80,9.48 63.50,9.48 63.50,11.65 60.80,11.65",
+          "linkData": {
+            "sysId": "GeB 74-10v-1|11r|1|ri-|G4-A4-G4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_3d035fc9-3e3d-40b9-a8c4-f5038b763276",
+          "pattern": "[*du]",
+          "points": "47.54,10.91 49.45,10.91 49.45,13.00 47.54,13.00",
+          "linkData": {
+            "sysId": "GeB 74-10v-1|11r|1|bis|E4-D4-F4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_d6942a35-e3fb-4bb3-962a-d6a1e3163d3c",
+          "pattern": "[*dL]",
+          "points": "50.12,10.99 51.91,10.99 51.91,12.03 50.12,12.03",
+          "linkData": {
+            "sysId": "GeB 74-10v-1|11r|1|cui-|F4-E4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_cd3f8ae4-4dd7-479c-8d88-7212e656798e": [
+        {
+          "id": "i_06f89dc8-c637-4b15-9b0b-9f07a79eb047",
+          "pattern": "*dd",
+          "points": "37.85,15.95 39.67,15.95 39.67,17.99 37.85,17.99",
+          "linkData": {
+            "sysId": "GeB 74-10v-1|11r|2|us|F4-E4-D4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_9a4e2129-375b-48ed-addd-3e5be18397a2",
+          "pattern": "*O",
+          "points": "17.44,15.34 19.02,15.34 19.02,16.02 17.44,16.02",
+          "linkData": {
+            "sysId": "GeB 74-10v-1|11r|2|su-|G4"
+          },
+          "variant": ""
+        }
+      ]
+    },
+    "manualLines": {},
+    "iiifLinks": {
+      "GeB 74": "https://www.e-codices.unifr.ch/metadata/iiif/fmb-cb-0074/manifest.json"
+    }
+  }
+}

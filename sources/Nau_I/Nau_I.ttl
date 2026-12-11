@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Nau_I>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Domstiftsbibliothek" ;
+    <http://monodicum/sourceBibliotheksort> "Naumburg" ;
+    <http://monodicum/sourceBibliothekssignatur> "Chorbuch I" ;
+    <http://monodicum/sourceCantus_century> "15., 16." ;
+    <http://monodicum/sourceCantus_siglum> "Nau I" ;
+    <http://monodicum/sourceDatierung> "16. Jh Anfang (1500–1504)" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+7" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Dom" ;
+    <http://monodicum/sourceHerkunftsort> "Meißen" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Nau I" ;
+    <http://monodicum/sourceJahrhundert> "15., 16." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Nau I" ;
+    <http://monodicum/sourceQuellentyp> "Graduale mit Tropen (Winterteil), Psalterium, Hymnar, Kyriale, Sequentiar" ;
+    dcterms:identifier "Nau I" ;
+    dcterms:title "Nau I" ;
+    owl:sameAs <http://monodicum/Nau+I> .

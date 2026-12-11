@@ -1,0 +1,92 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Pre_2",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Klosterarchiv"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Preetz"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Reihe V G2"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "14."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Pre 2"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "14. Jh Ende"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Preetz"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Pre 2"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "14."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Pre 2"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Graduale mit Tropen und Sequenzen (Fragment), Kyriale (Fragment)"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pre 2"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pre 2"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Pre+2"
+    }
+  ]
+}

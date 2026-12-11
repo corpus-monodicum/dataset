@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-9-1b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "10a" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 143" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-9-1b" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Maria Magdalena" ;
+    <http://monodicum/documentFoliostart> "9" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textlos" ;
+    <http://monodicum/documentId> "4b07ed3f-174e-4278-a18a-7414ae67f7e9" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "4b07ed3f-174e-4278-a18a-7414ae67f7e9", "Ei 366-9-1b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-9-1b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4b07ed3f-174e-4278-a18a-7414ae67f7e9>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-9-1b/index.html> ;
+    owl:sameAs <http://monodicum/4b07ed3f-174e-4278-a18a-7414ae67f7e9> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pst_121-69v-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Benedicite dominum" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "69v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Benedicite dominum intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Benedicite dominum intr 63 A 64 B 65 C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pst 121-69v-2" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Michael" ;
+    <http://monodicum/documentFoliostart> "69v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "f663ecbc-c2ad-4814-98a9-87c00eacf884" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pst 121" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Discipulis flammas" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "Pst 121-69v-2", "f663ecbc-c2ad-4814-98a9-87c00eacf884" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pst_121> ;
+    dcterms:title "Pst 121-69v-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f663ecbc-c2ad-4814-98a9-87c00eacf884>, <https://corpus-monodicum.github.io/dataset/sources/Pst_121/documents/Pst_121-69v-2/index.html> ;
+    owl:sameAs <http://monodicum/f663ecbc-c2ad-4814-98a9-87c00eacf884> .

@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-54-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "54" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-54-7" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Benedictus" ;
+    <http://monodicum/documentFoliostart> "54" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "fc45a207-7495-40b5-9b18-ee03068fff88" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Vir dei Benedictus" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Ben 34-54-7", "fc45a207-7495-40b5-9b18-ee03068fff88" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-54-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/fc45a207-7495-40b5-9b18-ee03068fff88>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-54-7/index.html> ;
+    owl:sameAs <http://monodicum/fc45a207-7495-40b5-9b18-ee03068fff88> .

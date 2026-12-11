@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Lo_2615-99v-7b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "99v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Referenz_auf_Spiel> "Lo 2615-95-1S" ;
+    <http://monodicum/SpielName> "Play of Daniel" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Lo 2615-99v-7b" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Octava nativitatis" ;
+    <http://monodicum/documentFoliostart> "99v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "2ecfedff-a5d7-4787-b786-b074e26831d4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Lo 2615" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Tune Daniel nomine" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "2ecfedff-a5d7-4787-b786-b074e26831d4", "Lo 2615-99v-7b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Lo_2615> ;
+    dcterms:title "Lo 2615-99v-7b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2ecfedff-a5d7-4787-b786-b074e26831d4>, <https://corpus-monodicum.github.io/dataset/sources/Lo_2615/documents/Lo_2615-99v-7b/index.html> ;
+    owl:sameAs <http://monodicum/2ecfedff-a5d7-4787-b786-b074e26831d4> .

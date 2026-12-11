@@ -1,0 +1,134 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/PaA_135-152a-22",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Ordinariumsgesänge"
+    }
+  ],
+  "http://monodicum/Cantus_ID": [
+    {
+      "@value": "Ite missa est"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "(unlisted editor)"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "152a"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "22"
+    }
+  ],
+  "http://monodicum/Melodiennummer_Katalog": [
+    {
+      "@value": "Eifrig/Pfisterer 128"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "PaA 135-152a-22"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "152a"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Ite missa est"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "untropiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "f36a81a9-d7c0-4e51-9077-83a881cb1e2c"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "PaA 135"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Ite missa est"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "22"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "PaA 135-152a-22"
+    },
+    {
+      "@value": "f36a81a9-d7c0-4e51-9077-83a881cb1e2c"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/PaA_135"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "PaA 135-152a-22"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/f36a81a9-d7c0-4e51-9077-83a881cb1e2c"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/PaA_135/documents/PaA_135-152a-22/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/f36a81a9-d7c0-4e51-9077-83a881cb1e2c"
+    }
+  ]
+}

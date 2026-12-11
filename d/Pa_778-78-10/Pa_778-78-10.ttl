@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_778-78-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "79" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 71" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 778-78-10" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "78" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "6a1f2bb6-9923-40bf-8130-e10de44d5679" ;
+    <http://monodicum/documentKommentar> "eine ursprünglich bis f. 81v durchlaufende Sequenz wurde von einem Korrektor (=Notator?, jedenfalls regulär notiert) durch Einschub eines kleinen Blattes (f.99) in zwei Teile geteilt." ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 778" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Praecelsa admodum" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "6a1f2bb6-9923-40bf-8130-e10de44d5679", "Pa 778-78-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_778> ;
+    dcterms:title "Pa 778-78-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6a1f2bb6-9923-40bf-8130-e10de44d5679>, <https://corpus-monodicum.github.io/dataset/sources/Pa_778/documents/Pa_778-78-10/index.html> ;
+    owl:sameAs <http://monodicum/6a1f2bb6-9923-40bf-8130-e10de44d5679> .

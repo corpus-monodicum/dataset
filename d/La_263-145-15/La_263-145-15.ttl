@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-145-15>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "145" ;
+    <http://monodicum/Endzeile> "18" ;
+    <http://monodicum/Referenz_auf_Spiel> "La 263-145-13S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/documentBibliographischerverweis> "CT III (Resurr intr Q, S. 217)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-145-15" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFeier> "Prozession" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "145" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "b5be3318-3624-4285-9609-b06d6c0c6327" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem quaeritis in sepulchro" ;
+    <http://monodicum/documentZeilenstart> "15" ;
+    dcterms:identifier "La 263-145-15", "b5be3318-3624-4285-9609-b06d6c0c6327" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-145-15" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b5be3318-3624-4285-9609-b06d6c0c6327>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-145-15/index.html> ;
+    owl:sameAs <http://monodicum/b5be3318-3624-4285-9609-b06d6c0c6327> .

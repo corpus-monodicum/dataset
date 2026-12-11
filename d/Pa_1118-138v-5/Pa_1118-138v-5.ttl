@@ -1,0 +1,28 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1118-138v-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "138v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Iustus ut palma minor" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1118-138v-5" ;
+    <http://monodicum/documentFoliostart> "138v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textlos" ;
+    <http://monodicum/documentId> "e02f0490-a16c-4a51-acb1-a213ca98635a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1118" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "Pa 1118-138v-5", "e02f0490-a16c-4a51-acb1-a213ca98635a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1118> ;
+    dcterms:title "Pa 1118-138v-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e02f0490-a16c-4a51-acb1-a213ca98635a>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1118/documents/Pa_1118-138v-5/index.html> ;
+    owl:sameAs <http://monodicum/e02f0490-a16c-4a51-acb1-a213ca98635a> .

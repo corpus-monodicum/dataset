@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-198-13a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "198" ;
+    <http://monodicum/Endzeile> "13" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pa 1235-198-11S" ;
+    <http://monodicum/SpielName> "Magi play" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-198-13a" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Octava nativitatis" ;
+    <http://monodicum/documentFoliostart> "198" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "2dc8b85d-4a1a-43e4-b816-2b18d7cb80ce" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Regia vos mandata" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "2dc8b85d-4a1a-43e4-b816-2b18d7cb80ce", "Pa 1235-198-13a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-198-13a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2dc8b85d-4a1a-43e4-b816-2b18d7cb80ce>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-198-13a/index.html> ;
+    owl:sameAs <http://monodicum/2dc8b85d-4a1a-43e4-b816-2b18d7cb80ce> .

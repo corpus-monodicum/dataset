@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/NY_905-I%2C_22-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "I, 22" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodie_Quelle> "I, 22" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 11" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "NY 905-I, 22-1" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "I, 22" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "b67121e8-a84f-425a-8f3b-b1c787d561ae" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "NY 905" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Puer natus est nobis" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "NY 905-I, 22-1", "b67121e8-a84f-425a-8f3b-b1c787d561ae" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/NY_905> ;
+    dcterms:title "NY 905-I, 22-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b67121e8-a84f-425a-8f3b-b1c787d561ae>, <https://corpus-monodicum.github.io/dataset/sources/NY_905/documents/NY_905-I__22-1/index.html> ;
+    owl:sameAs <http://monodicum/b67121e8-a84f-425a-8f3b-b1c787d561ae> .

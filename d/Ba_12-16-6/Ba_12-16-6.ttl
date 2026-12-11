@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ba_12-16-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "16v" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodie_Standard> "Mirabilis (A)" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 157" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ba 12-16-6" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Innocentes" ;
+    <http://monodicum/documentFoliostart> "16" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "2b9a9d17-1a90-4fbf-9afb-8948831cb304" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ba 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laus tibi Christe patris" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "2b9a9d17-1a90-4fbf-9afb-8948831cb304", "Ba 12-16-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ba_12> ;
+    dcterms:title "Ba 12-16-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2b9a9d17-1a90-4fbf-9afb-8948831cb304>, <https://corpus-monodicum.github.io/dataset/sources/Ba_12/documents/Ba_12-16-6/index.html> ;
+    owl:sameAs <http://monodicum/2b9a9d17-1a90-4fbf-9afb-8948831cb304> .

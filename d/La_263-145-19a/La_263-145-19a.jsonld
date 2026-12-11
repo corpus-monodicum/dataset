@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/La_263-145-19a",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "145"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "19"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "La 263-145-13S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Easter play / Osterspiel"
+    }
+  ],
+  "http://monodicum/Startposition": [
+    {
+      "@value": "a"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "CAO 1166"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "La 263-145-19a"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-2"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Prozession"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Pascha"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "145"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Antiphon"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "c89d53b3-3a1c-4d10-ac5e-49739004e2d3"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "La 263"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Surrexit dominus vere"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "19"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "La 263-145-19a"
+    },
+    {
+      "@value": "c89d53b3-3a1c-4d10-ac5e-49739004e2d3"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/La_263"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "La 263-145-19a"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/c89d53b3-3a1c-4d10-ac5e-49739004e2d3"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-145-19a/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/c89d53b3-3a1c-4d10-ac5e-49739004e2d3"
+    }
+  ]
+}

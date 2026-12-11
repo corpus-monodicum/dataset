@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Bar_888",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Biblioteca Central"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Barcelona"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "M 888"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "12., 13."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Bar 888"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "12. Jh – 13. Jh"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "unbekannt"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen aus Ordenstraditionen"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Bar 888"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "12., 13."
+    }
+  ],
+  "http://monodicum/sourceOrdenstradition": [
+    {
+      "@value": "Karthäuser"
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Bar 888"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Antiphonar, Kyriale"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Bar 888"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Bar 888"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Bar+888"
+    }
+  ]
+}

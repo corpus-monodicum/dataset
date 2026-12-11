@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/WiSch_4_5",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Archiv des Schottenstiftes"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Wien"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Fragm. liturg. 4 und Fragm. liturg. 5"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "13."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "WiSch 4/5"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "13. Jh Mitte"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Schottenstift"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Wien"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "WiSch 4/5"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "13."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "WiSch 4/5"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Tropar (Fragment)"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "WiSch 4/5"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "WiSch 4/5"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/WiSch+4/5"
+    }
+  ]
+}

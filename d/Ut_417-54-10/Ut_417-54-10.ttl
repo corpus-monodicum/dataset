@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-54-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "54" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 164" ;
+    <http://monodicum/documentBibliographischerverweis> "CT IV, 62: 1 A 2 3" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-54-10" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Ascensio domini; Pentecoste" ;
+    <http://monodicum/documentFoliostart> "54" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "1abb72d1-a0b4-42ce-b469-8879d856decf" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Qui sedes … miserere" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "1abb72d1-a0b4-42ce-b469-8879d856decf", "Ut 417-54-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-54-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1abb72d1-a0b4-42ce-b469-8879d856decf>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-54-10/index.html> ;
+    owl:sameAs <http://monodicum/1abb72d1-a0b4-42ce-b469-8879d856decf> .

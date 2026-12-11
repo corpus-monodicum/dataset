@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Or 201-234-15</title><link rel="stylesheet" href="../../site/site.css"/><link rel="alternate" type="text/turtle" href="Or_201-234-15.ttl" title="Turtle"/><link rel="alternate" type="application/ld+json" href="Or_201-234-15.jsonld" title="JSON-LD"/><link rel="alternate" type="application/mei+xml" href="Or_201-234-15.mei" title="MEI"/></head><body><nav class="crumbs"><div><a href="../../index.html">Home</a><span>Or 201-234-15</span></div></nav><main><h1>Or 201-234-15</h1><p>Source Or 201. Permanent address: <code>https://w3id.org/cm/Or_201-234-15</code></p><p>Data for machines (RDF, the facts of this chant as linked data, and the chant as MEI where there is a file): <a href="Or_201-234-15.ttl">Turtle</a>, <a href="Or_201-234-15.jsonld">JSON-LD</a>, <a href="Or_201-234-15.mei">MEI</a>.</p><p>Where do you want to read this chant?</p><ul class="choices"><li><a data-choice="dataset" href="dataset/index.html"><strong>Static page of the dataset</strong></a>: metadata, notation as a picture and the files in several formats (MEI, notes).</li><li><a data-choice="viewer" href="viewer/index.html"><strong>CM Viewer</strong></a>: the chant in the online edition at corpus-monodicum.de.</li></ul><p><small>With script enabled, the choice is kept in this browser (local storage) and the next address of this kind forwards at once. To choose again, add <code>#choose</code> to the end of the address.</small></p><script>//<![CDATA[
+(function () {
+  var key = "cm-landing-choice";
+  var links = document.querySelectorAll("a[data-choice]");
+  var stored = null;
+  try { stored = window.localStorage.getItem(key); } catch (e) { stored = null; }
+  var i;
+  if (stored !== null) {
+    if (window.location.hash !== "#choose") {
+      for (i = 0; i < links.length; i++) {
+        if (links[i].getAttribute("data-choice") === stored) { window.location.replace(links[i].href); return; }
+      }
+    }
+  }
+  function remember(ev) {
+    try { window.localStorage.setItem(key, ev.currentTarget.getAttribute("data-choice")); } catch (e) { /* storage not available */ }
+  }
+  for (i = 0; i < links.length; i++) { links[i].addEventListener("click", remember); }
+})();
+//]]></script></main><footer><a href="../../LICENSE.txt">Licence</a> · <a href="../../README.md">README</a></footer></body></html>

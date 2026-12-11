@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_905-302-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "302" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 230" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 905-302-5" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "302" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "9ed9c918-b308-444a-922e-94b8bcdd15c7" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 905" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus … dominus deus" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "9ed9c918-b308-444a-922e-94b8bcdd15c7", "Pa 905-302-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_905> ;
+    dcterms:title "Pa 905-302-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9ed9c918-b308-444a-922e-94b8bcdd15c7>, <https://corpus-monodicum.github.io/dataset/sources/Pa_905/documents/Pa_905-302-5/index.html> ;
+    owl:sameAs <http://monodicum/9ed9c918-b308-444a-922e-94b8bcdd15c7> .

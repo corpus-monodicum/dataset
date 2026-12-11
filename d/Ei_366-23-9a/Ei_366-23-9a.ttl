@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-23-9a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "24b" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Quelle> "Deus iudex" ;
+    <http://monodicum/Melodie_Standard> "Deus iudex iustus" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 57" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-23-9a" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dominica II post Pascha" ;
+    <http://monodicum/documentFoliostart> "23" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "7cdd651e-54c6-4eef-b59e-f19aec9d9536" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Iudicem nos inspicientem" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "7cdd651e-54c6-4eef-b59e-f19aec9d9536", "Ei 366-23-9a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-23-9a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7cdd651e-54c6-4eef-b59e-f19aec9d9536>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-23-9a/index.html> ;
+    owl:sameAs <http://monodicum/7cdd651e-54c6-4eef-b59e-f19aec9d9536> .

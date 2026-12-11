@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/NY_905",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "The Morgan Library & Museum"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "New York"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "M. 905 (\"Gänsebuch\")"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "16."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "NY 905"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "16. Jh (1507 Band I, 1510 Band II)"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Sankt Lorenz"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Nürnberg"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "NY 905"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "16."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "NY 905"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Graduale mit Tropen und Sequenzen, Kyriale mit Tropen (zwei Bände)"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "NY 905"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "NY 905"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/NY+905"
+    }
+  ]
+}

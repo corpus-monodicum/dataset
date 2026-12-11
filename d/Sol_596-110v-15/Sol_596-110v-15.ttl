@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Sol_596-110v-15>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "112v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Referenz_auf_Spiel> "Sol 596-109-3S" ;
+    <http://monodicum/SpielName> "Pentecost" ;
+    <http://monodicum/documentBibliographischerverweis> "Miazga I" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Sol 596-110v-15" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Prozession" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "110v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Credo" ;
+    <http://monodicum/documentId> "b748a467-3bb6-4d88-859e-73bc0d4f1e18" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Sol 596" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Credo in unum deum" ;
+    <http://monodicum/documentZeilenstart> "15" ;
+    dcterms:identifier "Sol 596-110v-15", "b748a467-3bb6-4d88-859e-73bc0d4f1e18" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Sol_596> ;
+    dcterms:title "Sol 596-110v-15" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b748a467-3bb6-4d88-859e-73bc0d4f1e18>, <https://corpus-monodicum.github.io/dataset/sources/Sol_596/documents/Sol_596-110v-15/index.html> ;
+    owl:sameAs <http://monodicum/b748a467-3bb6-4d88-859e-73bc0d4f1e18> .

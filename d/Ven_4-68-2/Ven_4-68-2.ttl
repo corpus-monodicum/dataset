@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ven_4-68-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Beginn und Ende fehlen" ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "68" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ven 4-68-2S" ;
+    <http://monodicum/SpielName> "Planctus Mariae / Mary's Lament" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ven 4-68-2" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFoliostart> "68" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "1df05037-1229-46c1-938d-37ed95ce924f" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ven 4" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ubi sunt discipuli" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "1df05037-1229-46c1-938d-37ed95ce924f", "Ven 4-68-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ven_4> ;
+    dcterms:title "Ven 4-68-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1df05037-1229-46c1-938d-37ed95ce924f>, <https://corpus-monodicum.github.io/dataset/sources/Ven_4/documents/Ven_4-68-2/index.html> ;
+    owl:sameAs <http://monodicum/1df05037-1229-46c1-938d-37ed95ce924f> .

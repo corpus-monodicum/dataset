@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ven_4-76-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "76" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ven 4-73v-1S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ven 4-76-5" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "76" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "4f03d3a8-8a42-46e9-b6c1-ad2d303d6dac" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ven 4" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Mulier quid ploras quem quaeris" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "4f03d3a8-8a42-46e9-b6c1-ad2d303d6dac", "Ven 4-76-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ven_4> ;
+    dcterms:title "Ven 4-76-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4f03d3a8-8a42-46e9-b6c1-ad2d303d6dac>, <https://corpus-monodicum.github.io/dataset/sources/Ven_4/documents/Ven_4-76-5/index.html> ;
+    owl:sameAs <http://monodicum/4f03d3a8-8a42-46e9-b6c1-ad2d303d6dac> .

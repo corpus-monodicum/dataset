@@ -1,0 +1,219 @@
+{
+  "type": "cm-manuscript-export",
+  "schemaVersion": 1,
+  "exportedAt": "2026-11-03T02:09:56.063Z",
+  "exportedManuscripts": [
+    "Lo 15102"
+  ],
+  "data": {
+    "personalTables": [
+      {
+        "id": "1793645822580",
+        "name": "Lo 15102",
+        "source": "Lo 15102",
+        "notes": "",
+        "patterns": [
+          "*",
+          "*V",
+          "[*d]",
+          "[*Vd]",
+          "[*u]",
+          "[*ud]",
+          "[*du]",
+          "[*u]dd",
+          "*ddu",
+          "[*dL]",
+          "[*eO]",
+          "[*Qu]",
+          "*[uQu]",
+          "*SeS",
+          "*Vdd",
+          "*uuV",
+          "[*ddL]",
+          "*u",
+          "*dd",
+          "(Custos)",
+          "(Clef-C)",
+          "(Clef-F)",
+          "[*ueO]",
+          "*SeSu",
+          "*ddeO",
+          "[*eOdL]",
+          "[*udu]"
+        ],
+        "rows": [
+          {
+            "pattern": "*",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "*V",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*d]",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*Vd]",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*u]",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*ud]",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*du]",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*u]dd",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "*ddu",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*dL]",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*eO]",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*Qu]",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "*[uQu]",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "*SeS",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "*Vdd",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "*uuV",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*ddL]",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "*u",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "*dd",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "(Custos)",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "(Clef-C)",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "(Clef-F)",
+            "customId": "",
+            "notes": "",
+            "tier": "standard"
+          },
+          {
+            "pattern": "[*ueO]",
+            "customId": "",
+            "notes": "",
+            "tier": "expanded"
+          },
+          {
+            "pattern": "*SeSu",
+            "customId": "",
+            "notes": "",
+            "tier": "expanded"
+          },
+          {
+            "pattern": "*ddeO",
+            "customId": "",
+            "notes": "",
+            "tier": "expanded"
+          },
+          {
+            "pattern": "[*eOdL]",
+            "customId": "",
+            "notes": "",
+            "tier": "expanded"
+          },
+          {
+            "pattern": "[*udu]",
+            "customId": "",
+            "notes": "",
+            "tier": "expanded"
+          }
+        ],
+        "isPublished": true,
+        "fromProjects": true
+      }
+    ],
+    "regions": {},
+    "regionItems": {},
+    "manualLines": {},
+    "iiifLinks": {
+      "Lo 15102": "https://bl.digirati.io/iiif/ark:/81055/vdc_100165142472.0x000001?manifest=https://bl.digirati.io/iiif/ark:/81055/vdc_100165142472.0x000001"
+    }
+  }
+}

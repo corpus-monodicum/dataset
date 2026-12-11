@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_904-12v-19",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "12v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "23"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Pa 904-10v-9S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Christmas play"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "CT I (Nat III intr 62)^2"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 904-12v-19"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Matutin"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Nativitas domini"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "12v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "34c0c796-0134-4922-b03c-9f198df24f95"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 904"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Alleluia alleluia iam vere"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "19"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "34c0c796-0134-4922-b03c-9f198df24f95"
+    },
+    {
+      "@value": "Pa 904-12v-19"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_904"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 904-12v-19"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/34c0c796-0134-4922-b03c-9f198df24f95"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_904/documents/Pa_904-12v-19/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/34c0c796-0134-4922-b03c-9f198df24f95"
+    }
+  ]
+}

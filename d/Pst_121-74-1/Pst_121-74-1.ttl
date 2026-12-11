@@ -1,0 +1,35 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pst_121-74-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Beginn fehlt" ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Ecce sacerdos ... Zeno" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "74" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/FestUndGattung> "Ecce sacerdos ... Zeno intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ecce sacerdos ... Zeno intr 1 A 2 B (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pst 121-74-1" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Zeno" ;
+    <http://monodicum/documentFoliostart> "74" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "6bf33189-6809-457d-b28c-c24ac397a90f" ;
+    <http://monodicum/documentKommentar> "Lakune (nach Ritva, \"et principem\" - Forts. Von \"Statuit\", Psalm: Ecce sacerdos" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pst 121" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Chori sanctorum ... fratri" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "6bf33189-6809-457d-b28c-c24ac397a90f", "Pst 121-74-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pst_121> ;
+    dcterms:title "Pst 121-74-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6bf33189-6809-457d-b28c-c24ac397a90f>, <https://corpus-monodicum.github.io/dataset/sources/Pst_121/documents/Pst_121-74-1/index.html> ;
+    owl:sameAs <http://monodicum/6bf33189-6809-457d-b28c-c24ac397a90f> .

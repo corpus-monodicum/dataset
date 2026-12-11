@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/M%C3%BC_5539",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Bayerische Staatsbibliothek"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "München"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Clm 5539"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "14."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Mü 5539"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "14. Jh 1. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceFoliooffset": [
+    {
+      "@value": "pageNr+4"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Augustiner-Chorherrenstift"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Dießen"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Mü 5539"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "14."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Mü 5539"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Mü 5539"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Mü 5539"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Mü+5539"
+    }
+  ]
+}

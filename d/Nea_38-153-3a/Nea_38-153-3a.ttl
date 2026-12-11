@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Nea_38-153-3a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "153" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 32" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Nea 38-153-3a" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "153" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "620cdaeb-ac67-44ff-8cef-3813524f1dea" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Nea 38" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus ... dominus deus*" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "620cdaeb-ac67-44ff-8cef-3813524f1dea", "Nea 38-153-3a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Nea_38> ;
+    dcterms:title "Nea 38-153-3a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/620cdaeb-ac67-44ff-8cef-3813524f1dea>, <https://corpus-monodicum.github.io/dataset/sources/Nea_38/documents/Nea_38-153-3a/index.html> ;
+    owl:sameAs <http://monodicum/620cdaeb-ac67-44ff-8cef-3813524f1dea> .

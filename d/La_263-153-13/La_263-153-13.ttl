@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-153-13>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "153" ;
+    <http://monodicum/Endzeile> "16" ;
+    <http://monodicum/Referenz_auf_Spiel> "La 263-151-18S" ;
+    <http://monodicum/SpielName> "Joseph and his brothers" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Ohne Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-153-13" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFoliostart> "153" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "9e55612b-942d-4ec5-998e-0a62c7303d86" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hoc argento" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "9e55612b-942d-4ec5-998e-0a62c7303d86", "La 263-153-13" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-153-13" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9e55612b-942d-4ec5-998e-0a62c7303d86>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-153-13/index.html> ;
+    owl:sameAs <http://monodicum/9e55612b-942d-4ec5-998e-0a62c7303d86> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_55-14-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "14v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pad 55-12v-4S" ;
+    <http://monodicum/SpielName> "Presentation of Jesus" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 29" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 55-14-1" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFeier> "Prozession" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "14" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "6a15674c-1e71-4ba3-afb3-ce1a4ef05917" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 55" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Responsum accepit ... Christum domini et cum" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "6a15674c-1e71-4ba3-afb3-ce1a4ef05917", "Pad 55-14-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_55> ;
+    dcterms:title "Pad 55-14-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6a15674c-1e71-4ba3-afb3-ce1a4ef05917>, <https://corpus-monodicum.github.io/dataset/sources/Pad_55/documents/Pad_55-14-1/index.html> ;
+    owl:sameAs <http://monodicum/6a15674c-1e71-4ba3-afb3-ce1a4ef05917> .

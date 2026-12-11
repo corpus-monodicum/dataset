@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_47-14-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Dominus dixit" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "14" ;
+    <http://monodicum/Endzeile> "13" ;
+    <http://monodicum/FestUndGattung> "Nat I intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nat I intr 25 A 26 B 27 C D (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 47-14-5" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "1. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "14" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "8ca7e546-e719-4ba9-a4f2-11792292e390" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 47" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Exultate iusti" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "8ca7e546-e719-4ba9-a4f2-11792292e390", "Pad 47-14-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_47> ;
+    dcterms:title "Pad 47-14-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8ca7e546-e719-4ba9-a4f2-11792292e390>, <https://corpus-monodicum.github.io/dataset/sources/Pad_47/documents/Pad_47-14-5/index.html> ;
+    owl:sameAs <http://monodicum/8ca7e546-e719-4ba9-a4f2-11792292e390> .

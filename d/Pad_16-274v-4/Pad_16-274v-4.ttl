@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_16-274v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "274v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 49" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 16-274v-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "274v" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "4d4fc45a-9d83-4f08-a424-54a8447d03d7" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 16" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus ... dominus deus" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "4d4fc45a-9d83-4f08-a424-54a8447d03d7", "Pad 16-274v-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_16> ;
+    dcterms:title "Pad 16-274v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4d4fc45a-9d83-4f08-a424-54a8447d03d7>, <https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-274v-4/index.html> ;
+    owl:sameAs <http://monodicum/4d4fc45a-9d83-4f08-a424-54a8447d03d7> .

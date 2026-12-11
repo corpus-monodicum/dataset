@@ -1,0 +1,35 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-28-13a>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "28a" ;
+    <http://monodicum/Endzeile> "16" ;
+    <http://monodicum/Melodie_Quelle> "Trinitas (B)" ;
+    <http://monodicum/Melodie_Standard> "Benedicta" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 81" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-28-13a" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Trinitas" ;
+    <http://monodicum/documentFoliostart> "28" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textlos" ;
+    <http://monodicum/documentId> "843aaaa9-c936-4cc9-b186-aecb6cc6a383" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "843aaaa9-c936-4cc9-b186-aecb6cc6a383", "Ei 366-28-13a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-28-13a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/843aaaa9-c936-4cc9-b186-aecb6cc6a383>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-28-13a/index.html> ;
+    owl:sameAs <http://monodicum/843aaaa9-c936-4cc9-b186-aecb6cc6a383> .

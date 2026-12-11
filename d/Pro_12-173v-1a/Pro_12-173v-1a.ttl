@@ -1,0 +1,35 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-173v-1a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "173v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodie_Standard> "Occidentana" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 66" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-173v-1a" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Ascensio domini" ;
+    <http://monodicum/documentFoliostart> "173v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "a4652284-fdb0-4ce5-b44d-7eddb2d4a3a7" ;
+    <http://monodicum/documentKommentar> "Querverweis: cclxviii (268)" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Rex omnipotens*" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pro 12-173v-1a", "a4652284-fdb0-4ce5-b44d-7eddb2d4a3a7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-173v-1a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a4652284-fdb0-4ce5-b44d-7eddb2d4a3a7>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-173v-1a/index.html> ;
+    owl:sameAs <http://monodicum/a4652284-fdb0-4ce5-b44d-7eddb2d4a3a7> .

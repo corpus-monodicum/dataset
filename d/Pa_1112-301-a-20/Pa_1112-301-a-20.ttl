@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1112-301-a-20>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "301a" ;
+    <http://monodicum/Endzeile> "20" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 44, 216" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1112-301-a-20" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Marcellus" ;
+    <http://monodicum/documentFoliostart> "301-a" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "f13622da-8bae-478a-a0e9-67294146d751" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1112" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gaude superna civitas*" ;
+    <http://monodicum/documentZeilenstart> "20" ;
+    dcterms:identifier "Pa 1112-301-a-20", "f13622da-8bae-478a-a0e9-67294146d751" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1112> ;
+    dcterms:title "Pa 1112-301-a-20" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f13622da-8bae-478a-a0e9-67294146d751>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-301-a-20/index.html> ;
+    owl:sameAs <http://monodicum/f13622da-8bae-478a-a0e9-67294146d751> .

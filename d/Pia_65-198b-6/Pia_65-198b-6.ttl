@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pia_65-198b-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "198b" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 157" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pia 65-198b-6" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Michael" ;
+    <http://monodicum/documentFoliostart> "198b" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "a3a01199-aa84-48e1-af8c-579be1a6dfa0" ;
+    <http://monodicum/documentKommentar> "Festangabe unklar: IN DEDICATIONE ĘCCLESIĘ SANCTI MICHAHELIS ET DEINCEPS IN SECUNDA FERIA CUIUSQUE EBDOMADĘ USQUE AD ADUENTUM DOMINI NISI FESTUM UEL UIGILIA INTERUENERIT; Mail von AP, 22. 1.: das Michaelsfest (29.9.) ist der Weihetag einer Michaelskirche nördlich von Rom. Daher ist es in manchen Hss. als Dedicatio Michahelis oder Dedicatio angeli rubriziert. Das kannst Du also einfach ignorieren und unter Michael aufführen. Die Feria secunda bezieht sich vermutlich auf den auf Alkuin zurückgehenden Zyklus von Votivmessen für die Wochentage. Das ist eine Sekundärverwendung, die es vermutlich auch anderswo gibt; nur dass sie dort nicht in der Rubrik zum 29.9. genannt wird, sondern irgendwo im Anhang bei den Votivmessen. Ich würde das ebenfalls ignorieren." ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pia 65" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Benedicite dominum" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Pia 65-198b-6", "a3a01199-aa84-48e1-af8c-579be1a6dfa0" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pia_65> ;
+    dcterms:title "Pia 65-198b-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a3a01199-aa84-48e1-af8c-579be1a6dfa0>, <https://corpus-monodicum.github.io/dataset/sources/Pia_65/documents/Pia_65-198b-6/index.html> ;
+    owl:sameAs <http://monodicum/a3a01199-aa84-48e1-af8c-579be1a6dfa0> .

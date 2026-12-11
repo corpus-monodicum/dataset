@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_55-24-5b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "24" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pad 55-24-5-aS" ;
+    <http://monodicum/SpielName> "Planctus Mariae / Mary's Lament" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 8450" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 55-24-5b" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFesttag> "Feria VI in Parasceve" ;
+    <http://monodicum/documentFoliostart> "24" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "3051e47a-b707-4000-9a08-03047cb3d0ff" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 55" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agios o theos*" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "3051e47a-b707-4000-9a08-03047cb3d0ff", "Pad 55-24-5b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_55> ;
+    dcterms:title "Pad 55-24-5b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/3051e47a-b707-4000-9a08-03047cb3d0ff>, <https://corpus-monodicum.github.io/dataset/sources/Pad_55/documents/Pad_55-24-5b/index.html> ;
+    owl:sameAs <http://monodicum/3051e47a-b707-4000-9a08-03047cb3d0ff> .

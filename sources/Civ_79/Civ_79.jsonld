@@ -1,0 +1,92 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Civ_79",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Museo Archeologico Nazionale"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Cividale"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Ms. LXXIX"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "14., 15."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Civ 79"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "14. Jh – 15. Jh"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Cividale del Friuli"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen italienischer Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Civ 79"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "14., 15."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Civ 79"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Graduale, Tropar, Sequentiar"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Civ 79"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Civ 79"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Civ+79"
+    }
+  ]
+}

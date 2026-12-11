@@ -1,0 +1,22 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Pad_56>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Capitolare di Padova" ;
+    <http://monodicum/sourceBibliotheksort> "Padua" ;
+    <http://monodicum/sourceBibliothekssignatur> "C 56" ;
+    <http://monodicum/sourceCantus_century> "14., 15." ;
+    <http://monodicum/sourceCantus_siglum> "Pad 56" ;
+    <http://monodicum/sourceDatierung> "14. Jh – 15. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Padua" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Pad 56" ;
+    <http://monodicum/sourceJahrhundert> "14., 15." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Pad 56" ;
+    dcterms:identifier "Pad 56" ;
+    dcterms:title "Pad 56" ;
+    owl:sameAs <http://monodicum/Pad+56> .

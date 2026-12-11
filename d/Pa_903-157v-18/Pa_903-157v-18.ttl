@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-157v-18>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Statuit)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "158" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Statuit intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Statuit intr 184 A 112 E  [mel I D ext] 127 A 132 B 133 C 134 D F [mel I B] 131 A 128 B 129 C 130 D (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-157v-18" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Martialis" ;
+    <http://monodicum/documentFoliostart> "157v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "84e9955f-038c-4069-b6ad-1b58bbdf4687" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Iam patronis" ;
+    <http://monodicum/documentZeilenstart> "18" ;
+    dcterms:identifier "84e9955f-038c-4069-b6ad-1b58bbdf4687", "Pa 903-157v-18" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-157v-18" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/84e9955f-038c-4069-b6ad-1b58bbdf4687>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-157v-18/index.html> ;
+    owl:sameAs <http://monodicum/84e9955f-038c-4069-b6ad-1b58bbdf4687> .

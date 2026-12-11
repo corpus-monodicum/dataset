@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Sol_596-113-1c>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "113" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Referenz_auf_Spiel> "Sol 596-109-3S" ;
+    <http://monodicum/SpielName> "Pentecost" ;
+    <http://monodicum/Startposition> "c" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Sol 596-113-1c" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Prozession" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "113" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Oratio" ;
+    <http://monodicum/documentId> "fb27480f-67af-4656-b6f1-42b6e41bc13a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Sol 596" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Deus qui pro nobis" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Sol 596-113-1c", "fb27480f-67af-4656-b6f1-42b6e41bc13a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Sol_596> ;
+    dcterms:title "Sol 596-113-1c" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/fb27480f-67af-4656-b6f1-42b6e41bc13a>, <https://corpus-monodicum.github.io/dataset/sources/Sol_596/documents/Sol_596-113-1c/index.html> ;
+    owl:sameAs <http://monodicum/fb27480f-67af-4656-b6f1-42b6e41bc13a> .

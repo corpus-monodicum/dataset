@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mod_16-13v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "13v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 47: 1A 1B 1C 2A 2B 2C 3A 3B 3C" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mod 16-13v-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "13v" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "a7d9e50c-0db2-4f25-88a5-68cdc3fe0e84" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mod 16" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "Mod 16-13v-4", "a7d9e50c-0db2-4f25-88a5-68cdc3fe0e84" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mod_16> ;
+    dcterms:title "Mod 16-13v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a7d9e50c-0db2-4f25-88a5-68cdc3fe0e84>, <https://corpus-monodicum.github.io/dataset/sources/Mod_16/documents/Mod_16-13v-4/index.html> ;
+    owl:sameAs <http://monodicum/a7d9e50c-0db2-4f25-88a5-68cdc3fe0e84> .

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_55-44-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "44" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pad 55-41-4S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 55-44-5" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "44" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Te deum" ;
+    <http://monodicum/documentId> "75c00fb9-d926-4f07-9212-fa4b54b6d6f2" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 55" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Te deum laudamus*" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "75c00fb9-d926-4f07-9212-fa4b54b6d6f2", "Pad 55-44-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_55> ;
+    dcterms:title "Pad 55-44-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/75c00fb9-d926-4f07-9212-fa4b54b6d6f2>, <https://corpus-monodicum.github.io/dataset/sources/Pad_55/documents/Pad_55-44-5/index.html> ;
+    owl:sameAs <http://monodicum/75c00fb9-d926-4f07-9212-fa4b54b6d6f2> .

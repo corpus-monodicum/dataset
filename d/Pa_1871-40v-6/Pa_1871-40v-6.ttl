@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-40v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Nos autem gloriari)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "40v" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/FestUndGattung> "Nos autem intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nos autem intr 4 A 5 B 6 C (CT X App.)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-40v-6" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Sancta crux" ;
+    <http://monodicum/documentFoliostart> "40v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "60b6c6dc-fe0a-4d45-851b-b2a51df3daa1" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Perspicuae" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "60b6c6dc-fe0a-4d45-851b-b2a51df3daa1", "Pa 1871-40v-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-40v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/60b6c6dc-fe0a-4d45-851b-b2a51df3daa1>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-40v-6/index.html> ;
+    owl:sameAs <http://monodicum/60b6c6dc-fe0a-4d45-851b-b2a51df3daa1> .

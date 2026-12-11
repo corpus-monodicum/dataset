@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Lo_4-14v-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "16" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 142" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 47, 13" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Lo 4-14v-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "14v" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "27926db3-f3ae-4720-9aa7-409a88f9c5c2" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Lo 4" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie deus sempiterne" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "27926db3-f3ae-4720-9aa7-409a88f9c5c2", "Lo 4-14v-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Lo_4> ;
+    dcterms:title "Lo 4-14v-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/27926db3-f3ae-4720-9aa7-409a88f9c5c2>, <https://corpus-monodicum.github.io/dataset/sources/Lo_4/documents/Lo_4-14v-2/index.html> ;
+    owl:sameAs <http://monodicum/27926db3-f3ae-4720-9aa7-409a88f9c5c2> .

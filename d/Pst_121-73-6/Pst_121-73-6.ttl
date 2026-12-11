@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pst_121-73-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "7" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodie_Standard> "Eia turma" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 118; AH 53, 115" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pst 121-73-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Omnes sancti" ;
+    <http://monodicum/documentFoliostart> "73" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "2a73fb4d-c6a3-4d40-9173-746ae6659657" ;
+    <http://monodicum/documentKommentar> "Ende in SeZ 2" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pst 121" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Christo inclita" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "2a73fb4d-c6a3-4d40-9173-746ae6659657", "Pst 121-73-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pst_121> ;
+    dcterms:title "Pst 121-73-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2a73fb4d-c6a3-4d40-9173-746ae6659657>, <https://corpus-monodicum.github.io/dataset/sources/Pst_121/documents/Pst_121-73-6/index.html> ;
+    owl:sameAs <http://monodicum/2a73fb4d-c6a3-4d40-9173-746ae6659657> .

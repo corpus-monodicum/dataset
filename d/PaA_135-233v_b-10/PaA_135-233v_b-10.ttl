@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/PaA_135-233v_b-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "233v b" ;
+    <http://monodicum/Endzeile> "13" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Ohne Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "PaA 135-233v b-10" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "233v b" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "3fc2c690-a418-4b66-8c91-b43a02aba6bf" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "PaA 135" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "3fc2c690-a418-4b66-8c91-b43a02aba6bf", "PaA 135-233v b-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/PaA_135> ;
+    dcterms:title "PaA 135-233v b-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/3fc2c690-a418-4b66-8c91-b43a02aba6bf>, <https://corpus-monodicum.github.io/dataset/sources/PaA_135/documents/PaA_135-233v_b-10/index.html> ;
+    owl:sameAs <http://monodicum/3fc2c690-a418-4b66-8c91-b43a02aba6bf> .

@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Int_5-66-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "67" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Protexisti intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Protexisti intr 27 A 28 B 29 C 30 D 32 E A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Int 5-66-5" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Victor Mediolanensis" ;
+    <http://monodicum/documentFoliostart> "66" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "0eae1b26-c21d-49bf-998c-0826c8006bf2" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Int 5" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Pro membris canit" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "0eae1b26-c21d-49bf-998c-0826c8006bf2", "Int 5-66-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Int_5> ;
+    dcterms:title "Int 5-66-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/0eae1b26-c21d-49bf-998c-0826c8006bf2>, <https://corpus-monodicum.github.io/dataset/sources/Int_5/documents/Int_5-66-5/index.html> ;
+    owl:sameAs <http://monodicum/0eae1b26-c21d-49bf-998c-0826c8006bf2> .

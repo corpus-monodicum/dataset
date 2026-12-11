@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-215-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "215v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 9, 30" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-215-11" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Inventio crucis" ;
+    <http://monodicum/documentFoliostart> "215" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "4779ce79-5e4a-4e33-8484-77d7ad22ee9a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laudamus te" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "4779ce79-5e4a-4e33-8484-77d7ad22ee9a", "Pa 1235-215-11" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-215-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4779ce79-5e4a-4e33-8484-77d7ad22ee9a>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-215-11/index.html> ;
+    owl:sameAs <http://monodicum/4779ce79-5e4a-4e33-8484-77d7ad22ee9a> .

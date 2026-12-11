@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_1340-163-9a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "163" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 41" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 1340-163-9a" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Defuncti" ;
+    <http://monodicum/documentFoliostart> "163" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "f621d568-08c6-4e2c-861b-d7e031e0a9ba" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 1340" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus ... dominus deus*" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "Pad 1340-163-9a", "f621d568-08c6-4e2c-861b-d7e031e0a9ba" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_1340> ;
+    dcterms:title "Pad 1340-163-9a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f621d568-08c6-4e2c-861b-d7e031e0a9ba>, <https://corpus-monodicum.github.io/dataset/sources/Pad_1340/documents/Pad_1340-163-9a/index.html> ;
+    owl:sameAs <http://monodicum/f621d568-08c6-4e2c-861b-d7e031e0a9ba> .

@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pia_65-230v-a-14>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Tui sunt caeli" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "230v-b" ;
+    <http://monodicum/Endzeile> "18" ;
+    <http://monodicum/FestUndGattung> "Nat III off" ;
+    <http://monodicum/documentBibliographischerverweis> "Nat III off 2 A B 48 C 10 D 9 E B (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pia 65-230v-a-14" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "230v-a" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "07928240-e1a6-4f14-acb1-0df3d53e05cd" ;
+    <http://monodicum/documentKommentar> "Primär komplett enthalten" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pia 65" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Tui sunt caeli ... orbem" ;
+    <http://monodicum/documentZeilenstart> "14" ;
+    dcterms:identifier "07928240-e1a6-4f14-acb1-0df3d53e05cd", "Pia 65-230v-a-14" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pia_65> ;
+    dcterms:title "Pia 65-230v-a-14" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/07928240-e1a6-4f14-acb1-0df3d53e05cd>, <https://corpus-monodicum.github.io/dataset/sources/Pia_65/documents/Pia_65-230v-a-14/index.html> ;
+    owl:sameAs <http://monodicum/07928240-e1a6-4f14-acb1-0df3d53e05cd> .

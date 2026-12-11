@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-54v-12a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "Ite missa est" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "54v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodiennummer_Katalog> "Eifrig/Pfisterer 427A" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-54v-12a" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "54v" ;
+    <http://monodicum/documentGattung1> "Ite missa est" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "53c34774-42c2-4190-9296-27497971790b" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ite missa est" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "53c34774-42c2-4190-9296-27497971790b", "Ut 417-54v-12a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-54v-12a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/53c34774-42c2-4190-9296-27497971790b>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-54v-12a/index.html> ;
+    owl:sameAs <http://monodicum/53c34774-42c2-4190-9296-27497971790b> .

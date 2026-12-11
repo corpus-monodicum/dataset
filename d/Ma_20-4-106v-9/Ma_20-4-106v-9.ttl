@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_20-4-106v-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "106v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ma 20-4-105v-3S" ;
+    <http://monodicum/SpielName> "Journey to Emmaus" ;
+    <http://monodicum/documentBibliographischerverweis> "vgl. CAO 3943" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 20-4-106v-9" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Vesper" ;
+    <http://monodicum/documentFesttag> "Pascha; Feria II post Pascha" ;
+    <http://monodicum/documentFoliostart> "106v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "4d23a8b0-f0da-4800-ab71-eaa8a028d222" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 20-4" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Nonne cor nostrum" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "4d23a8b0-f0da-4800-ab71-eaa8a028d222", "Ma 20-4-106v-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_20-4> ;
+    dcterms:title "Ma 20-4-106v-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4d23a8b0-f0da-4800-ab71-eaa8a028d222>, <https://corpus-monodicum.github.io/dataset/sources/Ma_20-4/documents/Ma_20-4-106v-9/index.html> ;
+    owl:sameAs <http://monodicum/4d23a8b0-f0da-4800-ab71-eaa8a028d222> .

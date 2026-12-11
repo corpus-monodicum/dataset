@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-150v-19>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "150v" ;
+    <http://monodicum/Endzeile> "21" ;
+    <http://monodicum/Referenz_auf_Spiel> "La 263-149-23S" ;
+    <http://monodicum/SpielName> "Magi play" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "vgl. CAO 7713" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-150v-19" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFoliostart> "150v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Responsorium" ;
+    <http://monodicum/documentId> "38fd40a2-6d4d-4156-b511-e39439893f26" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quare non defendis" ;
+    <http://monodicum/documentZeilenstart> "19" ;
+    dcterms:identifier "38fd40a2-6d4d-4156-b511-e39439893f26", "La 263-150v-19" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-150v-19" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/38fd40a2-6d4d-4156-b511-e39439893f26>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-150v-19/index.html> ;
+    owl:sameAs <http://monodicum/38fd40a2-6d4d-4156-b511-e39439893f26> .

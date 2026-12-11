@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-195-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Domine deus)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "195" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/FestUndGattung> "Ded off" ;
+    <http://monodicum/documentBibliographischerverweis> "Ded off 15 A 16 B 17 C (CT VIII)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-195-3" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "195" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "dc7941c1-7a7e-4351-a096-e9afc8c6b8dd" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Affatur Salomon" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "Apt 17-195-3", "dc7941c1-7a7e-4351-a096-e9afc8c6b8dd" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-195-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/dc7941c1-7a7e-4351-a096-e9afc8c6b8dd>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-195-3/index.html> ;
+    owl:sameAs <http://monodicum/dc7941c1-7a7e-4351-a096-e9afc8c6b8dd> .

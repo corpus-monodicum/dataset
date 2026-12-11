@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_289-117-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "117" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ma 289-117-7S" ;
+    <http://monodicum/SpielName> "Journey to Emmaus" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 51, 89" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 289-117-7" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFesttag> "Feria II post Pascha" ;
+    <http://monodicum/documentFoliostart> "117" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Hymnus" ;
+    <http://monodicum/documentId> "349f7dba-c889-4554-b05a-aa94b5a538c6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 289" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Iesu nostra redemptio*" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "349f7dba-c889-4554-b05a-aa94b5a538c6", "Ma 289-117-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_289> ;
+    dcterms:title "Ma 289-117-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/349f7dba-c889-4554-b05a-aa94b5a538c6>, <https://corpus-monodicum.github.io/dataset/sources/Ma_289/documents/Ma_289-117-7/index.html> ;
+    owl:sameAs <http://monodicum/349f7dba-c889-4554-b05a-aa94b5a538c6> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-148-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Tui sunt)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "148" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/FestUndGattung> "Nat III off" ;
+    <http://monodicum/documentBibliographischerverweis> "Nat III off 17 A 18 B 19 C 6 D (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-148-10" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "148" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "2829b64c-a3cc-451e-9266-0b7bbfbeb656" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Qui es sine" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "2829b64c-a3cc-451e-9266-0b7bbfbeb656", "Pa 903-148-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-148-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2829b64c-a3cc-451e-9266-0b7bbfbeb656>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-148-10/index.html> ;
+    owl:sameAs <http://monodicum/2829b64c-a3cc-451e-9266-0b7bbfbeb656> .

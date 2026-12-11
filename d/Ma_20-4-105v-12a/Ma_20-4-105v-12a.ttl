@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_20-4-105v-12a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "105v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ma 20-4-105v-3S" ;
+    <http://monodicum/SpielName> "Journey to Emmaus" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 51, 89" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 20-4-105v-12a" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Vesper" ;
+    <http://monodicum/documentFesttag> "Pascha; Feria II post Pascha" ;
+    <http://monodicum/documentFoliostart> "105v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Hymnus" ;
+    <http://monodicum/documentId> "8fe631a7-ea14-46c4-9987-a99387ffd666" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 20-4" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Iesu nostra redemptio*" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "8fe631a7-ea14-46c4-9987-a99387ffd666", "Ma 20-4-105v-12a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_20-4> ;
+    dcterms:title "Ma 20-4-105v-12a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8fe631a7-ea14-46c4-9987-a99387ffd666>, <https://corpus-monodicum.github.io/dataset/sources/Ma_20-4/documents/Ma_20-4-105v-12a/index.html> ;
+    owl:sameAs <http://monodicum/8fe631a7-ea14-46c4-9987-a99387ffd666> .

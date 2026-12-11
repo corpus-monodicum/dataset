@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-256v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "256v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Quoniam deus minor" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 220" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-256v-7" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "256v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textlos" ;
+    <http://monodicum/documentId> "d5e5f727-6fc5-4a0a-81b2-c2600aae44c3" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Pro 12-256v-7", "d5e5f727-6fc5-4a0a-81b2-c2600aae44c3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-256v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d5e5f727-6fc5-4a0a-81b2-c2600aae44c3>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-256v-7/index.html> ;
+    owl:sameAs <http://monodicum/d5e5f727-6fc5-4a0a-81b2-c2600aae44c3> .

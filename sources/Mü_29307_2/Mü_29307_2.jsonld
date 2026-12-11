@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/M%C3%BC_29307_2",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Bayerische Staatsbibliothek"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "München"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Clm 29307(2"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "12."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Mü 29307(2"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "12. Jh 2. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceFoliooffset": [
+    {
+      "@value": "pageNr+1"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Augustiner-Chorherrenstift"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Freising (Diözese) möglicherweise Indersdorf"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Mü 29307(2"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "12."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Mü 29307(2"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Fragment: Prozessionsantiphonen, Introitus-Tropen, Ordinariumsmelodien mit Tropen"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Mü 29307(2"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Mü 29307(2"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Mü+29307(2"
+    }
+  ]
+}

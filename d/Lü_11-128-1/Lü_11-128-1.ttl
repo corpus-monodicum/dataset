@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/L%C3%BC_11-128-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "128" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Standard> "Ostende minor" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 10" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Lü 11-128-1" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "128" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "8840e9a4-b29f-412a-9a60-9d71f12d128e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Lü 11" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Grates nunc omnes" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "8840e9a4-b29f-412a-9a60-9d71f12d128e", "Lü 11-128-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/L%C3%BC_11> ;
+    dcterms:title "Lü 11-128-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8840e9a4-b29f-412a-9a60-9d71f12d128e>, <https://corpus-monodicum.github.io/dataset/sources/L%C3%BC_11/documents/L%C3%BC_11-128-1/index.html> ;
+    owl:sameAs <http://monodicum/8840e9a4-b29f-412a-9a60-9d71f12d128e> .

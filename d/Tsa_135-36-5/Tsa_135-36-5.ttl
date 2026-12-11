@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Tsa_135-36-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "36v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 136" ;
+    <http://monodicum/documentBibliographischerverweis> "CT IV deest: 1 A B 2 C D 3 E" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Tsa 135-36-5" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "36" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "db4e127a-ca99-4154-a7ca-7b2316bdb596" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Tsa 135" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Mitis agnus" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "Tsa 135-36-5", "db4e127a-ca99-4154-a7ca-7b2316bdb596" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Tsa_135> ;
+    dcterms:title "Tsa 135-36-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/db4e127a-ca99-4154-a7ca-7b2316bdb596>, <https://corpus-monodicum.github.io/dataset/sources/Tsa_135/documents/Tsa_135-36-5/index.html> ;
+    owl:sameAs <http://monodicum/db4e127a-ca99-4154-a7ca-7b2316bdb596> .

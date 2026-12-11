@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Pa_909>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque nationale de France" ;
+    <http://monodicum/sourceBibliotheksort> "Paris" ;
+    <http://monodicum/sourceBibliothekssignatur> "Lat. 909" ;
+    <http://monodicum/sourceCantus_century> "11." ;
+    <http://monodicum/sourceCantus_siglum> "Pa 909" ;
+    <http://monodicum/sourceDatierung> "11. Jh 1. Drittel" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+8" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Abtei Saint-Martial, möglicherweise für Saint-Martin" ;
+    <http://monodicum/sourceHerkunftsort> "Limoges" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen französischer Herkunft" ;
+    <http://monodicum/sourceId> "Pa 909" ;
+    <http://monodicum/sourceJahrhundert> "11." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Pa 909" ;
+    <http://monodicum/sourceQuellentyp> "Tropar, Mess- und Offiziumsgesänge, Sequentiar, Prosen, Prozessionar, Offertoriale, Tonar" ;
+    dcterms:identifier "Pa 909" ;
+    dcterms:title "Pa 909" ;
+    owl:sameAs <http://monodicum/Pa+909> .

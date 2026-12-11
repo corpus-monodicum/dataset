@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/WiSch_4~5-B-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Viri Galilaei Intr.)" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "B" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Ascens intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ascens intr 11 A 12 B 13 C D 14 A (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "WiSch 4/5-B-1" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Ascensio domini" ;
+    <http://monodicum/documentFoliostart> "B" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "cd0fde62-2554-4594-bde8-c384ca0f273a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "WiSch 4/5" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Cum dominus" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "WiSch 4/5-B-1", "cd0fde62-2554-4594-bde8-c384ca0f273a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/WiSch_4_5> ;
+    dcterms:title "WiSch 4/5-B-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/cd0fde62-2554-4594-bde8-c384ca0f273a>, <https://corpus-monodicum.github.io/dataset/sources/WiSch_4_5/documents/WiSch_4_5-B-1/index.html> ;
+    owl:sameAs <http://monodicum/cd0fde62-2554-4594-bde8-c384ca0f273a> .

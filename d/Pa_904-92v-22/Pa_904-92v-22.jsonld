@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pa_904-92v-22",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "92v"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "26"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Pa 904-90v-10S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Good Friday / Adoration of the Cross"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "CAO 5061"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pa 904-92v-22"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "CM V-1"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Officium adorande crucis"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Feria VI in Parasceve"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "92v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Antiphon"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "389d7dea-6e90-484e-8099-29eb9bc65876"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pa 904"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Super omnia ligna"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "22"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "389d7dea-6e90-484e-8099-29eb9bc65876"
+    },
+    {
+      "@value": "Pa 904-92v-22"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pa_904"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 904-92v-22"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/389d7dea-6e90-484e-8099-29eb9bc65876"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pa_904/documents/Pa_904-92v-22/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/389d7dea-6e90-484e-8099-29eb9bc65876"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-36v-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Beatus servus)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "36v" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Beatus servus com" ;
+    <http://monodicum/documentBibliographischerverweis> "Beatus servus com 3 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-36v-2" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Martinus" ;
+    <http://monodicum/documentFoliostart> "36v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "785872d6-f8ed-49dc-8a27-039273a3bfe7" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hic dictis" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "785872d6-f8ed-49dc-8a27-039273a3bfe7", "Pa 1871-36v-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-36v-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/785872d6-f8ed-49dc-8a27-039273a3bfe7>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-36v-2/index.html> ;
+    owl:sameAs <http://monodicum/785872d6-f8ed-49dc-8a27-039273a3bfe7> .

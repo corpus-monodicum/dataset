@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1138-69-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "70v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Eia turma" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 101" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1138-69-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "69" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "33620875-1a4f-4255-b6af-5c77843f960a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1138" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Claris vocibus inclita" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "33620875-1a4f-4255-b6af-5c77843f960a", "Pa 1138-69-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1138> ;
+    dcterms:title "Pa 1138-69-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/33620875-1a4f-4255-b6af-5c77843f960a>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1138/documents/Pa_1138-69-6/index.html> ;
+    owl:sameAs <http://monodicum/33620875-1a4f-4255-b6af-5c77843f960a> .

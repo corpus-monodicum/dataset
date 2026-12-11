@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-154-21>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Nos autem gloriari)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "154v" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Nos autem intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nos autem intr 15 A 16 B 17 C 18 D E 21 F (CT X B. App.)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-154-21" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Sancta crux" ;
+    <http://monodicum/documentFoliostart> "154" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "f2ce3b49-e0cf-4375-97a7-1002087a8ed0" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Glorientur cuncti fideles" ;
+    <http://monodicum/documentZeilenstart> "21" ;
+    dcterms:identifier "Pa 903-154-21", "f2ce3b49-e0cf-4375-97a7-1002087a8ed0" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-154-21" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f2ce3b49-e0cf-4375-97a7-1002087a8ed0>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-154-21/index.html> ;
+    owl:sameAs <http://monodicum/f2ce3b49-e0cf-4375-97a7-1002087a8ed0> .

@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/SCan_7-248v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Gionata Brusa" ;
+    <http://monodicum/Endseite> "249v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodie_Standard> "Captiva" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 67" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "SCan 7-248v-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Ascensio domini" ;
+    <http://monodicum/documentFoliostart> "248v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "557524db-355b-46de-9022-5ab160cf0773" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "SCan 7" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Summi triumphum" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "557524db-355b-46de-9022-5ab160cf0773", "SCan 7-248v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/SCan_7> ;
+    dcterms:title "SCan 7-248v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/557524db-355b-46de-9022-5ab160cf0773>, <https://corpus-monodicum.github.io/dataset/sources/SCan_7/documents/SCan_7-248v-1/index.html> ;
+    owl:sameAs <http://monodicum/557524db-355b-46de-9022-5ab160cf0773> .

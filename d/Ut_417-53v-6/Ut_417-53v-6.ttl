@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-53v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "53v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 49" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-53v-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "53v" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "f39da75f-4f9f-4443-b7b8-9ac87060b0e5" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus ... dominus deus" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Ut 417-53v-6", "f39da75f-4f9f-4443-b7b8-9ac87060b0e5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-53v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f39da75f-4f9f-4443-b7b8-9ac87060b0e5>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-53v-6/index.html> ;
+    owl:sameAs <http://monodicum/f39da75f-4f9f-4443-b7b8-9ac87060b0e5> .

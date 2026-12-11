@@ -1,0 +1,77 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Ven_4",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Biblioteca Santa Maria della Consolazione"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Venezia"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Ms. Lit. 4"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "15."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Ven 4"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Aquileia (möglicherweise)"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Ven 4"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "15."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Ven 4"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Ven 4"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ven 4"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Ven+4"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/M%C3%BCU_156-36v-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "36v" ;
+    <http://monodicum/Endzeile> "13" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 44" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "MüU 156-36v-9" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Feria V in quadragesima" ;
+    <http://monodicum/documentFoliostart> "36v" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "8b155ecd-1062-4858-ae17-31d757acfeb1" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "MüU 156" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Confessio" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "8b155ecd-1062-4858-ae17-31d757acfeb1", "MüU 156-36v-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/M%C3%BCU_156> ;
+    dcterms:title "MüU 156-36v-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8b155ecd-1062-4858-ae17-31d757acfeb1>, <https://corpus-monodicum.github.io/dataset/sources/M%C3%BCU_156/documents/M%C3%BCU_156-36v-9/index.html> ;
+    owl:sameAs <http://monodicum/8b155ecd-1062-4858-ae17-31d757acfeb1> .

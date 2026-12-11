@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1118-160-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "160v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Quoniam deus minor" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 136" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1118-160-1" ;
+    <http://monodicum/documentFesttag> "Innocentes" ;
+    <http://monodicum/documentFoliostart> "160" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "c3b6141a-5814-4776-998a-551eb9edcf6c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1118" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Rex magne deus" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 1118-160-1", "c3b6141a-5814-4776-998a-551eb9edcf6c" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1118> ;
+    dcterms:title "Pa 1118-160-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c3b6141a-5814-4776-998a-551eb9edcf6c>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1118/documents/Pa_1118-160-1/index.html> ;
+    owl:sameAs <http://monodicum/c3b6141a-5814-4776-998a-551eb9edcf6c> .

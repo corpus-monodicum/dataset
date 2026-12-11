@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1112-260v-a-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "260v-a" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodie_Standard> "Aurea" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 1" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1112-260v-a-12" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "1. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "260v-a" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "0fe72eff-85e4-4399-a9d2-64a905e910fe" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1112" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Salus aeterna indeficiens*" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "0fe72eff-85e4-4399-a9d2-64a905e910fe", "Pa 1112-260v-a-12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1112> ;
+    dcterms:title "Pa 1112-260v-a-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/0fe72eff-85e4-4399-a9d2-64a905e910fe>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-260v-a-12/index.html> ;
+    owl:sameAs <http://monodicum/0fe72eff-85e4-4399-a9d2-64a905e910fe> .

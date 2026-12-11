@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/K%C3%B6n_D-287b-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Kön D-23v-b-19" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "287b" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/FestUndGattung> "Steph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph intr 28 A 42 B 43 C 44 D (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Kön D-287b-2" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "287b" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "c3b9b055-93cd-461e-9fb2-e341b4758bbe" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Kön D" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Eia conlevitae" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "Kön D-287b-2", "c3b9b055-93cd-461e-9fb2-e341b4758bbe" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/K%C3%B6n_D> ;
+    dcterms:title "Kön D-287b-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c3b9b055-93cd-461e-9fb2-e341b4758bbe>, <https://corpus-monodicum.github.io/dataset/sources/K%C3%B6n_D/documents/K%C3%B6n_D-287b-2/index.html> ;
+    owl:sameAs <http://monodicum/c3b9b055-93cd-461e-9fb2-e341b4758bbe> .

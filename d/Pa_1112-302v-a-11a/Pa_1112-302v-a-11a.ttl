@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1112-302v-a-11a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "302v-a" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 55, 24" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1112-302v-a-11a" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Caecilia" ;
+    <http://monodicum/documentFoliostart> "302v-a" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "fbe2e1bf-97e7-43d1-a31e-f710ba3944b6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1112" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Virgines egregiae*" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "Pa 1112-302v-a-11a", "fbe2e1bf-97e7-43d1-a31e-f710ba3944b6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1112> ;
+    dcterms:title "Pa 1112-302v-a-11a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/fbe2e1bf-97e7-43d1-a31e-f710ba3944b6>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-302v-a-11a/index.html> ;
+    owl:sameAs <http://monodicum/fbe2e1bf-97e7-43d1-a31e-f710ba3944b6> .

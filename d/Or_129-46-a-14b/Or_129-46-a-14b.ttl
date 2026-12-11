@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Or_129-46-a-14b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "46" ;
+    <http://monodicum/Endzeile> "14" ;
+    <http://monodicum/Referenz_auf_Spiel> "Or 129-46-a-11S" ;
+    <http://monodicum/SpielName> "Ascension play" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Or 129-46-a-14b" ;
+    <http://monodicum/documentFesttag> "Ascensio domini" ;
+    <http://monodicum/documentFoliostart> "46-a" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Oratio" ;
+    <http://monodicum/documentId> "1a3c2ada-2ba5-4ed4-943a-6f9f45682e31" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Or 129" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentZeilenstart> "14" ;
+    dcterms:identifier "1a3c2ada-2ba5-4ed4-943a-6f9f45682e31", "Or 129-46-a-14b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Or_129> ;
+    dcterms:title "Or 129-46-a-14b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1a3c2ada-2ba5-4ed4-943a-6f9f45682e31>, <https://corpus-monodicum.github.io/dataset/sources/Or_129/documents/Or_129-46-a-14b/index.html> ;
+    owl:sameAs <http://monodicum/1a3c2ada-2ba5-4ed4-943a-6f9f45682e31> .

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-20v-6a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "20v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "Mater" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 104" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-20v-6a" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Assumptio Mariae" ;
+    <http://monodicum/documentFoliostart> "20v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "86f70a63-f031-4dd6-b38c-197c59ae30a4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Congaudent angelorum chori*" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "86f70a63-f031-4dd6-b38c-197c59ae30a4", "Ut 417-20v-6a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-20v-6a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/86f70a63-f031-4dd6-b38c-197c59ae30a4>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-20v-6a/index.html> ;
+    owl:sameAs <http://monodicum/86f70a63-f031-4dd6-b38c-197c59ae30a4> .

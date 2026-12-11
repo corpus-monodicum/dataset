@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_909-24v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Terra" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "24v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Resurr off" ;
+    <http://monodicum/documentBibliographischerverweis> "Resurr off 1 A 9 B 27 C 10 D (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 909-24v-6" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "24v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "2c44e6e8-d96e-4040-98a2-ff4097ea5ffd" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 909" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ab increpatione" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "2c44e6e8-d96e-4040-98a2-ff4097ea5ffd", "Pa 909-24v-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_909> ;
+    dcterms:title "Pa 909-24v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2c44e6e8-d96e-4040-98a2-ff4097ea5ffd>, <https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-24v-6/index.html> ;
+    owl:sameAs <http://monodicum/2c44e6e8-d96e-4040-98a2-ff4097ea5ffd> .

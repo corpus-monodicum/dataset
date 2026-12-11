@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Sol_596-58v-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "59" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Referenz_auf_Spiel> "Sol 596-54v-1S" ;
+    <http://monodicum/SpielName> "Elevation of the cross" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 1796" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Sol 596-58v-2" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Elevatio crucis" ;
+    <http://monodicum/documentFesttag> "Sabbatum sanctum" ;
+    <http://monodicum/documentFoliostart> "58v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "17f9c28c-0d5a-44e6-9ed8-db2dcf688493" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Sol 596" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Christus resurgens" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "17f9c28c-0d5a-44e6-9ed8-db2dcf688493", "Sol 596-58v-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Sol_596> ;
+    dcterms:title "Sol 596-58v-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/17f9c28c-0d5a-44e6-9ed8-db2dcf688493>, <https://corpus-monodicum.github.io/dataset/sources/Sol_596/documents/Sol_596-58v-2/index.html> ;
+    owl:sameAs <http://monodicum/17f9c28c-0d5a-44e6-9ed8-db2dcf688493> .

@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-3v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "3v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/Melodie_Standard> "(Gaudent ecce)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-3v-7" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "3v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textlos" ;
+    <http://monodicum/documentId> "5cc129e0-d9c3-4dbc-9a79-701e0049594a" ;
+    <http://monodicum/documentKommentar> "Nachtrag" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "5cc129e0-d9c3-4dbc-9a79-701e0049594a", "Pa 1871-3v-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-3v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/5cc129e0-d9c3-4dbc-9a79-701e0049594a>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-3v-7/index.html> ;
+    owl:sameAs <http://monodicum/5cc129e0-d9c3-4dbc-9a79-701e0049594a> .

@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-152-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Os iusti)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "152" ;
+    <http://monodicum/Endzeile> "25" ;
+    <http://monodicum/FestUndGattung> "Os iusti intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Os iusti intr 9 A 10 B 11 C D [mel VI B abbr] 36 A 37 B 38 C E [mel VI B] 1 A 2 B 3 (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-152-11" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Benedictus" ;
+    <http://monodicum/documentFoliostart> "152" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "dd096d52-56c0-4c0a-8710-f583daa4aa85" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "In iubilo vocis" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "Pa 903-152-11", "dd096d52-56c0-4c0a-8710-f583daa4aa85" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-152-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/dd096d52-56c0-4c0a-8710-f583daa4aa85>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-152-11/index.html> ;
+    owl:sameAs <http://monodicum/dd096d52-56c0-4c0a-8710-f583daa4aa85> .

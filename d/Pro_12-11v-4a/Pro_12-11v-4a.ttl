@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-11v-4a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "11v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Standard> "Adducentur" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 4" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-11v-4a" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dominica IV adventus" ;
+    <http://monodicum/documentFoliostart> "11v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "c4f0d915-9219-4c50-8976-f97b9c16fe36" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Iubilemus omnes una*" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "Pro 12-11v-4a", "c4f0d915-9219-4c50-8976-f97b9c16fe36" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-11v-4a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c4f0d915-9219-4c50-8976-f97b9c16fe36>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-11v-4a/index.html> ;
+    owl:sameAs <http://monodicum/c4f0d915-9219-4c50-8976-f97b9c16fe36> .

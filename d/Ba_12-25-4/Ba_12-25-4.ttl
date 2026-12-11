@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ba_12-25-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "25v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 192" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ba 12-25-4" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Michael" ;
+    <http://monodicum/documentFoliostart> "25" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "0ca6580b-5a80-41f3-a6e4-efa2fb4b4f46" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ba 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Summi regis archangele" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "0ca6580b-5a80-41f3-a6e4-efa2fb4b4f46", "Ba 12-25-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ba_12> ;
+    dcterms:title "Ba 12-25-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/0ca6580b-5a80-41f3-a6e4-efa2fb4b4f46>, <https://corpus-monodicum.github.io/dataset/sources/Ba_12/documents/Ba_12-25-4/index.html> ;
+    owl:sameAs <http://monodicum/0ca6580b-5a80-41f3-a6e4-efa2fb4b4f46> .

@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Pa_1235>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque nationale de France" ;
+    <http://monodicum/sourceBibliotheksort> "Paris" ;
+    <http://monodicum/sourceBibliothekssignatur> "Nouv. acq. lat. 1235" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Pa 1235" ;
+    <http://monodicum/sourceDatierung> "12. Jh (um 1150)" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+11" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Kathedrale Saint-Cyr" ;
+    <http://monodicum/sourceHerkunftsort> "Nevers" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen französischer Herkunft" ;
+    <http://monodicum/sourceId> "Pa 1235" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Pa 1235" ;
+    <http://monodicum/sourceQuellentyp> "Graduale mit Tropus, Prozessionar, Tonar, Hymnar, Tropar-Sequentiar" ;
+    dcterms:identifier "Pa 1235" ;
+    dcterms:title "Pa 1235" ;
+    owl:sameAs <http://monodicum/Pa+1235> .

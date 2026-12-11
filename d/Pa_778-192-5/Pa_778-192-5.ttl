@@ -1,0 +1,28 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_778-192-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "193v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 8, 261" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 778-192-5" ;
+    <http://monodicum/documentFoliostart> "192" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "0e4d5849-5453-4ce8-9eee-ef3bc63bd1e9" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 778" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sonent plausus" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "0e4d5849-5453-4ce8-9eee-ef3bc63bd1e9", "Pa 778-192-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_778> ;
+    dcterms:title "Pa 778-192-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/0e4d5849-5453-4ce8-9eee-ef3bc63bd1e9>, <https://corpus-monodicum.github.io/dataset/sources/Pa_778/documents/Pa_778-192-5/index.html> ;
+    owl:sameAs <http://monodicum/0e4d5849-5453-4ce8-9eee-ef3bc63bd1e9> .

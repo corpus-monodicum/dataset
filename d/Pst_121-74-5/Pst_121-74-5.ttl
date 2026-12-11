@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pst_121-74-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "75" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "Eia turma" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 37, 299" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pst 121-74-5" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Zeno" ;
+    <http://monodicum/documentFoliostart> "74" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "e2c60d9f-3ce6-4d04-9105-3409554cade5" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pst 121" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Haec sunt sacra festa" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "Pst 121-74-5", "e2c60d9f-3ce6-4d04-9105-3409554cade5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pst_121> ;
+    dcterms:title "Pst 121-74-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e2c60d9f-3ce6-4d04-9105-3409554cade5>, <https://corpus-monodicum.github.io/dataset/sources/Pst_121/documents/Pst_121-74-5/index.html> ;
+    owl:sameAs <http://monodicum/e2c60d9f-3ce6-4d04-9105-3409554cade5> .

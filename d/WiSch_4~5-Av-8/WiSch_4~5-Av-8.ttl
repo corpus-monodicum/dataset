@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/WiSch_4~5-Av-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Etenim)" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "Av" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Steph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph intr 16 A 17 (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "WiSch 4/5-Av-8" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "Av" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "9bbe7518-d7a8-4bbf-b682-c3bf6e2328de" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "WiSch 4/5" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Domine Iesu Christe" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "9bbe7518-d7a8-4bbf-b682-c3bf6e2328de", "WiSch 4/5-Av-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/WiSch_4_5> ;
+    dcterms:title "WiSch 4/5-Av-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9bbe7518-d7a8-4bbf-b682-c3bf6e2328de>, <https://corpus-monodicum.github.io/dataset/sources/WiSch_4_5/documents/WiSch_4_5-Av-8/index.html> ;
+    owl:sameAs <http://monodicum/9bbe7518-d7a8-4bbf-b682-c3bf6e2328de> .

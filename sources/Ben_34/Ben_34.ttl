@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Ben_34>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Capitolare" ;
+    <http://monodicum/sourceBibliotheksort> "Benevent" ;
+    <http://monodicum/sourceBibliothekssignatur> "34" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Ben 34" ;
+    <http://monodicum/sourceDatierung> "12. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Benevent (Region)" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Ben 34" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Ben 34" ;
+    <http://monodicum/sourceQuellentyp> "Graduale mit Tropen und Sequenzen, Kyriale" ;
+    dcterms:identifier "Ben 34" ;
+    dcterms:title "Ben 34" ;
+    owl:sameAs <http://monodicum/Ben+34> .

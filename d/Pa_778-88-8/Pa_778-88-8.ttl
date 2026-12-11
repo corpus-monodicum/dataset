@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_778-88-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "89v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodie_Standard> "Lyra" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 91" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 778-88-8" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Inventio crucis" ;
+    <http://monodicum/documentFoliostart> "88" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "d301fbbd-edca-428e-80d5-2723643f09ac" ;
+    <http://monodicum/documentKommentar> "Ende radiert und überschrieben" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 778" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Vexilla regis" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "Pa 778-88-8", "d301fbbd-edca-428e-80d5-2723643f09ac" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_778> ;
+    dcterms:title "Pa 778-88-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d301fbbd-edca-428e-80d5-2723643f09ac>, <https://corpus-monodicum.github.io/dataset/sources/Pa_778/documents/Pa_778-88-8/index.html> ;
+    owl:sameAs <http://monodicum/d301fbbd-edca-428e-80d5-2723643f09ac> .

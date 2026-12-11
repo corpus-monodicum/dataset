@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-119v-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "119v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 208" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-119v-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "119v" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "99fb2d09-b499-4bab-ac6a-5c6bcf060d47" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus ... dominus deus" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "99fb2d09-b499-4bab-ac6a-5c6bcf060d47", "Aa 13-119v-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-119v-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/99fb2d09-b499-4bab-ac6a-5c6bcf060d47>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-119v-3/index.html> ;
+    owl:sameAs <http://monodicum/99fb2d09-b499-4bab-ac6a-5c6bcf060d47> .

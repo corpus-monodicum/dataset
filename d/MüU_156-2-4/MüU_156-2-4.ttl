@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/M%C3%BCU_156-2-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "MüU 156-2-9" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "2" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/FestUndGattung> "Adv I intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Adv I intr 5 (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "MüU 156-2-4" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dominica I adventus" ;
+    <http://monodicum/documentFoliostart> "2" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "ca511fda-7e83-45f0-9d7e-649cfbb77f1e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "MüU 156" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gregorius praesul" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "MüU 156-2-4", "ca511fda-7e83-45f0-9d7e-649cfbb77f1e" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/M%C3%BCU_156> ;
+    dcterms:title "MüU 156-2-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ca511fda-7e83-45f0-9d7e-649cfbb77f1e>, <https://corpus-monodicum.github.io/dataset/sources/M%C3%BCU_156/documents/M%C3%BCU_156-2-4/index.html> ;
+    owl:sameAs <http://monodicum/ca511fda-7e83-45f0-9d7e-649cfbb77f1e> .

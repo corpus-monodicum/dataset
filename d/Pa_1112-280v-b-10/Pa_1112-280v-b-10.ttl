@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1112-280v-b-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "280v-b" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Melodie_Standard> "Post partum" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 98" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1112-280v-b-10" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "280v-b" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "b8b08d76-84c9-4a72-8fdb-bb80f6f28fff" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1112" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hac clara die*" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "Pa 1112-280v-b-10", "b8b08d76-84c9-4a72-8fdb-bb80f6f28fff" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1112> ;
+    dcterms:title "Pa 1112-280v-b-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b8b08d76-84c9-4a72-8fdb-bb80f6f28fff>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-280v-b-10/index.html> ;
+    owl:sameAs <http://monodicum/b8b08d76-84c9-4a72-8fdb-bb80f6f28fff> .

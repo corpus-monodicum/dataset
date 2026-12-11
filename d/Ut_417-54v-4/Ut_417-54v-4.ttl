@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-54v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "54v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 186: 1 2 3" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-54v-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "54v" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "bf5b5c8a-694f-44af-b9d0-feb87583eebf" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agnus dei" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "Ut 417-54v-4", "bf5b5c8a-694f-44af-b9d0-feb87583eebf" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-54v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/bf5b5c8a-694f-44af-b9d0-feb87583eebf>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-54v-4/index.html> ;
+    owl:sameAs <http://monodicum/bf5b5c8a-694f-44af-b9d0-feb87583eebf> .

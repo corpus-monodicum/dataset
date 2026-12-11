@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-241v-18>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Beatus Martinus)" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "242" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "Beatus Martinus intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Beatus Martinus intr 5 A 6 B 7 C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-241v-18" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Martinus" ;
+    <http://monodicum/documentFoliostart> "241v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "06f40fff-0dd9-4feb-b896-005ac8e3b1e3" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Nihil carnale" ;
+    <http://monodicum/documentZeilenstart> "18" ;
+    dcterms:identifier "06f40fff-0dd9-4feb-b896-005ac8e3b1e3", "Ben 34-241v-18" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-241v-18" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/06f40fff-0dd9-4feb-b896-005ac8e3b1e3>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-241v-18/index.html> ;
+    owl:sameAs <http://monodicum/06f40fff-0dd9-4feb-b896-005ac8e3b1e3> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_904-30-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "30" ;
+    <http://monodicum/Endzeile> "13" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pa 904-29-2-aS" ;
+    <http://monodicum/SpielName> "Magi play" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 7777" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 904-30-4" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "30" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Responsorium" ;
+    <http://monodicum/documentId> "da618b13-2468-48f7-b88b-ff9ebe32801d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 904" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Tria sunt munera" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "Pa 904-30-4", "da618b13-2468-48f7-b88b-ff9ebe32801d" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_904> ;
+    dcterms:title "Pa 904-30-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/da618b13-2468-48f7-b88b-ff9ebe32801d>, <https://corpus-monodicum.github.io/dataset/sources/Pa_904/documents/Pa_904-30-4/index.html> ;
+    owl:sameAs <http://monodicum/da618b13-2468-48f7-b88b-ff9ebe32801d> .

@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Bar_888-131v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "Ite missa est" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "131v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodiennummer_Katalog> "Eifrig/Pfisterer 225Aa" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Bar 888-131v-7" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "131v" ;
+    <http://monodicum/documentGattung1> "Ite missa est" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "450a65f5-664c-4fe0-85ed-4ff79b87f060" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Bar 888" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ite missa est" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "450a65f5-664c-4fe0-85ed-4ff79b87f060", "Bar 888-131v-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Bar_888> ;
+    dcterms:title "Bar 888-131v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/450a65f5-664c-4fe0-85ed-4ff79b87f060>, <https://corpus-monodicum.github.io/dataset/sources/Bar_888/documents/Bar_888-131v-7/index.html> ;
+    owl:sameAs <http://monodicum/450a65f5-664c-4fe0-85ed-4ff79b87f060> .

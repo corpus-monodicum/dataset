@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-39-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "39v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodie_Standard> "Vox exsultationis" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 229" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-39-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Martyres" ;
+    <http://monodicum/documentFoliostart> "39" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "1f92c8fe-3612-47ac-9193-0a337b9a6aee" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agone triumphali" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "1f92c8fe-3612-47ac-9193-0a337b9a6aee", "Ut 417-39-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-39-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1f92c8fe-3612-47ac-9193-0a337b9a6aee>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-39-4/index.html> ;
+    owl:sameAs <http://monodicum/1f92c8fe-3612-47ac-9193-0a337b9a6aee> .

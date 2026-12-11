@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/RoV_52-165-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "165v" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 66" ;
+    <http://monodicum/documentBibliographischerverweis> "CT VII, 66: A B C D E" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "RoV 52-165-11" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "165" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "c9c1223e-2a30-49ae-8f8b-088c26dfd855" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "RoV 52" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laudatur trina maiestas" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "RoV 52-165-11", "c9c1223e-2a30-49ae-8f8b-088c26dfd855" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/RoV_52> ;
+    dcterms:title "RoV 52-165-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c9c1223e-2a30-49ae-8f8b-088c26dfd855>, <https://corpus-monodicum.github.io/dataset/sources/RoV_52/documents/RoV_52-165-11/index.html> ;
+    owl:sameAs <http://monodicum/c9c1223e-2a30-49ae-8f8b-088c26dfd855> .

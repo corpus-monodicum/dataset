@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pst_121-15-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Puer natus" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "16" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Nat III intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nat III intr 34 A 33 A 31 B 32 C 60 A 62 A 117 (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pst 121-15-5" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "15" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "55cf1be2-1a65-4402-9d87-9578b5988c77" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pst 121" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Deus pater filium" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "55cf1be2-1a65-4402-9d87-9578b5988c77", "Pst 121-15-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pst_121> ;
+    dcterms:title "Pst 121-15-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/55cf1be2-1a65-4402-9d87-9578b5988c77>, <https://corpus-monodicum.github.io/dataset/sources/Pst_121/documents/Pst_121-15-5/index.html> ;
+    owl:sameAs <http://monodicum/55cf1be2-1a65-4402-9d87-9578b5988c77> .

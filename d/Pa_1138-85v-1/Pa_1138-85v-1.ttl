@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1138-85v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "87" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodie_Standard> "Qui confidunt" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 53" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1138-85v-1" ;
+    <http://monodicum/documentFoliostart> "85v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "ee5c1153-1824-460b-a6e9-da9988a2b2ca" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1138" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "O beata et venerabilis" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 1138-85v-1", "ee5c1153-1824-460b-a6e9-da9988a2b2ca" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1138> ;
+    dcterms:title "Pa 1138-85v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ee5c1153-1824-460b-a6e9-da9988a2b2ca>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1138/documents/Pa_1138-85v-1/index.html> ;
+    owl:sameAs <http://monodicum/ee5c1153-1824-460b-a6e9-da9988a2b2ca> .

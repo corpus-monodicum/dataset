@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mod_7-105v-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "107" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 39" ;
+    <http://monodicum/documentBibliographischerverweis> "CT XII, 13: Id Ia 1 12 3 4 6 7 21 8 14 15+16 17" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mod 7-105v-8" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "105v" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "aea19e17-56da-42e3-9237-a3635126617a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mod 7" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Pastor bone" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "Mod 7-105v-8", "aea19e17-56da-42e3-9237-a3635126617a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mod_7> ;
+    dcterms:title "Mod 7-105v-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/aea19e17-56da-42e3-9237-a3635126617a>, <https://corpus-monodicum.github.io/dataset/sources/Mod_7/documents/Mod_7-105v-8/index.html> ;
+    owl:sameAs <http://monodicum/aea19e17-56da-42e3-9237-a3635126617a> .

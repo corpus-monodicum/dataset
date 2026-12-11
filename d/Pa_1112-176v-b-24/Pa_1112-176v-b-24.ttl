@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1112-176v-b-24>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "176v-b" ;
+    <http://monodicum/Endzeile> "24" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 228" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1112-176v-b-24" ;
+    <http://monodicum/documentFeier> "Vigil" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "176v-b" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "4ab5d77b-3348-4e93-8bcc-4c4ebd58ab8d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1112" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Clare sanctorum*" ;
+    <http://monodicum/documentZeilenstart> "24" ;
+    dcterms:identifier "4ab5d77b-3348-4e93-8bcc-4c4ebd58ab8d", "Pa 1112-176v-b-24" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1112> ;
+    dcterms:title "Pa 1112-176v-b-24" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4ab5d77b-3348-4e93-8bcc-4c4ebd58ab8d>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-176v-b-24/index.html> ;
+    owl:sameAs <http://monodicum/4ab5d77b-3348-4e93-8bcc-4c4ebd58ab8d> .

@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Vce_56>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Capitolare" ;
+    <http://monodicum/sourceBibliotheksort> "Vercelli" ;
+    <http://monodicum/sourceBibliothekssignatur> "56a" ;
+    <http://monodicum/sourceCantus_century> "14." ;
+    <http://monodicum/sourceCantus_siglum> "Vce 56" ;
+    <http://monodicum/sourceDatierung> "14. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Vercelli" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Vce 56" ;
+    <http://monodicum/sourceJahrhundert> "14." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Vce 56" ;
+    <http://monodicum/sourceQuellentyp> "Tropar" ;
+    dcterms:identifier "Vce 56" ;
+    dcterms:title "Vce 56" ;
+    owl:sameAs <http://monodicum/Vce+56> .

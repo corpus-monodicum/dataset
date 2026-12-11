@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/RoV_52>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Vallicelliana" ;
+    <http://monodicum/sourceBibliotheksort> "Rom" ;
+    <http://monodicum/sourceBibliothekssignatur> "C 52" ;
+    <http://monodicum/sourceCantus_century> "11., 12." ;
+    <http://monodicum/sourceCantus_siglum> "RoV 52" ;
+    <http://monodicum/sourceDatierung> "11. Jh – 12. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Arezzo (Region, möglicherweise)" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "RoV 52" ;
+    <http://monodicum/sourceJahrhundert> "11., 12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "RoV 52" ;
+    <http://monodicum/sourceQuellentyp> "Graduale, Kyriale mit Tropen, Sequentiar" ;
+    dcterms:identifier "RoV 52" ;
+    dcterms:title "RoV 52" ;
+    owl:sameAs <http://monodicum/RoV+52> .

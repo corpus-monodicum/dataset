@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/La_263-187-13",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Ordinariumsgesänge"
+    }
+  ],
+  "http://monodicum/Cantus_ID": [
+    {
+      "@value": "509501"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Charles M. Atkinson"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "187"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "14"
+    }
+  ],
+  "http://monodicum/Zusatz_zu_Textinitium": [
+    {
+      "@value": "Ohne Notation"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "La 263-187-13"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Laudes"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Defuncti"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "187"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Kyrie"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "untropiert"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "202976ee-32d7-47a8-9b66-58d4e2d75857"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "La 263"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Kyrie eleyson"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "13"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "202976ee-32d7-47a8-9b66-58d4e2d75857"
+    },
+    {
+      "@value": "La 263-187-13"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/La_263"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "La 263-187-13"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/202976ee-32d7-47a8-9b66-58d4e2d75857"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-187-13/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/202976ee-32d7-47a8-9b66-58d4e2d75857"
+    }
+  ]
+}

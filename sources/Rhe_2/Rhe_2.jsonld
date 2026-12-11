@@ -1,0 +1,92 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Rhe_2",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Hochschul- und Landesbibliothek RheinMain"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Wiesbaden"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Hs. 2, Riesencodex"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "12."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Rhe 2"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Monastery - Rupertsberg"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Rupertsberg"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Rhe 2"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "12."
+    }
+  ],
+  "http://monodicum/sourceOrdenstradition": [
+    {
+      "@value": "Benedictine"
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Rhe 2"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Rhe 2"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Rhe 2"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Rhe+2"
+    }
+  ]
+}

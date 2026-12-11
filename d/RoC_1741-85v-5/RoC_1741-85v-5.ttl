@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/RoC_1741-85v-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "86v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 37, 15" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "RoC 1741-85v-5" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Inventio crucis" ;
+    <http://monodicum/documentFoliostart> "85v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "9750ea2a-3ed3-4b58-8e48-16fb5532b462" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "RoC 1741" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctae crucis celebremus" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "9750ea2a-3ed3-4b58-8e48-16fb5532b462", "RoC 1741-85v-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/RoC_1741> ;
+    dcterms:title "RoC 1741-85v-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9750ea2a-3ed3-4b58-8e48-16fb5532b462>, <https://corpus-monodicum.github.io/dataset/sources/RoC_1741/documents/RoC_1741-85v-5/index.html> ;
+    owl:sameAs <http://monodicum/9750ea2a-3ed3-4b58-8e48-16fb5532b462> .

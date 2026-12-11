@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_909-39v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Iustus ut palma (Off.)" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "39v" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/FestUndGattung> "Iustus ut palma off" ;
+    <http://monodicum/documentBibliographischerverweis> "Iustus ut palma off 9 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 909-39v-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Baptista" ;
+    <http://monodicum/documentFoliostart> "39v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "d3a1a1bb-2ebf-46b9-8f77-f94105ec1ef3" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 909" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Iohannes est hic ... de quo canite" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 909-39v-1", "d3a1a1bb-2ebf-46b9-8f77-f94105ec1ef3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_909> ;
+    dcterms:title "Pa 909-39v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d3a1a1bb-2ebf-46b9-8f77-f94105ec1ef3>, <https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-39v-1/index.html> ;
+    owl:sameAs <http://monodicum/d3a1a1bb-2ebf-46b9-8f77-f94105ec1ef3> .

@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-142-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "142v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodie_Standard> "In omnem terram" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 179" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-142-4" ;
+    <http://monodicum/documentFesttag> "Nazarius et Celsus" ;
+    <http://monodicum/documentFoliostart> "142" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "65e34b1b-f1ae-4444-b35e-99cf649137e7" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laude summa" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "65e34b1b-f1ae-4444-b35e-99cf649137e7", "Pa 1871-142-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-142-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/65e34b1b-f1ae-4444-b35e-99cf649137e7>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-142-4/index.html> ;
+    owl:sameAs <http://monodicum/65e34b1b-f1ae-4444-b35e-99cf649137e7> .

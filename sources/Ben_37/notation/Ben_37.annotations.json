@@ -1,0 +1,233 @@
+{
+  "type": "cm-manuscript-export",
+  "schemaVersion": 1,
+  "exportedAt": "2026-09-08T23:24:35.910Z",
+  "exportedManuscripts": [
+    "Ben 37"
+  ],
+  "data": {
+    "personalTables": [
+      {
+        "id": "1786406680829",
+        "name": "Ben 37",
+        "source": "Ben 37",
+        "notes": "",
+        "patterns": [],
+        "rows": [
+          {
+            "pattern": "*",
+            "customId": "10",
+            "notes": ""
+          },
+          {
+            "pattern": "[*d]",
+            "customId": "20",
+            "notes": ""
+          },
+          {
+            "pattern": "*dd",
+            "customId": "30",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]",
+            "customId": "40",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ud]",
+            "customId": "41",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]dd",
+            "customId": "42",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uud]",
+            "customId": "43",
+            "notes": ""
+          },
+          {
+            "pattern": "*O",
+            "customId": "70",
+            "notes": ""
+          },
+          {
+            "pattern": "[*Ou]",
+            "customId": "71",
+            "notes": ""
+          },
+          {
+            "pattern": "[*eL]",
+            "customId": "10+",
+            "notes": ""
+          },
+          {
+            "pattern": "[*dL]",
+            "customId": "10+ 20-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ueL]",
+            "customId": "40+",
+            "notes": ""
+          }
+        ]
+      }
+    ],
+    "regions": {
+      "Ben 37_006r": [
+        {
+          "id": "r_1786404879506",
+          "name": "Line 8",
+          "points": "13.38,73.57 69.88,73.57 69.88,85.52 13.38,85.52"
+        }
+      ],
+      "Ben 37_006v": [
+        {
+          "id": "r_1786485608340",
+          "name": "Line 1",
+          "points": "29.90,13.30 86.16,13.30 86.16,25.19 29.90,25.19"
+        }
+      ]
+    },
+    "regionItems": {
+      "r_1786404879506": [
+        {
+          "id": 1786405328009,
+          "pattern": "[*dL]",
+          "points": "24.20,76.83 27.09,76.83 27.09,81.17 24.20,81.17",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6r|9|Quem|G4-C4"
+          },
+          "variant": ""
+        },
+        {
+          "id": 1786406190349,
+          "pattern": "[*u]",
+          "points": "30.80,76.79 32.53,76.79 32.53,78.64 30.80,78.64",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6r|9|ri-|F4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": 1786406233849,
+          "pattern": "*O",
+          "points": "38.96,75.51 40.63,75.51 40.63,76.45 38.96,76.45",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6r|9|se-|A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": 1786406266687,
+          "pattern": "[*eL]",
+          "points": "35.42,77.65 37.16,77.65 37.16,78.68 35.42,78.68",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6r|9|in|F4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": 1786406364237,
+          "pattern": "[*uud]",
+          "points": "27.38,77.78 30.39,77.78 30.39,80.78 27.38,80.78",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6r|9|que-|D4-E4-F4-E4"
+          },
+          "variant": ""
+        },
+        {
+          "id": 1786406467145,
+          "pattern": "*",
+          "points": "32.94,76.66 34.33,76.66 34.33,77.39 32.94,77.39",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6r|9|tis|G4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": 1786485308994,
+          "pattern": "*",
+          "points": "44.27,75.63 45.89,75.63 45.89,77.31 44.27,77.31",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6r|9|chro|A4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": 1786485371587,
+          "pattern": "[*Ou]",
+          "points": "45.73,75.69 47.36,75.69 47.36,77.01 45.73,77.01",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6r|9|chro|G4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": 1786485427217,
+          "pattern": "[*d]",
+          "points": "48.09,77.43 50.36,77.43 50.36,79.30 48.09,79.30",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6r|9|sti-|F4-E4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": 1786485450534,
+          "pattern": "[*ud]",
+          "points": "50.60,76.41 52.63,76.41 52.63,78.27 50.60,78.27",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6r|9|co-|F4-G4-F4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_1786485608340": [
+        {
+          "id": 1786485642838,
+          "pattern": "*dd",
+          "points": "45.05,17.63 47.86,17.63 47.86,20.79 45.05,20.79",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6v|1|o|B4-A4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": 1786485690195,
+          "pattern": "[*d]",
+          "points": "51.94,17.05 54.37,17.05 54.37,19.43 51.94,19.43",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6v|1|co-|B4-A4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": 1786485726758,
+          "pattern": "[*ueL]",
+          "points": "59.90,15.18 62.33,15.18 62.33,21.01 59.90,21.01",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6v|1|Non|G4-D5-D5"
+          },
+          "variant": ""
+        },
+        {
+          "id": 1786485756722,
+          "pattern": "[*u]dd",
+          "points": "67.09,14.18 70.19,14.18 70.19,17.84 67.09,17.84",
+          "linkData": {
+            "sysId": "Ben 37-6-8|6v|1|hic|D5-E5-D5-C5"
+          },
+          "variant": ""
+        }
+      ]
+    },
+    "manualLines": {},
+    "iiifLinks": {
+      "Ben 37": "https://iiif.diamm.net/manifests/I-BV_37/manifest.json"
+    }
+  }
+}

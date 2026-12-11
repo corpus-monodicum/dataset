@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-94v-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "95" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodie_Standard> "Dominus regnavit" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 11" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-94v-10" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "94v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "bbab83f2-3dfc-40d2-826f-0292d751fc53" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Age nunc dia" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "Pa 1871-94v-10", "bbab83f2-3dfc-40d2-826f-0292d751fc53" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-94v-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/bbab83f2-3dfc-40d2-826f-0292d751fc53>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-94v-10/index.html> ;
+    owl:sameAs <http://monodicum/bbab83f2-3dfc-40d2-826f-0292d751fc53> .

@@ -1,0 +1,1070 @@
+{
+  "type": "cm-manuscript-export",
+  "schemaVersion": 2,
+  "exportedAt": "2026-12-02T14:02:06.630Z",
+  "exportedManuscripts": [
+    "Pst 121"
+  ],
+  "data": {
+    "personalTables": [
+      {
+        "id": "t_c8392969-d5f5-43af-aa79-6d5948d5f259",
+        "name": "Pst 121",
+        "source": "Pst 121",
+        "notes": "10c: nur in dem angebundenen Fragment einer anderen Handschrift (f. 90-91v). Im Hauptkorpus übernimmt 10b die Funktionen von 10b und 10c.\n70b: in der Funktion als Oriscus nur im angebundenen Fragment, im Hauptkorpus als Liqueszenzzeichen 10+20-b. ",
+        "patterns": [],
+        "rows": [
+          {
+            "pattern": "*",
+            "customId": "10",
+            "notes": ""
+          },
+          {
+            "pattern": "*e",
+            "customId": "11",
+            "notes": ""
+          },
+          {
+            "pattern": "*ee",
+            "customId": "12",
+            "notes": ""
+          },
+          {
+            "pattern": "*[ed]",
+            "customId": "13",
+            "notes": ""
+          },
+          {
+            "pattern": "*eu",
+            "customId": "14",
+            "notes": ""
+          },
+          {
+            "pattern": "[*d]",
+            "customId": "20",
+            "notes": ""
+          },
+          {
+            "pattern": "[*du]",
+            "customId": "21",
+            "notes": ""
+          },
+          {
+            "pattern": "[*duu]",
+            "customId": "22",
+            "notes": ""
+          },
+          {
+            "pattern": "[*de]",
+            "customId": "23",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ded]",
+            "customId": "24",
+            "notes": ""
+          },
+          {
+            "pattern": "*dd",
+            "customId": "30",
+            "notes": ""
+          },
+          {
+            "pattern": "*d[du]",
+            "customId": "31",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]",
+            "customId": "40",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ud]",
+            "customId": "41",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]dd",
+            "customId": "42",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uu]",
+            "customId": "43",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uud]",
+            "customId": "44",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]u",
+            "customId": "45",
+            "notes": ""
+          },
+          {
+            "pattern": "*uu",
+            "customId": "50",
+            "notes": ""
+          },
+          {
+            "pattern": "*u[ud]",
+            "customId": "51",
+            "notes": ""
+          },
+          {
+            "pattern": "*O",
+            "customId": "70",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ueO]",
+            "customId": "71",
+            "notes": ""
+          },
+          {
+            "pattern": "[*dL]",
+            "customId": "10+/20-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uL]",
+            "customId": "10+/40-",
+            "notes": ""
+          },
+          {
+            "pattern": "*[edL]",
+            "customId": "11+/13-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ddL]",
+            "customId": "20+",
+            "notes": ""
+          },
+          {
+            "pattern": "*d[duL]",
+            "customId": "30+/31-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*udL]",
+            "customId": "40+/41-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uuL]",
+            "customId": "40+/43-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*OdL]",
+            "customId": "70+",
+            "notes": ""
+          }
+        ],
+        "isPublished": true
+      }
+    ],
+    "regions": {
+      "Pst 121_91r": [
+        {
+          "id": "r_faac0a7d-fd01-4863-8770-3c36508c4647",
+          "name": "Line 4",
+          "points": "19.99,32.69 74.58,32.69 74.58,39.32 19.99,39.32",
+          "canvas": {
+            "index": 198,
+            "label": "091r"
+          }
+        }
+      ],
+      "Pst 121_68v": [
+        {
+          "id": "r_bdf4849b-cde2-47cd-80b2-42389d9d7bf7",
+          "name": "Line 10",
+          "points": "37.09,61.44 87.97,61.44 87.97,69.77 37.09,69.77",
+          "canvas": {
+            "index": 151,
+            "label": "068v"
+          }
+        },
+        {
+          "id": "r_6062be04-b411-49c2-8bd7-b8148292c235",
+          "name": "Line 9",
+          "points": "34.80,57.02 88.19,57.02 88.19,62.77 34.80,62.77",
+          "canvas": {
+            "index": 151,
+            "label": "068v"
+          }
+        }
+      ],
+      "Pst 121_40v": [
+        {
+          "id": "r_0ffc0ba6-e8f5-4cf2-886c-3988a2c4bd5b",
+          "name": "Line 6",
+          "points": "34.84,39.31 85.54,39.31 85.54,45.77 34.84,45.77",
+          "canvas": {
+            "index": 89,
+            "label": "040v"
+          }
+        },
+        {
+          "id": "r_26b84045-19cf-4e9b-921a-c1e53074b195",
+          "name": "Line 3",
+          "points": "34.42,20.05 86.39,20.05 86.39,27.12 34.42,27.12",
+          "canvas": {
+            "index": 89,
+            "label": "040v"
+          }
+        }
+      ],
+      "Pst 121_28v": [
+        {
+          "id": "r_56c7aec6-4435-43a3-b3de-353749d2f8bd",
+          "name": "Line 3",
+          "points": "36.96,23.01 88.11,23.01 88.11,29.11 36.96,29.11",
+          "canvas": {
+            "index": 61,
+            "label": "028v"
+          }
+        },
+        {
+          "id": "r_6f59cf86-97fb-4fa0-a9e9-00e07b39f561",
+          "name": "Line 2",
+          "points": "36.63,17.06 88.13,17.06 88.13,23.41 36.63,23.41",
+          "canvas": {
+            "index": 61,
+            "label": "028v"
+          }
+        }
+      ],
+      "Pst 121_63r": [
+        {
+          "id": "r_8efd93fa-fb74-4789-9671-b640391d56af",
+          "name": "Line 8",
+          "points": "18.26,44.97 70.59,44.97 70.59,50.49 18.26,50.49",
+          "canvas": {
+            "index": 138,
+            "label": "063r"
+          }
+        },
+        {
+          "id": "r_d11cb820-04de-48dc-bcdc-d1f78f181fca",
+          "name": "Line 9",
+          "points": "18.22,50.76 71.04,50.76 71.04,57.41 18.22,57.41",
+          "canvas": {
+            "index": 138,
+            "label": "063r"
+          }
+        }
+      ],
+      "Pst 121_31r": [
+        {
+          "id": "r_b6453af9-54a2-44e8-a248-5672aec05e5d",
+          "name": "Line 7",
+          "points": "15.07,39.18 67.77,39.18 67.77,44.64 15.07,44.64",
+          "canvas": {
+            "index": 66,
+            "label": "031r"
+          }
+        }
+      ],
+      "Pst 121_9r": [
+        {
+          "id": "r_c8d322c4-fb2d-4640-b366-229632a44736",
+          "name": "Line 2",
+          "points": "16.02,19.59 70.27,19.59 70.27,26.15 16.02,26.15",
+          "canvas": {
+            "index": 22,
+            "label": "009r"
+          }
+        },
+        {
+          "id": "r_5a56958d-0cfd-4f65-8a1c-78c48595f666",
+          "name": "Line 11",
+          "points": "16.87,69.54 71.00,69.54 71.00,76.49 16.87,76.49",
+          "canvas": {
+            "index": 22,
+            "label": "009r"
+          }
+        },
+        {
+          "id": "r_c04defed-eb8b-45c4-afaf-bc562b938951",
+          "name": "Line 7",
+          "points": "16.61,48.33 70.12,48.33 70.12,53.66 16.61,53.66",
+          "canvas": {
+            "index": 22,
+            "label": "009r"
+          }
+        }
+      ],
+      "Pst 121_15r": [
+        {
+          "id": "r_f0f4f523-ddc7-415a-a2cc-bd7c9fdabbdd",
+          "name": "Line 8",
+          "points": "15.33,55.39 68.32,55.39 68.32,60.30 15.33,60.30",
+          "canvas": {
+            "index": 34,
+            "label": "015r"
+          }
+        },
+        {
+          "id": "r_c220b716-cbe6-4635-af14-31066106b480",
+          "name": "Line 7",
+          "points": "14.85,49.37 68.77,49.37 68.77,54.84 14.85,54.84",
+          "canvas": {
+            "index": 34,
+            "label": "015r"
+          }
+        },
+        {
+          "id": "r_ec1efc8b-6fd5-4737-b89c-c2622f91f9c8",
+          "name": "Line 9",
+          "points": "15.34,60.45 68.23,60.45 68.23,65.79 15.34,65.79",
+          "canvas": {
+            "index": 34,
+            "label": "015r"
+          }
+        }
+      ],
+      "Pst 121_53v": [
+        {
+          "id": "r_6fa98b2d-ff30-4a52-bd32-dd4d0881a3b3",
+          "name": "Line 10",
+          "points": "34.70,60.38 86.96,60.38 86.96,65.66 34.70,65.66",
+          "canvas": {
+            "index": 117,
+            "label": "053v"
+          }
+        }
+      ],
+      "Pst 121_34r": [
+        {
+          "id": "r_2ba588b5-4400-46f0-952c-004e4434e80b",
+          "name": "Line 1",
+          "points": "13.36,10.27 65.70,10.27 65.70,17.24 13.36,17.24",
+          "canvas": {
+            "index": 72,
+            "label": "034r"
+          }
+        }
+      ],
+      "Pst 121_74v": [
+        {
+          "id": "r_b223ac4c-fdf2-4d50-aece-dde1a37f7995",
+          "name": "Line 2",
+          "points": "34.07,16.74 86.08,16.74 86.08,23.36 34.07,23.36",
+          "canvas": {
+            "index": 163,
+            "label": "074v"
+          }
+        }
+      ],
+      "Pst 121_10v": [
+        {
+          "id": "r_c0b8a163-a6dd-46bb-b269-fafa48198c5a",
+          "name": "Line 9",
+          "points": "38.21,53.92 73.33,53.92 73.33,59.49 38.21,59.49",
+          "canvas": {
+            "index": 25,
+            "label": "010v"
+          }
+        }
+      ],
+      "Pst 121_72r": [
+        {
+          "id": "r_a96ca78a-6548-4f7f-8367-cd58f98e23f6",
+          "name": "Line 6",
+          "points": "15.76,37.21 68.74,37.21 68.74,44.79 15.76,44.79",
+          "canvas": {
+            "index": 158,
+            "label": "072r"
+          }
+        }
+      ],
+      "Pst 121_90r": [
+        {
+          "id": "r_07de0795-1c5b-4f2e-a704-8bcfa73860a7",
+          "name": "Line 8",
+          "points": "24.83,54.23 73.44,54.23 73.44,59.01 24.83,59.01",
+          "canvas": {
+            "index": 194,
+            "label": "090r"
+          }
+        }
+      ],
+      "Pst 121_15v": [
+        {
+          "id": "r_1af41233-c802-4405-aff0-458d7578538a",
+          "name": "Line 1",
+          "points": "37.73,10.59 84.33,10.59 84.33,17.12 37.73,17.12",
+          "canvas": {
+            "index": 35,
+            "label": "015v"
+          }
+        }
+      ],
+      "Pst 121_f.90v": [
+        {
+          "id": "r_fd034df8-5b30-4db7-ac3f-4275e6dd903a",
+          "name": "Line 9",
+          "points": "36.95,56.94 88.73,56.94 88.73,63.82 36.95,63.82",
+          "canvas": {
+            "index": 197,
+            "label": "090v"
+          }
+        }
+      ]
+    },
+    "regionItems": {
+      "r_faac0a7d-fd01-4863-8770-3c36508c4647": [
+        {
+          "id": "i_ac775d3c-1de6-4e5e-b868-13c2e8b9bd0e",
+          "pattern": "[*OdL]",
+          "points": "52.04,36.03 53.62,36.03 53.62,37.52 52.04,37.52",
+          "linkData": {
+            "sysId": "Pst 121-91-3|91r|4|bel-|E4-D4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_551bcae7-1dc4-45fd-8c11-59b0f4aa3357",
+          "pattern": "*O",
+          "points": "40.86,34.26 41.98,34.26 41.98,35.62 40.86,35.62",
+          "linkData": {
+            "sysId": "Pst 121-91-3|91r|4|ui-|A4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_f293fd4c-2df7-417c-94b6-77a3cb4ace4f",
+          "pattern": "*",
+          "points": "27.91,34.67 29.12,34.67 29.12,36.37 27.91,36.37",
+          "linkData": {
+            "sysId": "Pst 121-91-3|91r|4|et|A4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_4b191bd4-8c84-4a63-81ad-f081c6fd5df6",
+          "pattern": "*",
+          "points": "24.37,35.69 25.77,35.69 25.77,36.71 24.37,36.71",
+          "linkData": {
+            "sysId": "Pst 121-91-3|91r|4|tem|F4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_7184904d-6f64-4e34-b957-512f4dfae33a",
+          "pattern": "*",
+          "points": "63.22,34.47 64.52,34.47 64.52,35.35 63.22,35.35",
+          "linkData": {
+            "sysId": "Pst 121-91-3|91r|4|da|G4"
+          },
+          "variant": "c"
+        },
+        {
+          "id": "i_b551c232-7044-4f09-85c3-05e0d01196a5",
+          "pattern": "*",
+          "points": "69.36,32.70 71.23,32.70 71.23,33.92 69.36,33.92",
+          "linkData": {
+            "sysId": "Pst 121-91-3|91r|4|in-|C5"
+          },
+          "variant": "d"
+        },
+        {
+          "id": "i_e5cf0015-fd64-4595-9512-51907636ace3",
+          "pattern": "*uu",
+          "points": "47.84,34.74 49.99,34.74 49.99,37.11 47.84,37.11",
+          "linkData": {
+            "sysId": "Pst 121-91-3|91r|4|Mi-|E4-F4-G4"
+          },
+          "variant": "d"
+        }
+      ],
+      "r_bdf4849b-cde2-47cd-80b2-42389d9d7bf7": [
+        {
+          "id": "i_c495177d-f767-451d-8c5e-8fb63974b811",
+          "pattern": "*d[duL]",
+          "points": "62.89,65.06 64.90,65.06 64.90,67.59 62.89,67.59",
+          "linkData": {
+            "sysId": "Pst 121-68v-9|68v|10|au-|G4-F4-D4-E4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_1061c4cb-5efd-4882-966a-49f75bea2b80",
+          "pattern": "[*d]",
+          "points": "48.45,65.06 50.54,65.06 50.54,66.83 48.45,66.83",
+          "linkData": {
+            "sysId": "Pst 121-68v-9|68v|10|ci-|F4-E4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_7704e230-f831-46a0-aeec-b18ecf2c345f",
+          "pattern": "[*d]",
+          "points": "42.10,65.50 43.94,65.50 43.94,67.33 42.10,67.33",
+          "linkData": {
+            "sysId": "Pst 121-68v-9|68v|10|di|E4-C4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_9be3f577-9a16-484e-852c-9a75d062c684",
+          "pattern": "[*ud]",
+          "points": "58.72,65.37 61.14,65.37 61.14,67.46 58.72,67.46",
+          "linkData": {
+            "sysId": "Pst 121-68v-9|68v|10|Nos|D4-F4-E4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_59dc79b8-b02e-4f5c-be89-47f5963563c2",
+          "pattern": "[*u]",
+          "points": "72.00,64.61 74.75,64.61 74.75,66.13 72.00,66.13",
+          "linkData": {
+            "sysId": "Pst 121-68v-9|68v|10|stis|G4-A4"
+          },
+          "variant": "a"
+        }
+      ],
+      "r_6062be04-b411-49c2-8bd7-b8148292c235": [
+        {
+          "id": "i_a9662cfe-1a1e-4c4f-9e7f-9026395fb008",
+          "pattern": "[*duu]",
+          "points": "43.21,58.56 46.63,58.56 46.63,60.48 43.21,60.48",
+          "linkData": {
+            "sysId": "Pst 121-68v-9|68v|9|Ui-|E4-D4-E4-F4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_8d717e8d-6b8e-4a1b-ba3b-842f064a3008",
+          "pattern": "*[ed]",
+          "points": "63.80,58.16 66.35,58.16 66.35,60.15 63.80,60.15",
+          "linkData": {
+            "sysId": "Pst 121-68v-9|68v|9|pha-|G4-G4-F4"
+          },
+          "variant": "a"
+        }
+      ],
+      "r_0ffc0ba6-e8f5-4cf2-886c-3988a2c4bd5b": [
+        {
+          "id": "i_241a0eec-273c-4f42-ae1b-13df9f96a267",
+          "pattern": "[*ded]",
+          "points": "38.58,39.45 41.15,39.45 41.15,41.65 38.58,41.65",
+          "linkData": {
+            "sysId": "Pst 121-40v-3|40v|6|ce-|D5-C5-C5-B4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_26b84045-19cf-4e9b-921a-c1e53074b195": [
+        {
+          "id": "i_115bc6d0-dd37-4866-9bb3-5f960c0e8651",
+          "pattern": "*dd",
+          "points": "80.32,22.00 82.70,22.00 82.70,24.52 80.32,24.52",
+          "linkData": {
+            "sysId": "Pst 121-40v-3|40v|3|cę-|C5-B4-A4"
+          },
+          "variant": "e"
+        },
+        {
+          "id": "i_5712eed7-4e46-410a-a8e6-74470764bdc7",
+          "pattern": "[*du]",
+          "points": "69.68,23.10 71.97,23.10 71.97,24.78 69.68,24.78",
+          "linkData": {
+            "sysId": "Pst 121-40v-3|40v|3|di|A4-G4-A4"
+          },
+          "variant": "b"
+        }
+      ],
+      "r_56c7aec6-4435-43a3-b3de-353749d2f8bd": [
+        {
+          "id": "i_197b1809-022d-4cd2-8f5b-d09fd423df20",
+          "pattern": "[*uL]",
+          "points": "57.66,24.74 59.51,24.74 59.51,26.77 57.66,26.77",
+          "linkData": {
+            "sysId": "Pst 121-28-2|28v|3|Et|D4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_a8dea88a-d53f-43ec-b5be-e1208d979bf6",
+          "pattern": "*ee",
+          "points": "64.28,24.61 66.46,24.61 66.46,25.44 64.28,25.44",
+          "linkData": {
+            "sysId": "Pst 121-28-2|28v|3|gnum|F4-F4-F4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_9afe6b26-8093-4eb6-94b2-4c6b4235562e",
+          "pattern": "[*ueO]",
+          "points": "81.63,25.44 84.32,25.44 84.32,27.03 81.63,27.03",
+          "linkData": {
+            "sysId": "Pst 121-28-2|28v|3|tu-|C4-E4-E4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_816dd495-d0a0-4175-9380-51fcfcd75081",
+          "pattern": "*u[ud]",
+          "points": "72.33,24.54 75.14,24.54 75.14,26.85 72.33,26.85",
+          "linkData": {
+            "sysId": "Pst 121-28-2|28v|3|us|D4-E4-F4-D4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_23f11f04-7887-42ad-b9e1-9f4c8311bbbb",
+          "pattern": "[*uud]",
+          "points": "41.32,24.42 44.59,24.42 44.59,26.71 41.32,26.71",
+          "linkData": {
+            "sysId": "Pst 121-28-2|28v|3|†det†|E4-F4-G4-F4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_6f59cf86-97fb-4fa0-a9e9-00e07b39f561": [
+        {
+          "id": "i_76667cf9-2a90-449e-9abd-e23cc9b75a75",
+          "pattern": "[*u]u",
+          "points": "50.72,17.33 53.42,17.33 53.42,19.70 50.72,19.70",
+          "linkData": {
+            "sysId": "Pst 121-28-2|28v|2|san-|G4-A4-B4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_aa64a970-a074-4b65-9c2b-23c36c1b045d",
+          "pattern": "[*dL]",
+          "points": "71.82,19.06 73.76,19.06 73.76,20.98 71.82,20.98",
+          "linkData": {
+            "sysId": "Pst 121-28-2|28v|2|om-|F4-E4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_4b5e2204-63bb-4ee1-aa3d-df23ac19b1a5",
+          "pattern": "*",
+          "points": "60.76,18.35 61.86,18.35 61.86,20.21 60.76,20.21",
+          "linkData": {
+            "sysId": "Pst 121-28-2|28v|2|ri-|G4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_7316cea6-6252-470f-9cea-8212ac46f501",
+          "pattern": "*",
+          "points": "64.98,19.50 66.59,19.50 66.59,20.59 64.98,20.59",
+          "linkData": {
+            "sysId": "Pst 121-28-2|28v|2|cla-|E4"
+          },
+          "variant": "b"
+        }
+      ],
+      "r_8efd93fa-fb74-4789-9671-b640391d56af": [
+        {
+          "id": "i_16ee6714-4a91-4548-a6ca-512f0e2b7515",
+          "pattern": "[*uu]",
+          "points": "30.76,47.06 33.53,47.06 33.53,49.02 30.76,49.02",
+          "linkData": {
+            "sysId": "Pst 121-63-8|63r|8|si-|D4-E4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_bc02f025-8a7f-4f5b-9fab-e71a2a894857",
+          "pattern": "*uu",
+          "points": "49.43,46.22 51.84,46.22 51.84,48.23 49.43,48.23",
+          "linkData": {
+            "sysId": "Pst 121-63-8|63r|8|ę|E4-F4-G4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_b14ccbc7-306e-467c-aa5e-9c3aa32cd58e",
+          "pattern": "*dd",
+          "points": "62.91,45.18 64.79,45.18 64.79,47.19 62.91,47.19",
+          "linkData": {
+            "sysId": "Pst 121-63-8|63r|8|e-|A4-G4-F4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_7d4f0798-2a59-4505-ac82-fac0ddeb807f",
+          "pattern": "*eu",
+          "points": "27.46,48.17 30.14,48.17 30.14,49.99 27.46,49.99",
+          "linkData": {
+            "sysId": "Pst 121-63-8|63r|8|Nos|C4-C4-D4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_d11cb820-04de-48dc-bcdc-d1f78f181fca": [
+        {
+          "id": "i_956d7282-d123-4c7b-8a0e-a1ea0976ca39",
+          "pattern": "*d[du]",
+          "points": "32.28,51.16 34.90,51.16 34.90,53.27 32.28,53.27",
+          "linkData": {
+            "sysId": "Pst 121-63-8|63r|9|al-|C5-B4-A4-B4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_8cd357e1-2e0b-458f-bd9a-de3b95965012",
+          "pattern": "*",
+          "points": "41.66,52.41 43.28,52.41 43.28,53.33 41.66,53.33",
+          "linkData": {
+            "sysId": "Pst 121-63-8|63r|9|ei-|A4"
+          },
+          "variant": "e"
+        }
+      ],
+      "r_b6453af9-54a2-44e8-a248-5672aec05e5d": [
+        {
+          "id": "i_4434ec6e-eccf-4e67-bf76-88e5ad4f573d",
+          "pattern": "[*uuL]",
+          "points": "49.52,41.35 51.85,41.35 51.85,43.06 49.52,43.06",
+          "linkData": {
+            "sysId": "Pst 121-31-5|31r|7|et|C4-D4-E4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_ee564be9-9f5f-4956-a5c4-27b44700589e",
+          "pattern": "[*ud]",
+          "points": "38.09,39.78 40.70,39.78 40.70,41.22 38.09,41.22",
+          "linkData": {
+            "sysId": "Pst 121-31-5|31r|7|di-|F4-G4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_384c271f-b5d6-405d-ac7f-e4f13ce8a09e",
+          "pattern": "*d[du]",
+          "points": "25.05,41.62 28.02,41.62 28.02,43.84 25.05,43.84",
+          "linkData": {
+            "sysId": "Pst 121-31-5|31r|7|ba|E4-D4-C4-D4"
+          },
+          "variant": "d"
+        }
+      ],
+      "r_c8d322c4-fb2d-4640-b366-229632a44736": [
+        {
+          "id": "i_2c6025d7-30a7-4662-92a0-d3a291e8649a",
+          "pattern": "*[edL]",
+          "points": "59.72,22.43 61.85,22.43 61.85,25.00 59.72,25.00",
+          "linkData": {
+            "sysId": "Pst 121-8v-9|9r|2|Ad|G4-G4-D4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_94805a34-91eb-4a97-a0c5-054cc8c0ab88",
+          "pattern": "*e",
+          "points": "51.94,22.03 54.25,22.03 54.25,23.72 51.94,23.72",
+          "linkData": {
+            "sysId": "Pst 121-8v-9|9r|2|ei-|A4-A4"
+          },
+          "variant": "d"
+        },
+        {
+          "id": "i_7d170415-bed9-4d8b-bb20-fcb1128a79f7",
+          "pattern": "*e",
+          "points": "34.72,22.91 36.76,22.91 36.76,24.12 34.72,24.12",
+          "linkData": {
+            "sysId": "Pst 121-8v-9|9r|2|ei-|G4-G4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_446ef523-c981-4908-aa69-9d351abdaa9e",
+          "pattern": "[*udL]",
+          "points": "46.39,19.80 49.53,19.80 49.53,21.69 46.39,21.69",
+          "linkData": {
+            "sysId": "Pst 121-8v-9|9r|2|om-|C5-D5-C5"
+          },
+          "variant": ""
+        }
+      ],
+      "r_5a56958d-0cfd-4f65-8a1c-78c48595f666": [
+        {
+          "id": "i_96180cdb-dd6c-4a24-9271-2fc0c6d30b9c",
+          "pattern": "[*ddL]",
+          "points": "31.37,71.57 33.50,71.57 33.50,73.79 31.37,73.79",
+          "linkData": {
+            "sysId": "Pst 121-9-10|9r|11|ter-|E5-D5-C5"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_5021a118-e352-40d3-a461-63c1a5d87917",
+          "pattern": "*e",
+          "points": "57.70,71.30 59.27,71.30 59.27,73.25 57.70,73.25",
+          "linkData": {
+            "sysId": "Pst 121-9-10|9r|11|no-|D5-D5"
+          },
+          "variant": "a"
+        }
+      ],
+      "r_c04defed-eb8b-45c4-afaf-bc562b938951": [
+        {
+          "id": "i_93a22339-f524-4161-a9e8-ed8717a84833",
+          "pattern": "*[ed]",
+          "points": "42.00,48.34 44.55,48.34 44.55,49.81 42.00,49.81",
+          "linkData": {
+            "sysId": "Pst 121-8v-9|9r|7|stra-|C5-C5-B4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_03686a2e-f9fb-45b7-85f2-60de24f207fe",
+          "pattern": "[*u]",
+          "points": "48.85,49.01 51.40,49.01 51.40,50.67 48.85,50.67",
+          "linkData": {
+            "sysId": "Pst 121-8v-9|9r|7|cor-|A4-B4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_d4730543-693b-4704-98aa-cdd29d20bcd1",
+          "pattern": "[*u]",
+          "points": "21.27,50.80 23.28,50.80 23.28,52.27 21.27,52.27",
+          "linkData": {
+            "sysId": "Pst 121-8v-9|9r|7|ci-|F4-G4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_70d6252c-75e0-4b89-83dd-d30ed2e5b62a",
+          "pattern": "*dd",
+          "points": "60.99,50.00 63.10,50.00 63.10,52.86 60.99,52.86",
+          "linkData": {
+            "sysId": "Pst 121-8v-9|9r|7|et|G4-F4-D4"
+          },
+          "variant": "d"
+        }
+      ],
+      "r_f0f4f523-ddc7-415a-a2cc-bd7c9fdabbdd": [
+        {
+          "id": "i_df75feaa-ec00-4574-b81b-e0e222dbe031",
+          "pattern": "*",
+          "points": "55.93,56.92 57.29,56.92 57.29,58.37 55.93,58.37",
+          "linkData": {
+            "sysId": "Pst 121-15-5|15r|8|ge-|B4"
+          },
+          "variant": "e"
+        },
+        {
+          "id": "i_424ac0bd-25ae-484b-b714-0ccb9c850c77",
+          "pattern": "[*de]",
+          "points": "53.76,55.40 55.93,55.40 55.93,56.92 53.76,56.92",
+          "linkData": {
+            "sysId": "Pst 121-15-5|15r|8|a|E5-D5-D5"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_694e2a4c-90f0-4574-ac1f-acc625bea2a2",
+          "pattern": "[*u]",
+          "points": "25.19,56.19 27.54,56.19 27.54,58.96 25.19,58.96",
+          "linkData": {
+            "sysId": "Pst 121-15-5|15r|8|Pu-|A4-D5"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_98158507-03b7-4c12-8b4b-62d90b314c58",
+          "pattern": "[*ud]",
+          "points": "29.98,55.53 32.15,55.53 32.15,56.98 29.98,56.98",
+          "linkData": {
+            "sysId": "Pst 121-15-5|15r|8|na-|D5-E5-D5"
+          },
+          "variant": ""
+        }
+      ],
+      "r_c220b716-cbe6-4635-af14-31066106b480": [
+        {
+          "id": "i_823238f0-d348-4181-ac75-f8536849f486",
+          "pattern": "*[ed]",
+          "points": "30.40,50.12 32.89,50.12 32.89,53.40 30.40,53.40",
+          "linkData": {
+            "sysId": "Pst 121-15-5|15r|7|est|E5-E5-A4"
+          },
+          "variant": "d"
+        },
+        {
+          "id": "i_dfa2d3ab-bf7c-451f-a924-c0f977e2d4e0",
+          "pattern": "[*du]",
+          "points": "26.08,50.19 28.74,50.19 28.74,52.20 26.08,52.20",
+          "linkData": {
+            "sysId": "Pst 121-15-5|15r|7|ad-|D5-C5-E5"
+          },
+          "variant": "b"
+        }
+      ],
+      "r_ec1efc8b-6fd5-4737-b89c-c2622f91f9c8": [
+        {
+          "id": "i_a93b110a-bdee-4af3-8dcb-7e662683c3b1",
+          "pattern": "*dd",
+          "points": "33.82,62.29 36.27,62.29 36.27,64.15 33.82,64.15",
+          "linkData": {
+            "sysId": "Pst 121-15-5|15r|9|men|A4-G4-F4"
+          },
+          "variant": "c"
+        }
+      ],
+      "r_6fa98b2d-ff30-4a52-bd32-dd4d0881a3b3": [
+        {
+          "id": "i_b3c31c5d-1102-4ce7-a7d8-3d1a43b61de8",
+          "pattern": "[*du]",
+          "points": "71.52,62.86 73.75,62.86 73.75,65.01 71.52,65.01",
+          "linkData": {
+            "sysId": "Pst 121-53v-6|53v|10|o-|E4-C4-D4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_caeb9b9e-7a6a-4c65-99f3-f7934ccc01c5",
+          "pattern": "[*dL]",
+          "points": "59.19,63.12 60.65,63.12 60.65,64.62 59.19,64.62",
+          "linkData": {
+            "sysId": "Pst 121-53v-6|53v|10|con-|D4-C4"
+          },
+          "variant": "b"
+        }
+      ],
+      "r_2ba588b5-4400-46f0-952c-004e4434e80b": [
+        {
+          "id": "i_80df81f6-c4b7-4668-9d59-1b187a3ecccd",
+          "pattern": "[*duu]",
+          "points": "31.89,11.13 35.60,11.13 35.60,14.32 31.89,14.32",
+          "linkData": {
+            "sysId": "Pst 121-33v-12|34r|1|di-|E4-D4-E4-F4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_9609aea2-751d-4a81-9f8e-e149cc30c248",
+          "pattern": "*",
+          "points": "53.07,10.67 54.39,10.67 54.39,13.21 53.07,13.21",
+          "linkData": {
+            "sysId": "Pst 121-33v-12|34r|1|re-|F4"
+          },
+          "variant": "d"
+        }
+      ],
+      "r_b223ac4c-fdf2-4d50-aece-dde1a37f7995": [
+        {
+          "id": "i_7f21ec5b-f43d-4585-bec1-4722fbd8648b",
+          "pattern": "[*de]",
+          "points": "78.37,19.40 80.85,19.40 80.85,21.34 78.37,21.34",
+          "linkData": {
+            "sysId": "Pst 121-74-5|74v|1|in-|A4-G4-G4"
+          },
+          "variant": "a"
+        }
+      ],
+      "r_c0b8a163-a6dd-46bb-b269-fafa48198c5a": [
+        {
+          "id": "i_100605e8-4e14-4a1f-9a7a-0450d88ec331",
+          "pattern": "*ee",
+          "points": "65.08,55.28 67.10,55.28 67.10,56.02 65.08,56.02",
+          "linkData": {
+            "sysId": "Pst 121-10v-4|10v|9|go|C5-C5-C5"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_9567e3b9-5e92-4595-b65a-1962b1d36b6c",
+          "pattern": "*ee",
+          "points": "68.82,55.37 70.90,55.37 70.90,57.07 68.82,57.07",
+          "linkData": {
+            "sysId": "Pst 121-10v-4|10v|9|ho-|C5-C5-C5"
+          },
+          "variant": "d"
+        }
+      ],
+      "r_a96ca78a-6548-4f7f-8367-cd58f98e23f6": [
+        {
+          "id": "i_7271fd39-fc56-4c56-bc8f-1640a4fdbc1b",
+          "pattern": "[*u]dd",
+          "points": "34.84,39.86 39.27,39.86 39.27,42.76 34.84,42.76",
+          "linkData": {
+            "sysId": "Pst 121-72-6|72r|6|rum|G4-A4-G4-E4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_07de0795-1c5b-4f2e-a704-8bcfa73860a7": [
+        {
+          "id": "i_914656c0-aaab-43f4-9f02-45ea00e6182d",
+          "pattern": "[*ueO]",
+          "points": "40.59,56.78 42.66,56.78 42.66,57.69 40.59,57.69",
+          "linkData": {
+            "sysId": "Pst 121-90-6|90r|8|le|D4-E4-E4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_5caf8270-af86-41e9-83cd-1a1cece5e226",
+          "pattern": "[*uL]",
+          "points": "43.00,54.54 45.24,54.54 45.24,57.26 43.00,57.26",
+          "linkData": {
+            "sysId": "Pst 121-90-6|90r|8|lau-|E4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_7658e7f8-ad55-48a9-9c27-28c43a526b95",
+          "pattern": "*dd",
+          "points": "39.18,56.90 40.92,56.90 40.92,58.65 39.18,58.65",
+          "linkData": {
+            "sysId": "Pst 121-90-6|90r|8|le|E4-D4-C4"
+          },
+          "variant": "d"
+        }
+      ],
+      "r_1af41233-c802-4405-aff0-458d7578538a": [
+        {
+          "id": "i_8368cae4-ba45-4102-b08a-459adf0c1b54",
+          "pattern": "[*ddL]",
+          "points": "62.11,11.60 65.19,11.60 65.19,14.14 62.11,14.14",
+          "linkData": {
+            "sysId": "Pst 121-15-5|15v|1|ei-|C5-B4-A4"
+          },
+          "variant": "a"
+        }
+      ],
+      "r_fd034df8-5b30-4db7-ac3f-4275e6dd903a": [
+        {
+          "id": "i_954e978e-5cac-45bb-88e1-bb66710b2bad",
+          "pattern": "*O",
+          "points": "50.85,59.93 52.52,59.93 52.52,60.91 50.85,60.91",
+          "linkData": {
+            "sysId": "Pst 121-90v-1|f.90v|9|di-|E5"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_06ab3428-3712-4e6d-97e2-b69e6a534771",
+          "pattern": "*O",
+          "points": "57.46,60.51 58.75,60.51 58.75,61.66 57.46,61.66",
+          "linkData": {
+            "sysId": "Pst 121-90v-1|f.90v|9|Pa-|D5"
+          },
+          "variant": "b"
+        }
+      ]
+    },
+    "manualLines": {},
+    "iiifLinks": {
+      "Pst 121": "https://iiif.diamm.net/manifests/I-PS-C_121/manifest.json"
+    }
+  }
+}

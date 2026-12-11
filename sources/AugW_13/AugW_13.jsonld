@@ -1,0 +1,107 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/AugW_13",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Universitätsbibliothek"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Augsburg"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Sammlung Oettingen-Wallerstein, Cod. I. 2. 4° 13"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "13."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "AugW 13"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "13. Jh 1. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Kloster"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Admont"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "AugW 13"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "13."
+    }
+  ],
+  "http://monodicum/sourceKommentar": [
+    {
+      "@value": "Fraglich, ob aufzunehmen, da oben bereits als Hauptquelle genannt"
+    }
+  ],
+  "http://monodicum/sourceOrdenstradition": [
+    {
+      "@value": "Benediktiner"
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "AugW 13"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Graduale, Sequentiar"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "AugW 13"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "AugW 13"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/AugW+13"
+    }
+  ]
+}

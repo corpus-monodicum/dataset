@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Civ_101>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Museo Archeologico Nazionale" ;
+    <http://monodicum/sourceBibliotheksort> "Cividale" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. CI" ;
+    <http://monodicum/sourceCantus_century> "14., 15." ;
+    <http://monodicum/sourceCantus_siglum> "Civ 101" ;
+    <http://monodicum/sourceDatierung> "15. Jh" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Kathedrale Santa Maria Assunta" ;
+    <http://monodicum/sourceHerkunftsort> "Cividale del Friuli" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Civ 101" ;
+    <http://monodicum/sourceJahrhundert> "14., 15." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Civ 101" ;
+    <http://monodicum/sourceQuellentyp> "Prozessionar, liturgische Spiele" ;
+    dcterms:identifier "Civ 101" ;
+    dcterms:title "Civ 101" ;
+    owl:sameAs <http://monodicum/Civ+101> .

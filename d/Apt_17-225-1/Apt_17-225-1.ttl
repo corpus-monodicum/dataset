@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-225-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(De ventre)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "230" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/FestUndGattung> "De ventre intr" ;
+    <http://monodicum/documentBibliographischerverweis> "De ventre intr 57^1 A 42 A 59 B 60 C 61 D 35 F G 45 A 56 C 46 D 47 F 32 A 15 B 16 C 17 D 18 E 34 F 48 H 22 A 23 C 24 D 49 F 62 A 63 B 66 C 67 D 68 F 29 A 33 C 69 D 70 F (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-225-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Baptista" ;
+    <http://monodicum/documentFoliostart> "225" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "57b06720-ef53-43e4-8b0d-3979a9717136" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem creditis natum" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "57b06720-ef53-43e4-8b0d-3979a9717136", "Apt 17-225-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-225-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/57b06720-ef53-43e4-8b0d-3979a9717136>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-225-1/index.html> ;
+    owl:sameAs <http://monodicum/57b06720-ef53-43e4-8b0d-3979a9717136> .

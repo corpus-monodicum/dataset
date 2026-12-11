@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Apt_17>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Archive Basilique de Sainte Anne" ;
+    <http://monodicum/sourceBibliotheksort> "Apt" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. 17" ;
+    <http://monodicum/sourceCantus_century> "11." ;
+    <http://monodicum/sourceCantus_siglum> "F-APT 17" ;
+    <http://monodicum/sourceDatierung> "11. Jh Mitte" ;
+    <http://monodicum/sourceHerkunftsort> "Apt" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen aquitanischer Herkunft" ;
+    <http://monodicum/sourceId> "Apt 17" ;
+    <http://monodicum/sourceJahrhundert> "11." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Apt 17" ;
+    <http://monodicum/sourceQuellentyp> "Tropar, Prosar" ;
+    dcterms:identifier "Apt 17" ;
+    dcterms:title "Apt 17" ;
+    owl:sameAs <http://monodicum/Apt+17> .

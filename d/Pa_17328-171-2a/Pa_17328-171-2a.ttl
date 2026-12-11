@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_17328-171-2a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "Requiescant" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "171" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodiennummer_Katalog> "Eifrig/Pfisterer deest" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 17328-171-2a" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "171" ;
+    <http://monodicum/documentGattung1> "Requiescant" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "10921763-f581-4dfe-89e5-5ab3eaf320ac" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 17328" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Requiescant" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "10921763-f581-4dfe-89e5-5ab3eaf320ac", "Pa 17328-171-2a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_17328> ;
+    dcterms:title "Pa 17328-171-2a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/10921763-f581-4dfe-89e5-5ab3eaf320ac>, <https://corpus-monodicum.github.io/dataset/sources/Pa_17328/documents/Pa_17328-171-2a/index.html> ;
+    owl:sameAs <http://monodicum/10921763-f581-4dfe-89e5-5ab3eaf320ac> .

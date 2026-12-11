@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-187v-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1235-19-4-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "188" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/FestUndGattung> "Steph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph intr 33 A 38 A 39 B 40 C 27 D 49 E 50 F [mel I G] 46 A 47 C 48 D 51 A 25 B 26 C 41 D (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-187v-5" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "187v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "3b6db48f-dfe6-4dde-964b-56f860424605" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Cui astat" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "3b6db48f-dfe6-4dde-964b-56f860424605", "Pa 1235-187v-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-187v-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/3b6db48f-dfe6-4dde-964b-56f860424605>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-187v-5/index.html> ;
+    owl:sameAs <http://monodicum/3b6db48f-dfe6-4dde-964b-56f860424605> .

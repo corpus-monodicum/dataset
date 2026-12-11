@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-214v-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1235-69v-6-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "214v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/FestUndGattung> "Nos autem intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nos autem intr 15 A 16 B 17 C 18 D E A F 21 A 19 B 20 D (CT X B, App.)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-214v-3" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Inventio crucis" ;
+    <http://monodicum/documentFoliostart> "214v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "4c242684-5789-4a41-95ce-e217966b2edd" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Glorientur cuncti fideles" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "4c242684-5789-4a41-95ce-e217966b2edd", "Pa 1235-214v-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-214v-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4c242684-5789-4a41-95ce-e217966b2edd>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-214v-3/index.html> ;
+    owl:sameAs <http://monodicum/4c242684-5789-4a41-95ce-e217966b2edd> .

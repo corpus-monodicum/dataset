@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Dar_868-152-3c>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "Ite missa est" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "152" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodiennummer_Katalog> "Eifrig/Pfisterer 102" ;
+    <http://monodicum/Startposition> "c" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Dar 868-152-3c" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "152" ;
+    <http://monodicum/documentGattung1> "Ite missa est" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "69dae252-9cc3-486a-a7f0-2e825df1abe8" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Dar 868" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ite missa est" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "69dae252-9cc3-486a-a7f0-2e825df1abe8", "Dar 868-152-3c" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Dar_868> ;
+    dcterms:title "Dar 868-152-3c" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/69dae252-9cc3-486a-a7f0-2e825df1abe8>, <https://corpus-monodicum.github.io/dataset/sources/Dar_868/documents/Dar_868-152-3c/index.html> ;
+    owl:sameAs <http://monodicum/69dae252-9cc3-486a-a7f0-2e825df1abe8> .

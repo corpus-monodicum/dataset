@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-7-12b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "8a" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Standard> "Dulce lignum" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 82" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-7-12b" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Inventio crucis" ;
+    <http://monodicum/documentFoliostart> "7" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textlos" ;
+    <http://monodicum/documentId> "1cc4f31d-d92a-46d4-8dfa-757ccc987fc2" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "1cc4f31d-d92a-46d4-8dfa-757ccc987fc2", "Ei 366-7-12b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-7-12b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1cc4f31d-d92a-46d4-8dfa-757ccc987fc2>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-7-12b/index.html> ;
+    owl:sameAs <http://monodicum/1cc4f31d-d92a-46d4-8dfa-757ccc987fc2> .

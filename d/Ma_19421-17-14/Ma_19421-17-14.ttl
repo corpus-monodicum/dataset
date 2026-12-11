@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_19421-17-14>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "David Hiley" ;
+    <http://monodicum/Endseite> "17v" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 51" ;
+    <http://monodicum/documentBibliographischerverweis> "CT XII, 73" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 19421-17-14" ;
+    <http://monodicum/documentDruckausgabe> "I-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "17" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "139967b1-9983-42e0-8678-ed95cb0aac60" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 19421" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem glorificant sancti" ;
+    <http://monodicum/documentZeilenstart> "14" ;
+    dcterms:identifier "139967b1-9983-42e0-8678-ed95cb0aac60", "Ma 19421-17-14" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_19421> ;
+    dcterms:title "Ma 19421-17-14" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/139967b1-9983-42e0-8678-ed95cb0aac60>, <https://corpus-monodicum.github.io/dataset/sources/Ma_19421/documents/Ma_19421-17-14/index.html> ;
+    owl:sameAs <http://monodicum/139967b1-9983-42e0-8678-ed95cb0aac60> .

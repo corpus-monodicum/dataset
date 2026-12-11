@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-53-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "53" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 154" ;
+    <http://monodicum/documentBibliographischerverweis> "CT VII, 40: A B C H D" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-53-5" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "53" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "9847f109-c09f-4b6e-8a23-873198a6a2ee" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Deus pater ingenitus" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "9847f109-c09f-4b6e-8a23-873198a6a2ee", "Pa 1871-53-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-53-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9847f109-c09f-4b6e-8a23-873198a6a2ee>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-53-5/index.html> ;
+    owl:sameAs <http://monodicum/9847f109-c09f-4b6e-8a23-873198a6a2ee> .

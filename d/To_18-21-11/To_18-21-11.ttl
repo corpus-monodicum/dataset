@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/To_18-21-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "21v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 39" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 47, 12a: 1A 1C 1B 2C 2A 2B 3A 3B 3C" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "To 18-21-11" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "21" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "a7e4c9ca-3c8b-4130-9ff8-a9ba03dce9ac" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "To 18" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Lux et origo" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "To 18-21-11", "a7e4c9ca-3c8b-4130-9ff8-a9ba03dce9ac" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/To_18> ;
+    dcterms:title "To 18-21-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a7e4c9ca-3c8b-4130-9ff8-a9ba03dce9ac>, <https://corpus-monodicum.github.io/dataset/sources/To_18/documents/To_18-21-11/index.html> ;
+    owl:sameAs <http://monodicum/a7e4c9ca-3c8b-4130-9ff8-a9ba03dce9ac> .

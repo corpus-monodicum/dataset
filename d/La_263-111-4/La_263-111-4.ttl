@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-111-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "111" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 18" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 47, 4" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-111-4" ;
+    <http://monodicum/documentDruckausgabe> "I-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Innocentes" ;
+    <http://monodicum/documentFoliostart> "111" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "6cba18c7-9a6e-4487-b16d-73021d22214a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Cunctipotens genitor*" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "6cba18c7-9a6e-4487-b16d-73021d22214a", "La 263-111-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-111-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6cba18c7-9a6e-4487-b16d-73021d22214a>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-111-4/index.html> ;
+    owl:sameAs <http://monodicum/6cba18c7-9a6e-4487-b16d-73021d22214a> .

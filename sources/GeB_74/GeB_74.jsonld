@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/GeB_74",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Bibliotheca Bodmeriana"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Cologny bei Genf"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "74"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "11."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "GeB 74"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "11. Jh (1071)"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "S. Cecilia"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Rom"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen italienischer Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "GeB 74"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "11."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "GeB 74"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Graduale mit Tropen, Kyriale"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "GeB 74"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "GeB 74"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/GeB+74"
+    }
+  ]
+}

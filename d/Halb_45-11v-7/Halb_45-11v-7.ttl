@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Halb_45-11v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Etenim)" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "12" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Steph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph intr 38 A 39 B 40 C 41 D E (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Halb 45-11v-7" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "11v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "6f69d692-ad64-46da-8b22-4d56b7eb074c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Halb 45" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Qui primus meruit" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "6f69d692-ad64-46da-8b22-4d56b7eb074c", "Halb 45-11v-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Halb_45> ;
+    dcterms:title "Halb 45-11v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6f69d692-ad64-46da-8b22-4d56b7eb074c>, <https://corpus-monodicum.github.io/dataset/sources/Halb_45/documents/Halb_45-11v-7/index.html> ;
+    owl:sameAs <http://monodicum/6f69d692-ad64-46da-8b22-4d56b7eb074c> .

@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1118-154-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "154v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodie_Standard> "Iustus ut palma maior" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 22" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1118-154-6" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "154" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "82e75fe5-1227-4d79-9dd8-407ebf74e9e0" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1118" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Haec dies est sancta" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "82e75fe5-1227-4d79-9dd8-407ebf74e9e0", "Pa 1118-154-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1118> ;
+    dcterms:title "Pa 1118-154-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/82e75fe5-1227-4d79-9dd8-407ebf74e9e0>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1118/documents/Pa_1118-154-6/index.html> ;
+    owl:sameAs <http://monodicum/82e75fe5-1227-4d79-9dd8-407ebf74e9e0> .

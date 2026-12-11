@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_909-60-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Os iusti" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "60v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Os iusti intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Os iusti intr 17 A 18 B 19 C D E 46 A 47 B 48 C 49 A 50 B 51 C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 909-60-10" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iustinianus" ;
+    <http://monodicum/documentFoliostart> "60" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "68d8816e-bd74-409d-b6a7-fd41d998734c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 909" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "In sancti huius" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "68d8816e-bd74-409d-b6a7-fd41d998734c", "Pa 909-60-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_909> ;
+    dcterms:title "Pa 909-60-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/68d8816e-bd74-409d-b6a7-fd41d998734c>, <https://corpus-monodicum.github.io/dataset/sources/Pa_909/documents/Pa_909-60-10/index.html> ;
+    owl:sameAs <http://monodicum/68d8816e-bd74-409d-b6a7-fd41d998734c> .

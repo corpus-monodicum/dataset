@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Civ_101-39-7a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "39" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Referenz_auf_Spiel> "Civ 101-38-9S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Civ 101-39-7a" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFeier> "Prozession / Vesper" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "39" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Versikel" ;
+    <http://monodicum/documentId> "ef066c90-d1cc-46a5-919e-e039bb8c19f9" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Civ 101" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Civ 101-39-7a", "ef066c90-d1cc-46a5-919e-e039bb8c19f9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Civ_101> ;
+    dcterms:title "Civ 101-39-7a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ef066c90-d1cc-46a5-919e-e039bb8c19f9>, <https://corpus-monodicum.github.io/dataset/sources/Civ_101/documents/Civ_101-39-7a/index.html> ;
+    owl:sameAs <http://monodicum/ef066c90-d1cc-46a5-919e-e039bb8c19f9> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Be_792-152v-b-14>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Be 792-153a-15" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "153a" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/FestUndGattung> "Resurr intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Resurr intr 20 A 25 B 26 C 27 D (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Be 792-152v-b-14" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "152v-b" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "79959d0c-8f53-4f43-889b-6c74f3b042f0" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Be 792" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Postquam factus" ;
+    <http://monodicum/documentZeilenstart> "14" ;
+    dcterms:identifier "79959d0c-8f53-4f43-889b-6c74f3b042f0", "Be 792-152v-b-14" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Be_792> ;
+    dcterms:title "Be 792-152v-b-14" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/79959d0c-8f53-4f43-889b-6c74f3b042f0>, <https://corpus-monodicum.github.io/dataset/sources/Be_792/documents/Be_792-152v-b-14/index.html> ;
+    owl:sameAs <http://monodicum/79959d0c-8f53-4f43-889b-6c74f3b042f0> .

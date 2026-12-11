@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Eng_314-91v-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Ad te levavi)" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "91v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Adv I intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Adv I intr 18^CM A 19^CM B 20^CM C 21^CM A (CT X B, S. 513)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Eng 314-91v-2" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dominica I adventus" ;
+    <http://monodicum/documentFoliostart> "91v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "100c657f-5eb5-4c9f-a962-42e4a8172ece" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Eng 314" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce regum" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "100c657f-5eb5-4c9f-a962-42e4a8172ece", "Eng 314-91v-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Eng_314> ;
+    dcterms:title "Eng 314-91v-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/100c657f-5eb5-4c9f-a962-42e4a8172ece>, <https://corpus-monodicum.github.io/dataset/sources/Eng_314/documents/Eng_314-91v-2/index.html> ;
+    owl:sameAs <http://monodicum/100c657f-5eb5-4c9f-a962-42e4a8172ece> .

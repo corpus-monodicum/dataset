@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mod_7-110-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "110" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/FestUndGattung> "Resurr com" ;
+    <http://monodicum/documentBibliographischerverweis> "Resurr com 10 A 11 B 12 C D E (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mod 7-110-2" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "110" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "011dcd19-7c06-412c-b4eb-f3ce0b844b2f" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mod 7" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laus honor … regi nostro" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "011dcd19-7c06-412c-b4eb-f3ce0b844b2f", "Mod 7-110-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mod_7> ;
+    dcterms:title "Mod 7-110-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/011dcd19-7c06-412c-b4eb-f3ce0b844b2f>, <https://corpus-monodicum.github.io/dataset/sources/Mod_7/documents/Mod_7-110-2/index.html> ;
+    owl:sameAs <http://monodicum/011dcd19-7c06-412c-b4eb-f3ce0b844b2f> .

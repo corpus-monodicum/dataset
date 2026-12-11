@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/M%C3%BC_4101",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Bayerische Staatsbibliothek"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "München"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Clm 4101"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "15."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Mü 4101"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "15. Jh Ende (1497)"
+    }
+  ],
+  "http://monodicum/sourceFoliooffset": [
+    {
+      "@value": "pageNr+7"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Augustiner-Chorherrenstift Heilig-Kreuz"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Augsburg"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Mü 4101"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "15."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Mü 4101"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Graduale, Kyriale, Sequentiar (, Direktorium)"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Mü 4101"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Mü 4101"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Mü+4101"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Nea_38-152-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "152" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 171: 1A 1B 1C 2A 2B 2C 3A 3B 3C" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Nea 38-152-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "152" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "2f012661-d82b-48b1-86ea-312f28e84fab" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Nea 38" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "2f012661-d82b-48b1-86ea-312f28e84fab", "Nea 38-152-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Nea_38> ;
+    dcterms:title "Nea 38-152-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2f012661-d82b-48b1-86ea-312f28e84fab>, <https://corpus-monodicum.github.io/dataset/sources/Nea_38/documents/Nea_38-152-2/index.html> ;
+    owl:sameAs <http://monodicum/2f012661-d82b-48b1-86ea-312f28e84fab> .

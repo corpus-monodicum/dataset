@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Nau_I-18v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Nau VIII-19-1" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "18v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Epiph intr" ;
+    <http://monodicum/Melodiennummer_Katalog> "v" ;
+    <http://monodicum/documentBibliographischerverweis> "Epiph intr 15 A 17 B 18 C D 19 (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Nau I-18v-1" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "18v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "8c63dd1e-8016-4e64-b7b5-18b33ea5b3ff" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Nau I" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecclesiae sponsus" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "8c63dd1e-8016-4e64-b7b5-18b33ea5b3ff", "Nau I-18v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Nau_I> ;
+    dcterms:title "Nau I-18v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8c63dd1e-8016-4e64-b7b5-18b33ea5b3ff>, <https://corpus-monodicum.github.io/dataset/sources/Nau_I/documents/Nau_I-18v-1/index.html> ;
+    owl:sameAs <http://monodicum/8c63dd1e-8016-4e64-b7b5-18b33ea5b3ff> .

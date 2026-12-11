@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-151v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Suscepimus)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "151v" ;
+    <http://monodicum/Endzeile> "14" ;
+    <http://monodicum/documentBibliographischerverweis> "Susc 40 A 41 B 38 C G [mel I D] 43 A 44 B 45 C 60 D 46 F H [mel I B] 61 A 62 B 63 C 64 E (CT IX)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-151v-4" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "151v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "80f3f736-96df-4d3c-be57-829c48f1d400" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "O nova res" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "80f3f736-96df-4d3c-be57-829c48f1d400", "Pa 903-151v-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-151v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/80f3f736-96df-4d3c-be57-829c48f1d400>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-151v-4/index.html> ;
+    owl:sameAs <http://monodicum/80f3f736-96df-4d3c-be57-829c48f1d400> .

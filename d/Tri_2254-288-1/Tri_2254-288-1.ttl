@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Tri_2254-288-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "289" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodie_Standard> "Graeca" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 50" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Tri 2254-288-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "288" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "f5f6bbea-7f04-439c-8c5c-be5980605433" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Tri 2254" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agni paschalis esu" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Tri 2254-288-1", "f5f6bbea-7f04-439c-8c5c-be5980605433" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Tri_2254> ;
+    dcterms:title "Tri 2254-288-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f5f6bbea-7f04-439c-8c5c-be5980605433>, <https://corpus-monodicum.github.io/dataset/sources/Tri_2254/documents/Tri_2254-288-1/index.html> ;
+    owl:sameAs <http://monodicum/f5f6bbea-7f04-439c-8c5c-be5980605433> .

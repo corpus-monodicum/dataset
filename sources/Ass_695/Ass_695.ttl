@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Ass_695>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Fondo Antico presso la Biblioteca del Sacro Convento" ;
+    <http://monodicum/sourceBibliotheksort> "Assisi" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. 695" ;
+    <http://monodicum/sourceCantus_century> "13." ;
+    <http://monodicum/sourceCantus_siglum> "Ass 695" ;
+    <http://monodicum/sourceDatierung> "13. Jh 2. Viertel" ;
+    <http://monodicum/sourceHerkunftsort> "Reims (möglicherweise)" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen französischer Herkunft" ;
+    <http://monodicum/sourceId> "Ass 695" ;
+    <http://monodicum/sourceJahrhundert> "13." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Ass 695" ;
+    <http://monodicum/sourceQuellentyp> "Tropar, Prosar" ;
+    dcterms:identifier "Ass 695" ;
+    dcterms:title "Ass 695" ;
+    owl:sameAs <http://monodicum/Ass+695> .

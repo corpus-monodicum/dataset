@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/K%C3%B6n_D-288a-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Kön D 219v-a 19" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "288a" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/FestUndGattung> "Gaudeamus intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Gaudeamus intr 15 A 16 B 17 C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Kön D-288a-7" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Omnes sancti" ;
+    <http://monodicum/documentFoliostart> "288a" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "51d7c1c0-fbf2-44c4-a6eb-45d0642a04c5" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Kön D" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "O quam glorifico" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "51d7c1c0-fbf2-44c4-a6eb-45d0642a04c5", "Kön D-288a-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/K%C3%B6n_D> ;
+    dcterms:title "Kön D-288a-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/51d7c1c0-fbf2-44c4-a6eb-45d0642a04c5>, <https://corpus-monodicum.github.io/dataset/sources/K%C3%B6n_D/documents/K%C3%B6n_D-288a-7/index.html> ;
+    owl:sameAs <http://monodicum/51d7c1c0-fbf2-44c4-a6eb-45d0642a04c5> .

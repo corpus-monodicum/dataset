@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1119-88v-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "88v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 217: 1A 2A 3A 3C" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1119-88v-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "88v" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "e649b78d-95f8-4174-bed8-60867ecce0c5" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1119" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "Pa 1119-88v-2", "e649b78d-95f8-4174-bed8-60867ecce0c5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1119> ;
+    dcterms:title "Pa 1119-88v-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e649b78d-95f8-4174-bed8-60867ecce0c5>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1119/documents/Pa_1119-88v-2/index.html> ;
+    owl:sameAs <http://monodicum/e649b78d-95f8-4174-bed8-60867ecce0c5> .

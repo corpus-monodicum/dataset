@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-236-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1235-119v-7-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "236v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Ded intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ded intr 18 A 19 B 20 D 42 A 43 B 44 C 45 D E F 46 A (CT VIII)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-236-11" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "236" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "9e1ba026-6aab-4a7c-9e65-6178828e8a47" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus evigilans" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "9e1ba026-6aab-4a7c-9e65-6178828e8a47", "Pa 1235-236-11" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-236-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9e1ba026-6aab-4a7c-9e65-6178828e8a47>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-236-11/index.html> ;
+    owl:sameAs <http://monodicum/9e1ba026-6aab-4a7c-9e65-6178828e8a47> .

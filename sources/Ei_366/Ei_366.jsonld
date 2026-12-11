@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Ei_366",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Stiftsbibliothek"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Einsiedeln"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Cod. 366"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "12."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Ei 366"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "12 .Jh"
+    }
+  ],
+  "http://monodicum/sourceFoliooffset": [
+    {
+      "@value": "pageNr+19"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Einsiedeln möglicherweise"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Ei 366"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "12."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Ei 366"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Sequentiar, Hymnar, Kyriale, Liturgische Spiele, musiktheoretische Merkverse"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Ei 366"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ei 366"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Ei+366"
+    }
+  ]
+}

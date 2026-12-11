@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ass_695-52v-9II>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "53v" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 116" ;
+    <http://monodicum/Startposition> "II" ;
+    <http://monodicum/documentBibliographischerverweis> "CT VII, 173" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ass 695-52v-9II" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "52v" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "e5b6a605-9ec7-4394-81ad-da7db9b3aa2c" ;
+    <http://monodicum/documentKommentar> "1. zweistimmig." ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ass 695" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Voci vita sit unita" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "Ass 695-52v-9II", "e5b6a605-9ec7-4394-81ad-da7db9b3aa2c" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ass_695> ;
+    dcterms:title "Ass 695-52v-9II" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e5b6a605-9ec7-4394-81ad-da7db9b3aa2c>, <https://corpus-monodicum.github.io/dataset/sources/Ass_695/documents/Ass_695-52v-9II/index.html> ;
+    owl:sameAs <http://monodicum/e5b6a605-9ec7-4394-81ad-da7db9b3aa2c> .

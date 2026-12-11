@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Ver_10",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Bibliothèque municipale"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Verdun"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Ms. 10"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "11., 12., 13."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Ver 10"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "12. Jh (11. Jh und 13. Jh)"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Abtei Saint-Airy"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Verdun"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen französischer Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Ver 10"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "11., 12., 13."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Ver 10"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Martyrologium, Regula Benedicti, Necrologium, Tropar"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Ver 10"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ver 10"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Ver+10"
+    }
+  ]
+}

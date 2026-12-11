@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1138-88v-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "90" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodie_Standard> "Haec est dies" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 222" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1138-88v-8" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "88v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "ee5e7d02-e9b2-4645-84d6-fab947b1a201" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1138" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ad templi ... concrepet devota" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "Pa 1138-88v-8", "ee5e7d02-e9b2-4645-84d6-fab947b1a201" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1138> ;
+    dcterms:title "Pa 1138-88v-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ee5e7d02-e9b2-4645-84d6-fab947b1a201>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1138/documents/Pa_1138-88v-8/index.html> ;
+    owl:sameAs <http://monodicum/ee5e7d02-e9b2-4645-84d6-fab947b1a201> .

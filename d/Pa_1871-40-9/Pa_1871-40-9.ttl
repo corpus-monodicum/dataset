@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-40-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Dominus deus)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "40" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/FestUndGattung> "Ded off" ;
+    <http://monodicum/documentBibliographischerverweis> "Ded off 11 A 9 B (CT VIII)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-40-9" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "40" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "e1c15bcf-e29c-4180-b3fa-9682546ec699" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Concrepet ecclesia" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "Pa 1871-40-9", "e1c15bcf-e29c-4180-b3fa-9682546ec699" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-40-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e1c15bcf-e29c-4180-b3fa-9682546ec699>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-40-9/index.html> ;
+    owl:sameAs <http://monodicum/e1c15bcf-e29c-4180-b3fa-9682546ec699> .

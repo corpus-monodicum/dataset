@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Be_40078>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Staatsbibliothek PKB" ;
+    <http://monodicum/sourceBibliotheksort> "Berlin" ;
+    <http://monodicum/sourceBibliothekssignatur> "Mus. ms. 40078" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Be 40078" ;
+    <http://monodicum/sourceDatierung> "15. Jh, 2. Hälfte" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+3" ;
+    <http://monodicum/sourceHerkunftsinstitution> "möglicherweise Sankt Nicolai" ;
+    <http://monodicum/sourceHerkunftsort> "Quedlinburg" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Be 40078" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Be 40078" ;
+    <http://monodicum/sourceQuellentyp> "Graduale, Tropar, Kyriale, Sequentiar" ;
+    dcterms:identifier "Be 40078" ;
+    dcterms:title "Be 40078" ;
+    owl:sameAs <http://monodicum/Be+40078> .

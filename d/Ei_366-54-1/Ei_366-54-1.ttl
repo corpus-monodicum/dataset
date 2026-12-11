@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-54-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "54" ;
+    <http://monodicum/Endzeile> "16" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ei 366-54-1S" ;
+    <http://monodicum/SpielName> "Play of Prophets" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-54-1" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFoliostart> "54" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "a6cf83f1-7314-403b-879a-02393af1626d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gloriosi et famosi" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Ei 366-54-1", "a6cf83f1-7314-403b-879a-02393af1626d" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-54-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a6cf83f1-7314-403b-879a-02393af1626d>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-54-1/index.html> ;
+    owl:sameAs <http://monodicum/a6cf83f1-7314-403b-879a-02393af1626d> .

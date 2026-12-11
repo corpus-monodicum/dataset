@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Wo_491>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Herzog August Bibliothek" ;
+    <http://monodicum/sourceBibliotheksort> "Wolfenbüttel" ;
+    <http://monodicum/sourceBibliothekssignatur> "Cod. Guelf. 491 Helmst." ;
+    <http://monodicum/sourceCantus_century> "14." ;
+    <http://monodicum/sourceCantus_siglum> "Wo 491" ;
+    <http://monodicum/sourceDatierung> "14. Jh 1. Hälfte" ;
+    <http://monodicum/sourceHerkunftsinstitution> "möglicherweise Sankt Marien vor Gandersheim" ;
+    <http://monodicum/sourceHerkunftsort> "Hildesheim (Diözese)" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Wo 491" ;
+    <http://monodicum/sourceJahrhundert> "14." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Wo 491" ;
+    <http://monodicum/sourceQuellentyp> "Graduale mit Tropen, Kyriale, Sequentiar" ;
+    dcterms:identifier "Wo 491" ;
+    dcterms:title "Wo 491" ;
+    owl:sameAs <http://monodicum/Wo+491> .

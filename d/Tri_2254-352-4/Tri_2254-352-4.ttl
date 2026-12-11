@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Tri_2254-352-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "354" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 222" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Tri 2254-352-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "352" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "e22c078b-c3fe-4982-a7a4-e64d4ca8dbb8" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Tri 2254" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ave plena singulari" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "Tri 2254-352-4", "e22c078b-c3fe-4982-a7a4-e64d4ca8dbb8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Tri_2254> ;
+    dcterms:title "Tri 2254-352-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e22c078b-c3fe-4982-a7a4-e64d4ca8dbb8>, <https://corpus-monodicum.github.io/dataset/sources/Tri_2254/documents/Tri_2254-352-4/index.html> ;
+    owl:sameAs <http://monodicum/e22c078b-c3fe-4982-a7a4-e64d4ca8dbb8> .

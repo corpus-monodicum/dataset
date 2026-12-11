@@ -14,7 +14,9 @@
         "library": "Bibliothèque nationale de France",
         "place": "Paris",
         "shelfmark": "Lat. 1119",
-        "iiif_manifests": [],
+        "iiif_manifests": [
+          "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8432279k/manifest.json"
+        ],
         "online_catalogue": []
       },
       "rights": {

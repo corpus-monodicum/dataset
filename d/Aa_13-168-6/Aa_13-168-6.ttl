@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-168-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "168" ;
+    <http://monodicum/Endzeile> "15" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/Nachtragsschicht> "A" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 37, 223" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-168-6" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Karolus Magnus" ;
+    <http://monodicum/documentFoliostart> "168" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "70dbe068-c704-4412-b170-43bd2d25f1d9" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "In Karoli Magni" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "70dbe068-c704-4412-b170-43bd2d25f1d9", "Aa 13-168-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-168-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/70dbe068-c704-4412-b170-43bd2d25f1d9>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-168-6/index.html> ;
+    owl:sameAs <http://monodicum/70dbe068-c704-4412-b170-43bd2d25f1d9> .

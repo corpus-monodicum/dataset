@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Dar_868>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Universitäts- und Landesbibliothek" ;
+    <http://monodicum/sourceBibliotheksort> "Darmstadt" ;
+    <http://monodicum/sourceBibliothekssignatur> "Hs. 868" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Dar 868" ;
+    <http://monodicum/sourceDatierung> "12. Jh (um 1180)" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+6" ;
+    <http://monodicum/sourceHerkunftsort> "Arnstein" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen aus Ordenstraditionen" ;
+    <http://monodicum/sourceId> "Dar 868" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourceOrdenstradition> "Prämonstratenser" ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Dar 868" ;
+    <http://monodicum/sourceQuellentyp> "Graduale, Kyriale, Sequentiar" ;
+    dcterms:identifier "Dar 868" ;
+    dcterms:title "Dar 868" ;
+    owl:sameAs <http://monodicum/Dar+868> .

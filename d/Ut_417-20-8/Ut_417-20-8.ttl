@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-20-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "20v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodie_Standard> "Romana" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 173" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-20-8" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Laurentius" ;
+    <http://monodicum/documentFoliostart> "20" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "2cfb2228-2de2-451a-9063-47b2b934c964" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laurenti David" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "2cfb2228-2de2-451a-9063-47b2b934c964", "Ut 417-20-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-20-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2cfb2228-2de2-451a-9063-47b2b934c964>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-20-8/index.html> ;
+    owl:sameAs <http://monodicum/2cfb2228-2de2-451a-9063-47b2b934c964> .

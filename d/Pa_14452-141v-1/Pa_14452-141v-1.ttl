@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_14452-141v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "141v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/Nachtragsschicht> "Nachtrag_1" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 2" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 14452-141v-1" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "2. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "141v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "d6059a7f-39a5-44d8-96e0-c6480306cef9" ;
+    <http://monodicum/documentKommentar> "Nachtrag_1" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 14452" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laetabundus exsultet" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 14452-141v-1", "d6059a7f-39a5-44d8-96e0-c6480306cef9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_14452> ;
+    dcterms:title "Pa 14452-141v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d6059a7f-39a5-44d8-96e0-c6480306cef9>, <https://corpus-monodicum.github.io/dataset/sources/Pa_14452/documents/Pa_14452-141v-1/index.html> ;
+    owl:sameAs <http://monodicum/d6059a7f-39a5-44d8-96e0-c6480306cef9> .

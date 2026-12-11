@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-13v-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Beginn fehlt" ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Resurrexi)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "15" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/FestUndGattung> "Resurr intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Resurr intr Q A (CT III, S. 217-218) A 50 A 51 C 52 D G 64 A 65 C 66 D H 88 A 89 C 90 D 91 F 92 A 46 C 47 D 48 F 49 A 93 C 94 D 57 F 95 A 96 C 97 D 98 F 58 A [mel 1] 59 B [mel 2] 60 C [mel 3] 61 D [mel 4] 62 E [mel 5] 63 F I [mel IV B] (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-13v-5" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "13v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "6172fc98-d0ab-4b00-98dc-33638994de77" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem quaeritis in sepulchro" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "6172fc98-d0ab-4b00-98dc-33638994de77", "Pa 1871-13v-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-13v-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6172fc98-d0ab-4b00-98dc-33638994de77>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-13v-5/index.html> ;
+    owl:sameAs <http://monodicum/6172fc98-d0ab-4b00-98dc-33638994de77> .

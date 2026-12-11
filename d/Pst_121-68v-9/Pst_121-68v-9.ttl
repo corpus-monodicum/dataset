@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pst_121-68v-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Nos autem gloriari" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "69" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Nos autem intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nos autem intr 29 A 30 B 31 C 32 D (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pst 121-68v-9" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Exaltatio crucis" ;
+    <http://monodicum/documentFoliostart> "68v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "5a4845a2-5276-414a-84ed-709b821f78a2" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pst 121" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Vitae diro" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "5a4845a2-5276-414a-84ed-709b821f78a2", "Pst 121-68v-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pst_121> ;
+    dcterms:title "Pst 121-68v-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/5a4845a2-5276-414a-84ed-709b821f78a2>, <https://corpus-monodicum.github.io/dataset/sources/Pst_121/documents/Pst_121-68v-9/index.html> ;
+    owl:sameAs <http://monodicum/5a4845a2-5276-414a-84ed-709b821f78a2> .

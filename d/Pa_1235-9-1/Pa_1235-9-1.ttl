@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-9-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1235-9-6-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "9" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/FestUndGattung> "Adv I intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Adv I intr 5 (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-9-1" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dominica I adventus" ;
+    <http://monodicum/documentFoliostart> "9" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "44a1b82d-fbb3-46ea-84ff-71f6bc1bf018" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gregorius praesul" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "44a1b82d-fbb3-46ea-84ff-71f6bc1bf018", "Pa 1235-9-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-9-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/44a1b82d-fbb3-46ea-84ff-71f6bc1bf018>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-9-1/index.html> ;
+    owl:sameAs <http://monodicum/44a1b82d-fbb3-46ea-84ff-71f6bc1bf018> .

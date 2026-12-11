@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_16-228-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "228" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 16: 1A" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 16-228-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Octava nativitatis" ;
+    <http://monodicum/documentFoliostart> "228" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "904c5aea-fcdc-42d3-a253-3388dfd608fe" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 16" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson*" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "904c5aea-fcdc-42d3-a253-3388dfd608fe", "Pad 16-228-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_16> ;
+    dcterms:title "Pad 16-228-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/904c5aea-fcdc-42d3-a253-3388dfd608fe>, <https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-228-1/index.html> ;
+    owl:sameAs <http://monodicum/904c5aea-fcdc-42d3-a253-3388dfd608fe> .

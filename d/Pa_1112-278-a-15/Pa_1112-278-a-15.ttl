@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1112-278-a-15>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "278a" ;
+    <http://monodicum/Endzeile> "15" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 55, 37" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1112-278-a-15" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Maurus" ;
+    <http://monodicum/documentFoliostart> "278-a" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "05bf9db2-d3cc-4f52-a635-e21fbfc0c97a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1112" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Supernae matris*" ;
+    <http://monodicum/documentZeilenstart> "15" ;
+    dcterms:identifier "05bf9db2-d3cc-4f52-a635-e21fbfc0c97a", "Pa 1112-278-a-15" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1112> ;
+    dcterms:title "Pa 1112-278-a-15" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/05bf9db2-d3cc-4f52-a635-e21fbfc0c97a>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-278-a-15/index.html> ;
+    owl:sameAs <http://monodicum/05bf9db2-d3cc-4f52-a635-e21fbfc0c97a> .

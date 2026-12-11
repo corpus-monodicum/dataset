@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-52-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Etenim)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "58" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "Steph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph intr 74 A 51 A 25 C 26 D 27 E 68 A 46 C 47 D 48 E 57 A 36 C 37 D 58 E 38 A 39 C 40 D 41 E G [mel I A] 59 A 60 C 69 D 61 F 28 A 42 C 43 D 44 E 64 A 65 B 66 C 67 D 52 A 53 C 54 D 55 E (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-52-4" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "52" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "583caac0-ba7b-4c5c-a4c6-e5c68886c9a0" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem cernitis" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "583caac0-ba7b-4c5c-a4c6-e5c68886c9a0", "Apt 17-52-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-52-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/583caac0-ba7b-4c5c-a4c6-e5c68886c9a0>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-52-4/index.html> ;
+    owl:sameAs <http://monodicum/583caac0-ba7b-4c5c-a4c6-e5c68886c9a0> .

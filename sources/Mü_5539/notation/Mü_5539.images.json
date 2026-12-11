@@ -14,7 +14,9 @@
         "library": "Bayerische Staatsbibliothek",
         "place": "München",
         "shelfmark": "Clm 5539",
-        "iiif_manifests": [],
+        "iiif_manifests": [
+          "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00042722/manifest"
+        ],
         "online_catalogue": []
       },
       "rights": {

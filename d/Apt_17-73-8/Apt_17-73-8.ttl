@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-73-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "76" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodie_Standard> "Iustus ut palma maior" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 10, 279" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-73-8" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "73" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "816d2e60-6085-4b04-8d53-1d90ab120e95" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Oramus te aeterna" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "816d2e60-6085-4b04-8d53-1d90ab120e95", "Apt 17-73-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-73-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/816d2e60-6085-4b04-8d53-1d90ab120e95>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-73-8/index.html> ;
+    owl:sameAs <http://monodicum/816d2e60-6085-4b04-8d53-1d90ab120e95> .

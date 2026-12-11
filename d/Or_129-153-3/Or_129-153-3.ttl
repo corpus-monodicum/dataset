@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Or_129-153-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "153v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Referenz_auf_Spiel> "Or 129-36-b-14S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Or 129-153-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "153" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "97df2292-41a5-4394-b95c-a3db428e8ffc" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Or 129" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hunc diem" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "97df2292-41a5-4394-b95c-a3db428e8ffc", "Or 129-153-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Or_129> ;
+    dcterms:title "Or 129-153-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/97df2292-41a5-4394-b95c-a3db428e8ffc>, <https://corpus-monodicum.github.io/dataset/sources/Or_129/documents/Or_129-153-3/index.html> ;
+    owl:sameAs <http://monodicum/97df2292-41a5-4394-b95c-a3db428e8ffc> .

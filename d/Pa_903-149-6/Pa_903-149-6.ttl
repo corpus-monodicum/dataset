@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-149-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Video caelos apertos)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "149" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/FestUndGattung> "Steph com" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph com 6 A 7 B (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-149-6" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "149" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "9face4aa-9ea0-4cef-a7b7-b8d2f974ee55" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Intuitus caelum" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "9face4aa-9ea0-4cef-a7b7-b8d2f974ee55", "Pa 903-149-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-149-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9face4aa-9ea0-4cef-a7b7-b8d2f974ee55>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-149-6/index.html> ;
+    owl:sameAs <http://monodicum/9face4aa-9ea0-4cef-a7b7-b8d2f974ee55> .

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/M%C3%BCU_156-169-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Gionata Brusa" ;
+    <http://monodicum/Endseite> "169v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/Melodie_Standard> "Puella turbata" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 34" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "MüU 156-169-4" ;
+    <http://monodicum/documentFeier> "Vesper" ;
+    <http://monodicum/documentFesttag> "Dominica in septuagesima" ;
+    <http://monodicum/documentFoliostart> "169" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "7171e41e-8bc1-46cb-bc2c-74341d62122c" ;
+    <http://monodicum/documentKommentar> "Ympnus" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "MüU 156" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Cantemus cuncti" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "7171e41e-8bc1-46cb-bc2c-74341d62122c", "MüU 156-169-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/M%C3%BCU_156> ;
+    dcterms:title "MüU 156-169-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7171e41e-8bc1-46cb-bc2c-74341d62122c>, <https://corpus-monodicum.github.io/dataset/sources/M%C3%BCU_156/documents/M%C3%BCU_156-169-4/index.html> ;
+    owl:sameAs <http://monodicum/7171e41e-8bc1-46cb-bc2c-74341d62122c> .

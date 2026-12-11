@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-160-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Aqua)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "161" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/FestUndGattung> "Fer III intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Fer III intr 7 A 8 B 9 C D 17 A 18 B 19 C (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-160-6" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Feria III post Pascha" ;
+    <http://monodicum/documentFoliostart> "160" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "b71ac802-8f9b-4228-8525-65c5264e1d99" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Discipulis dominus" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Apt 17-160-6", "b71ac802-8f9b-4228-8525-65c5264e1d99" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-160-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b71ac802-8f9b-4228-8525-65c5264e1d99>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-160-6/index.html> ;
+    owl:sameAs <http://monodicum/b71ac802-8f9b-4228-8525-65c5264e1d99> .

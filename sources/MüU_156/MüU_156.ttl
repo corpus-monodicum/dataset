@@ -1,0 +1,15 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/M%C3%BCU_156>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceCantus_siglum> "MüU 156" ;
+    <http://monodicum/sourceId> "MüU 156" ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "MüU 156" ;
+    <http://monodicum/sourceStatus> "false" ;
+    dcterms:identifier "MüU 156" ;
+    dcterms:title "MüU 156" ;
+    owl:sameAs <http://monodicum/MüU+156> .

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Nau_I-11v-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "12" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodiennummer_Katalog> "v" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 11" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Nau I-11v-8" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "11v" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "dbf9346a-2ad5-44f2-a5d8-a25d9dda300c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Nau I" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Puer natus est nobis" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "Nau I-11v-8", "dbf9346a-2ad5-44f2-a5d8-a25d9dda300c" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Nau_I> ;
+    dcterms:title "Nau I-11v-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/dbf9346a-2ad5-44f2-a5d8-a25d9dda300c>, <https://corpus-monodicum.github.io/dataset/sources/Nau_I/documents/Nau_I-11v-8/index.html> ;
+    owl:sameAs <http://monodicum/dbf9346a-2ad5-44f2-a5d8-a25d9dda300c> .

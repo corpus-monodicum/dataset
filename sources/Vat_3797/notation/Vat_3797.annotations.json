@@ -1,0 +1,487 @@
+{
+  "type": "cm-manuscript-export",
+  "schemaVersion": 2,
+  "exportedAt": "2026-11-16T10:36:00.844Z",
+  "exportedManuscripts": [
+    "Vat 3797"
+  ],
+  "data": {
+    "personalTables": [
+      {
+        "id": "t_f9e8b8f2-852a-4019-933a-acb3febc2594",
+        "name": "Vat 3797",
+        "source": "Vat 3797",
+        "notes": "",
+        "patterns": [],
+        "rows": [
+          {
+            "pattern": "*",
+            "customId": "10",
+            "notes": ""
+          },
+          {
+            "pattern": "*e",
+            "customId": "11",
+            "notes": ""
+          },
+          {
+            "pattern": "*[ed]",
+            "customId": "12",
+            "notes": ""
+          },
+          {
+            "pattern": "*[eu]",
+            "customId": "13",
+            "notes": ""
+          },
+          {
+            "pattern": "[*d]",
+            "customId": "20",
+            "notes": ""
+          },
+          {
+            "pattern": "*dd",
+            "customId": "30",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]",
+            "customId": "40",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ud]",
+            "customId": "41",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]dd",
+            "customId": "42",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uu]",
+            "customId": "43",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uud]",
+            "customId": "44",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uu]dd",
+            "customId": "45",
+            "notes": ""
+          },
+          {
+            "pattern": "*Odd",
+            "customId": "71",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uO]dd",
+            "customId": "72",
+            "notes": ""
+          },
+          {
+            "pattern": "[*dL]",
+            "customId": "10+/20-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uL]",
+            "customId": "10+/40-",
+            "notes": ""
+          },
+          {
+            "pattern": "*[euuL]",
+            "customId": "13+",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ddL]",
+            "customId": "20+",
+            "notes": ""
+          },
+          {
+            "pattern": "[*udL]",
+            "customId": "40+/41-",
+            "notes": ""
+          }
+        ],
+        "isPublished": true
+      }
+    ],
+    "regions": {
+      "Vat 3797_375r": [
+        {
+          "id": "r_76ca1e4c-40ad-4243-92bb-52a76a1637f2",
+          "name": "Line 3",
+          "points": "8.94,12.96 74.30,12.96 74.30,18.36 8.94,18.36",
+          "canvas": {
+            "index": 760,
+            "label": "375r"
+          }
+        },
+        {
+          "id": "r_f5582aeb-f405-4592-936b-769a0d8088cb",
+          "name": "Line 2",
+          "points": "8.81,8.63 76.40,8.63 76.40,14.24 8.81,14.24",
+          "canvas": {
+            "index": 760,
+            "label": "375r"
+          }
+        },
+        {
+          "id": "r_6b189d4e-2982-4db0-8aa7-07e034922811",
+          "name": "Line 4",
+          "points": "8.19,17.04 75.59,17.04 75.59,22.88 8.19,22.88",
+          "canvas": {
+            "index": 760,
+            "label": "375r"
+          }
+        }
+      ],
+      "Vat 3797_374v": [
+        {
+          "id": "r_66812917-a617-427b-9946-08582e48903c",
+          "name": "Line 6",
+          "points": "55.63,71.17 90.02,71.17 90.02,75.70 55.63,75.70",
+          "canvas": {
+            "index": 759,
+            "label": "374v"
+          }
+        },
+        {
+          "id": "r_95d721b1-bf7b-4489-94fb-aadb587726f8",
+          "name": "Line 4",
+          "points": "56.26,62.90 89.46,62.90 89.46,67.14 56.26,67.14",
+          "canvas": {
+            "index": 759,
+            "label": "374v"
+          }
+        },
+        {
+          "id": "r_9fcc02ac-233b-4e4c-9961-3a5a7d1081bd",
+          "name": "Line 7",
+          "points": "83.88,75.12 88.96,75.12 88.96,77.73 83.88,77.73",
+          "canvas": {
+            "index": 759,
+            "label": "374v"
+          }
+        },
+        {
+          "id": "r_76d6e517-0353-4255-a09e-483e389cd8a4",
+          "name": "Line 3",
+          "points": "56.10,58.74 90.00,58.74 90.00,63.30 56.10,63.30",
+          "canvas": {
+            "index": 759,
+            "label": "374v"
+          }
+        },
+        {
+          "id": "r_f4b3153b-fa2f-447f-8f58-6361f1f685f6",
+          "name": "Line 2",
+          "points": "54.47,54.36 89.95,54.36 89.95,59.11 54.47,59.11",
+          "canvas": {
+            "index": 759,
+            "label": "374v"
+          }
+        }
+      ]
+    },
+    "regionItems": {
+      "r_76ca1e4c-40ad-4243-92bb-52a76a1637f2": [
+        {
+          "id": "i_a743bc35-951f-4f40-b570-bf6121787190",
+          "pattern": "[*ddL]",
+          "points": "34.63,15.01 35.97,15.01 35.97,16.51 34.63,16.51",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|3|for-|A4-G4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_384a74ac-3344-4f4b-a6e4-1c7b4863c5e6",
+          "pattern": "[*dL]",
+          "points": "30.11,15.09 31.58,15.09 31.58,16.55 30.11,16.55",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|3|Et|A4-F4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_a2022a2b-6c72-4a42-b09c-ecacb4e0cd8d",
+          "pattern": "[*dL]",
+          "points": "58.90,13.62 60.38,13.62 60.38,14.84 58.90,14.84",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|3|an-|C5-B4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_25c44b5c-3cb9-4a56-b00f-e8a5bb92c2d6",
+          "pattern": "[*uO]dd",
+          "points": "28.26,15.25 29.74,15.25 29.74,16.79 28.26,16.79",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|3|su|G4-A4-G4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_96313728-b407-48fa-b11e-5ae5aadb8663",
+          "pattern": "[*ud]",
+          "points": "39.70,15.01 41.18,15.01 41.18,16.14 39.70,16.14",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|3|ue-|G4-A4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_bd9d6f90-69ef-4b25-8935-ba5dee2d684e",
+          "pattern": "[*uu]",
+          "points": "22.72,14.44 24.57,14.44 24.57,15.90 22.72,15.90",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|3|no-|A4-B4-C5"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_21b1624d-f9cf-4e5b-9c7b-339340076446",
+          "pattern": "[*d]",
+          "points": "25.92,15.17 26.91,15.17 26.91,16.14 25.92,16.14",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|3|ne|A4-G4"
+          },
+          "variant": "c"
+        }
+      ],
+      "r_f5582aeb-f405-4592-936b-769a0d8088cb": [
+        {
+          "id": "i_c715730e-1a31-4334-af76-c5daadf31192",
+          "pattern": "*[eu]",
+          "points": "63.28,9.15 65.18,9.15 65.18,10.49 63.28,10.49",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|2|bem|C5-C5-D5"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_764acdd9-e78a-48da-af4c-835693ba795b",
+          "pattern": "[*uud]",
+          "points": "18.86,9.74 21.41,9.74 21.41,11.75 18.86,11.75",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|2|spi-|B4-D5-E5-D5"
+          },
+          "variant": ""
+        }
+      ],
+      "r_6b189d4e-2982-4db0-8aa7-07e034922811": [
+        {
+          "id": "i_649ab0a7-a079-423d-aa4a-fdd94a31a82b",
+          "pattern": "*[ed]",
+          "points": "24.43,18.40 26.59,18.40 26.59,19.65 24.43,19.65",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|4|an-|C5-C5-B4"
+          },
+          "variant": "c"
+        },
+        {
+          "id": "i_fccec2bc-e576-456b-8fe7-df9f6758221b",
+          "pattern": "[*u]",
+          "points": "26.13,19.41 27.63,19.41 27.63,20.56 26.13,20.56",
+          "linkData": {
+            "sysId": "Vat 3797-375-2|375r|4|nu-|G4-A4"
+          },
+          "variant": "b"
+        }
+      ],
+      "r_66812917-a617-427b-9946-08582e48903c": [
+        {
+          "id": "i_848bb89b-5a12-45e3-b2cb-53e51f91d76a",
+          "pattern": "*[euuL]",
+          "points": "78.75,72.16 80.75,72.16 80.75,73.70 78.75,73.70",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|6|den-|C5-C5-D5-E5"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_e44d63e1-88a5-45d4-a620-b40146bf2fa0",
+          "pattern": "*Odd",
+          "points": "58.54,73.27 59.97,73.27 59.97,74.73 58.54,74.73",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|6|na-|B4-A4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_97b3bb71-5fd9-4be7-a6e7-9eaab30091bb",
+          "pattern": "*[eu]",
+          "points": "61.46,72.37 63.27,72.37 63.27,73.66 61.46,73.66",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|6|ui-|C5-C5-D5"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_ab9ae5c4-ebe8-4d98-832f-9d5dbb4d5684",
+          "pattern": "[*d]",
+          "points": "71.23,71.86 72.53,71.86 72.53,72.89 71.23,72.89",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|6|uit|E5-D5"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_93aa44bc-a7aa-419b-8790-4b87302ff65e",
+          "pattern": "[*d]",
+          "points": "76.54,72.33 77.90,72.33 77.90,74.38 76.54,74.38",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|6|gau-|D5-A4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_9e90f055-7bfe-45e8-9ded-5fbf4985e1ed",
+          "pattern": "[*u]",
+          "points": "73.31,72.37 74.47,72.37 74.47,73.32 73.31,73.32",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|6|cę-|C5-D5"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_ba0e7b2e-319c-4641-986b-4ab9212c2914",
+          "pattern": "[*uu]dd",
+          "points": "68.64,71.39 70.85,71.39 70.85,72.97 68.64,72.97",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|6|tra-|D5-E5-F5-E5-D5"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_6e64493d-6291-4eba-a175-f962458360d7",
+          "pattern": "*",
+          "points": "85.54,72.20 86.32,72.20 86.32,72.93 85.54,72.93",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|6|ca-|D5"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_708737c8-16c0-4ac9-b043-ff8834a4cc2c",
+          "pattern": "*",
+          "points": "67.16,72.72 68.19,72.72 68.19,73.36 67.16,73.36",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|6|ne-|C5"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_6700da32-f5e6-4b4d-9c39-bf044a25a3e1",
+          "pattern": "*",
+          "points": "82.37,72.72 83.54,72.72 83.54,73.44 82.37,73.44",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|6|so-|C5"
+          },
+          "variant": "c"
+        }
+      ],
+      "r_95d721b1-bf7b-4489-94fb-aadb587726f8": [
+        {
+          "id": "i_9b3e94c3-7924-4f60-9216-ed29f024b94d",
+          "pattern": "[*uL]",
+          "points": "72.07,63.07 73.64,63.07 73.64,64.89 72.07,64.89",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|4|Con-|D5-F5"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_e2cdc0f4-d84b-4bf8-98af-325a43ddb4e1",
+          "pattern": "*dd",
+          "points": "62.95,64.11 64.43,64.11 64.43,65.69 62.95,65.69",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|4|Pre-|D5-C5-B4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_2d906768-7b4a-427f-be71-f7f20aca64c4",
+          "pattern": "[*u]dd",
+          "points": "80.79,64.24 82.73,64.24 82.73,65.81 80.79,65.81",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|4|te|C5-D5-C5-B4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_bbfee1e9-24df-41f1-afe3-adf0563c5bab",
+          "pattern": "*[ed]",
+          "points": "70.32,64.27 72.01,64.27 72.01,65.14 70.32,65.14",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|4|Con-|D5-D5-C5"
+          },
+          "variant": "b"
+        }
+      ],
+      "r_9fcc02ac-233b-4e4c-9961-3a5a7d1081bd": [
+        {
+          "id": "i_098c86fe-879f-43c4-83f8-81bc860708e4",
+          "pattern": "[*uL]",
+          "points": "85.48,75.68 86.67,75.68 86.67,76.47 85.48,76.47",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|7|ei-|F4-G4"
+          },
+          "variant": "a"
+        }
+      ],
+      "r_76d6e517-0353-4255-a09e-483e389cd8a4": [
+        {
+          "id": "i_ec903b0a-0bee-41f4-8866-ce5ba5888208",
+          "pattern": "[*dL]",
+          "points": "86.61,59.93 87.44,59.93 87.44,60.85 86.61,60.85",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|3|il-|D5-C5"
+          },
+          "variant": "b"
+        }
+      ],
+      "r_f4b3153b-fa2f-447f-8f58-6361f1f685f6": [
+        {
+          "id": "i_42ac9c80-45a5-470d-81a9-2e17cbb4212e",
+          "pattern": "*e",
+          "points": "57.68,56.22 58.81,56.22 58.81,57.01 57.68,57.01",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|2|Sur-|C5-C5"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_31630b83-fd02-4657-b25e-d8a9484a3c3d",
+          "pattern": "[*udL]",
+          "points": "58.54,56.26 59.88,56.26 59.88,57.76 58.54,57.76",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|2|Sur-|A4-C5-B4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_c607fa08-e220-4e13-9436-cbbb703bf6d6",
+          "pattern": "*dd",
+          "points": "73.17,55.96 74.31,55.96 74.31,57.94 73.17,57.94",
+          "linkData": {
+            "sysId": "Vat 3797-374v-b-1|374v|2|es|D5-C5-A4"
+          },
+          "variant": ""
+        }
+      ]
+    },
+    "manualLines": {},
+    "iiifLinks": {
+      "Vat 3797": "https://digi.vatlib.it/iiif/MSS_Vat.lat.3797/manifest.json"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-21-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Gaudeamus)" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "21" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/FestUndGattung> "Gaudeamus intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Gaudeamus intr A [mel I H] 157^CM B (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-21-6" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "–" ;
+    <http://monodicum/documentFoliostart> "21" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "a5704b8a-1144-40bc-983b-0f061aa756f7" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Est qui nutu" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "La 263-21-6", "a5704b8a-1144-40bc-983b-0f061aa756f7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-21-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a5704b8a-1144-40bc-983b-0f061aa756f7>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-21-6/index.html> ;
+    owl:sameAs <http://monodicum/a5704b8a-1144-40bc-983b-0f061aa756f7> .

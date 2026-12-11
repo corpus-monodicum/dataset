@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-345-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Mihi autem)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "348" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Mihi autem intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Mihi autem intr 17 A 18 B 19 C D 41 A 42 B 43 C 39 E 44^1 A 44^2 B 45 C 48 A 57 C 27 A 28 B 29 C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-345-9" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Andreas" ;
+    <http://monodicum/documentFoliostart> "345" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "1489a55d-01f7-4c51-8b24-640c0da61b2b" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Festis nunc" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "1489a55d-01f7-4c51-8b24-640c0da61b2b", "Apt 17-345-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-345-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1489a55d-01f7-4c51-8b24-640c0da61b2b>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-345-9/index.html> ;
+    owl:sameAs <http://monodicum/1489a55d-01f7-4c51-8b24-640c0da61b2b> .

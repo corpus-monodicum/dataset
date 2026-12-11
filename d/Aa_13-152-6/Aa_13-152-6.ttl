@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-152-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "152v" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 55, 37" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-152-6" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Confessores" ;
+    <http://monodicum/documentFoliostart> "152" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "21f29e05-f701-4045-aa4a-352e2e8f9a14" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Supernae matris" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "21f29e05-f701-4045-aa4a-352e2e8f9a14", "Aa 13-152-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-152-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/21f29e05-f701-4045-aa4a-352e2e8f9a14>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-152-6/index.html> ;
+    owl:sameAs <http://monodicum/21f29e05-f701-4045-aa4a-352e2e8f9a14> .

@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Be_792>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Staatsbibliothek PKB" ;
+    <http://monodicum/sourceBibliotheksort> "Berlin" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. lat. fol. 792" ;
+    <http://monodicum/sourceCantus_century> "14." ;
+    <http://monodicum/sourceCantus_siglum> "Be 792" ;
+    <http://monodicum/sourceDatierung> "14. Jh 2. Hälfte" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+3" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Kollegiatsift Sankt Marien" ;
+    <http://monodicum/sourceHerkunftsort> "Erfurt" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Be 792" ;
+    <http://monodicum/sourceJahrhundert> "14." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Be 792" ;
+    <http://monodicum/sourceQuellentyp> "Missale mit Tropen" ;
+    dcterms:identifier "Be 792" ;
+    dcterms:title "Be 792" ;
+    owl:sameAs <http://monodicum/Be+792> .

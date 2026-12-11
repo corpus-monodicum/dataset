@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-55-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "55" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ei 366-55-4S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/documentBibliographischerverweis> "CT III (Resurr intr Q, S. 217)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-55-4" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "55" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "51d9ceab-9a18-4a61-806d-09f2b319f5c0" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem quaeritis in sepulchro" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "51d9ceab-9a18-4a61-806d-09f2b319f5c0", "Ei 366-55-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-55-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/51d9ceab-9a18-4a61-806d-09f2b319f5c0>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-55-4/index.html> ;
+    owl:sameAs <http://monodicum/51d9ceab-9a18-4a61-806d-09f2b319f5c0> .

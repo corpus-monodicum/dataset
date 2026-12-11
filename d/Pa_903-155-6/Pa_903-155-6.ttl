@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-155-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Viri Galilaei; Off.)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "155" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/FestUndGattung> "Ascens off" ;
+    <http://monodicum/documentBibliographischerverweis> "Ascens off 9 A 11 B 10 C 12 D (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-155-6" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Ascensio domini" ;
+    <http://monodicum/documentFoliostart> "155" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "76eb0554-d944-4d50-a11b-80e1d85e8fe1" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Elevatus est" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "76eb0554-d944-4d50-a11b-80e1d85e8fe1", "Pa 903-155-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-155-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/76eb0554-d944-4d50-a11b-80e1d85e8fe1>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-155-6/index.html> ;
+    owl:sameAs <http://monodicum/76eb0554-d944-4d50-a11b-80e1d85e8fe1> .

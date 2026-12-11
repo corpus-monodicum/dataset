@@ -14,7 +14,9 @@
         "library": "Domstiftsbibliothek",
         "place": "Naumburg",
         "shelfmark": "Chorbuch I",
-        "iiif_manifests": [],
+        "iiif_manifests": [
+          "https://archive.thulb.uni-jena.de/korax/api/iiif/presentation/v2/Korax_derivate_00002026/manifest"
+        ],
         "online_catalogue": []
       },
       "rights": {

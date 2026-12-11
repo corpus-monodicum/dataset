@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Lo_15102>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "British Library" ;
+    <http://monodicum/sourceBibliotheksort> "London" ;
+    <http://monodicum/sourceBibliothekssignatur> "Add. 15102" ;
+    <http://monodicum/sourceCantus_century> "15." ;
+    <http://monodicum/sourceCantus_siglum> "Lo 15102" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Abtei St Martin" ;
+    <http://monodicum/sourceHerkunftsort> "Sponheim" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Lo 15102" ;
+    <http://monodicum/sourceJahrhundert> "15." ;
+    <http://monodicum/sourceOrdenstradition> "Benediktiner" ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Lo 15102" ;
+    dcterms:identifier "Lo 15102" ;
+    dcterms:title "Lo 15102" ;
+    owl:sameAs <http://monodicum/Lo+15102> .

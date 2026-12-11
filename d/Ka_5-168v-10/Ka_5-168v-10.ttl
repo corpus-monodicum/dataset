@@ -1,0 +1,35 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ka_5-168v-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Ka 5-87v-4" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "168v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Resurr intr" ;
+    <http://monodicum/Melodie_Quelle> "168" ;
+    <http://monodicum/documentBibliographischerverweis> "Resurr intr 20 A (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ka 5-168v-10" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "168v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "84e3287a-172f-448b-8cb4-3c6b5d6c93b6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ka 5" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Postquam factus" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "84e3287a-172f-448b-8cb4-3c6b5d6c93b6", "Ka 5-168v-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ka_5> ;
+    dcterms:title "Ka 5-168v-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/84e3287a-172f-448b-8cb4-3c6b5d6c93b6>, <https://corpus-monodicum.github.io/dataset/sources/Ka_5/documents/Ka_5-168v-10/index.html> ;
+    owl:sameAs <http://monodicum/84e3287a-172f-448b-8cb4-3c6b5d6c93b6> .

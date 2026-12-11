@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-161-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Mihi autem)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "161" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/FestUndGattung> "Mihi autem intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Mihi autem intr 40 A 39 B 48 C [mel II A] A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-161-3" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Andreas" ;
+    <http://monodicum/documentFoliostart> "161" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "e25dff1a-d865-4611-bf05-e6449c610665" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alma dies ... Andreae" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "Pa 903-161-3", "e25dff1a-d865-4611-bf05-e6449c610665" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-161-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e25dff1a-d865-4611-bf05-e6449c610665>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-161-3/index.html> ;
+    owl:sameAs <http://monodicum/e25dff1a-d865-4611-bf05-e6449c610665> .

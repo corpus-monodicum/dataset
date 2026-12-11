@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Pa_833",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Bibliothèque nationale de France"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Paris"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Lat. 833"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "12."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Pa 833"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "12. Jh 2. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceFoliooffset": [
+    {
+      "@value": "pageNr+1"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Saint-Étienne-à-Arnes"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen aus Ordenstraditionen"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Pa 833"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "12."
+    }
+  ],
+  "http://monodicum/sourceOrdenstradition": [
+    {
+      "@value": "Prämonstratenser"
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Pa 833"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Missale, Kyriale"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 833"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 833"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Pa+833"
+    }
+  ]
+}

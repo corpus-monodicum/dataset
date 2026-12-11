@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_778-206-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "206v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "CT VII, 101: 1a 1b 2a 2b 3a 3b 4a 4b 5" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 778-206-5" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "206" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "c3995407-9323-4608-907a-a13b948ddd40" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 778" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Patris dextera" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "Pa 778-206-5", "c3995407-9323-4608-907a-a13b948ddd40" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_778> ;
+    dcterms:title "Pa 778-206-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c3995407-9323-4608-907a-a13b948ddd40>, <https://corpus-monodicum.github.io/dataset/sources/Pa_778/documents/Pa_778-206-5/index.html> ;
+    owl:sameAs <http://monodicum/c3995407-9323-4608-907a-a13b948ddd40> .

@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Or_201-198-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "198" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Referenz_auf_Spiel> "Or 201-196-16S" ;
+    <http://monodicum/SpielName> "Nicholas play: Son of Getron" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Or 201-198-4" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFeier> "Laudes" ;
+    <http://monodicum/documentFesttag> "Nicolaus" ;
+    <http://monodicum/documentFoliostart> "198" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "df4fa9c2-4117-48da-88ed-34d4d1390255" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Or 201" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Noli puer talia" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "Or 201-198-4", "df4fa9c2-4117-48da-88ed-34d4d1390255" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Or_201> ;
+    dcterms:title "Or 201-198-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/df4fa9c2-4117-48da-88ed-34d4d1390255>, <https://corpus-monodicum.github.io/dataset/sources/Or_201/documents/Or_201-198-4/index.html> ;
+    owl:sameAs <http://monodicum/df4fa9c2-4117-48da-88ed-34d4d1390255> .

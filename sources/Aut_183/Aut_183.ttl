@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Aut_183>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque municipale" ;
+    <http://monodicum/sourceBibliotheksort> "Autun" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. S 183 (Z)" ;
+    <http://monodicum/sourceCantus_century> "13." ;
+    <http://monodicum/sourceCantus_siglum> "Aut 183" ;
+    <http://monodicum/sourceDatierung> "13. Jh 1. Hälfte" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Abtei Saint-Martin" ;
+    <http://monodicum/sourceHerkunftsort> "Autun" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen französischer Herkunft" ;
+    <http://monodicum/sourceId> "Aut 183" ;
+    <http://monodicum/sourceJahrhundert> "13." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Aut 183" ;
+    <http://monodicum/sourceQuellentyp> "Prozessionar mit Tropen" ;
+    dcterms:identifier "Aut 183" ;
+    dcterms:title "Aut 183" ;
+    owl:sameAs <http://monodicum/Aut+183> .

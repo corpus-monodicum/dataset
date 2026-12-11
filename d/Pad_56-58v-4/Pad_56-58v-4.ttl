@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_56-58v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "58v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Referenz_auf_Spiel> "Pad 56-58v-4S" ;
+    <http://monodicum/SpielName> "Magi play" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 1447" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 56-58v-4" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "58v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "299b8fbf-66ba-4303-adf8-5a1efebd805f" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 56" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Apertis thesauris" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "299b8fbf-66ba-4303-adf8-5a1efebd805f", "Pad 56-58v-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_56> ;
+    dcterms:title "Pad 56-58v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/299b8fbf-66ba-4303-adf8-5a1efebd805f>, <https://corpus-monodicum.github.io/dataset/sources/Pad_56/documents/Pad_56-58v-4/index.html> ;
+    owl:sameAs <http://monodicum/299b8fbf-66ba-4303-adf8-5a1efebd805f> .

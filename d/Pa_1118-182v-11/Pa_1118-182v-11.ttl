@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1118-182v-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "183v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodie_Standard> "Te decet" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 265; AH 53, 65" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1118-182v-11" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "182v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "13a7fad1-7ea5-43e0-b000-ce67b7e22efd" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1118" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Arvi polique" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "13a7fad1-7ea5-43e0-b000-ce67b7e22efd", "Pa 1118-182v-11" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1118> ;
+    dcterms:title "Pa 1118-182v-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/13a7fad1-7ea5-43e0-b000-ce67b7e22efd>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1118/documents/Pa_1118-182v-11/index.html> ;
+    owl:sameAs <http://monodicum/13a7fad1-7ea5-43e0-b000-ce67b7e22efd> .

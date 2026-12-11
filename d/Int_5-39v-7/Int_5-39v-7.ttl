@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Int_5-39v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "40" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/documentBibliographischerverweis> "Susc 79 A 80 B (CT IX)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Int 5-39v-7" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "39v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "9c05208e-1072-434f-8840-71f41f7b3496" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Int 5" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Maria offerens" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "9c05208e-1072-434f-8840-71f41f7b3496", "Int 5-39v-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Int_5> ;
+    dcterms:title "Int 5-39v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9c05208e-1072-434f-8840-71f41f7b3496>, <https://corpus-monodicum.github.io/dataset/sources/Int_5/documents/Int_5-39v-7/index.html> ;
+    owl:sameAs <http://monodicum/9c05208e-1072-434f-8840-71f41f7b3496> .

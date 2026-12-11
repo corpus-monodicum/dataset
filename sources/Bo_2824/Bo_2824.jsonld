@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Bo_2824",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Biblioteca Universitaria"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Bologna"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Ms. 2824"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "11."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Bo 2824"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "11. Jh 2. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "San Silvestro"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Nonantola"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen italienischer Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Bo 2824"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "11."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Bo 2824"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Tropar, Prosar"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Bo 2824"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Bo 2824"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Bo+2824"
+    }
+  ]
+}

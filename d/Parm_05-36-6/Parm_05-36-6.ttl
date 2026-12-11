@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Parm_05-36-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Nunc scio" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "36" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Nunc scio vere intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nunc scio vere intr 80 (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Parm 05-36-6" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "36" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "ce450a8b-811f-45fe-92b0-f6d2d60ba798" ;
+    <http://monodicum/documentKommentar> "Nur Text: nach der ersten Seite der Introitus-Eintragung am unteren Rand: \"Ante officium\": Also Beginn des Tropus: Zeile 1 (Introitus) oder 6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Parm 05" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Beatissimus Petrus" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Parm 05-36-6", "ce450a8b-811f-45fe-92b0-f6d2d60ba798" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Parm_05> ;
+    dcterms:title "Parm 05-36-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ce450a8b-811f-45fe-92b0-f6d2d60ba798>, <https://corpus-monodicum.github.io/dataset/sources/Parm_05/documents/Parm_05-36-6/index.html> ;
+    owl:sameAs <http://monodicum/ce450a8b-811f-45fe-92b0-f6d2d60ba798> .

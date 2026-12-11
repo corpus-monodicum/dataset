@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-65-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "65v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 39" ;
+    <http://monodicum/documentBibliographischerverweis> "CT XII, 29: 1 2 3 4 19 20 21 22 23 5 24 25" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-65-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "65" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "7f346368-9d24-4ac6-ab88-c26d25606442" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laudat in excelsis" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "7f346368-9d24-4ac6-ab88-c26d25606442", "Pa 1871-65-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-65-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7f346368-9d24-4ac6-ab88-c26d25606442>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-65-6/index.html> ;
+    owl:sameAs <http://monodicum/7f346368-9d24-4ac6-ab88-c26d25606442> .

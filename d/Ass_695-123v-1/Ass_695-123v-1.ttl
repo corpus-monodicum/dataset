@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ass_695-123v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "124v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 55, 50" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ass 695-123v-1" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Agnes" ;
+    <http://monodicum/documentFoliostart> "123v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "1996292a-40c4-411a-af5e-72950225468f" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ass 695" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Animemur ad agonem" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "1996292a-40c4-411a-af5e-72950225468f", "Ass 695-123v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ass_695> ;
+    dcterms:title "Ass 695-123v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1996292a-40c4-411a-af5e-72950225468f>, <https://corpus-monodicum.github.io/dataset/sources/Ass_695/documents/Ass_695-123v-1/index.html> ;
+    owl:sameAs <http://monodicum/1996292a-40c4-411a-af5e-72950225468f> .

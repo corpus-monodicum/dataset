@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1118-231v-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "232v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodie_Standard> "Haec est dies" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 170" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1118-231v-9" ;
+    <http://monodicum/documentFesttag> "Martinus" ;
+    <http://monodicum/documentFoliostart> "231v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "aca4789e-3d6c-49dc-a4aa-454dc54bb25f" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1118" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Haec est dies veneranda" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "Pa 1118-231v-9", "aca4789e-3d6c-49dc-a4aa-454dc54bb25f" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1118> ;
+    dcterms:title "Pa 1118-231v-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/aca4789e-3d6c-49dc-a4aa-454dc54bb25f>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1118/documents/Pa_1118-231v-9/index.html> ;
+    owl:sameAs <http://monodicum/aca4789e-3d6c-49dc-a4aa-454dc54bb25f> .

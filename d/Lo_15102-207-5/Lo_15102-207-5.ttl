@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Lo_15102-207-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "207" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Referenz_auf_Spiel> "Lo 15102-207-4S" ;
+    <http://monodicum/SpielName> "Ordo virtutum (The Play of the Virtues)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Lo 15102-207-5" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFoliostart> "207" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "ef6f419c-5785-441e-b098-15d5c07820f6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Lo 15102" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "O antiqui sancti" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "Lo 15102-207-5", "ef6f419c-5785-441e-b098-15d5c07820f6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Lo_15102> ;
+    dcterms:title "Lo 15102-207-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ef6f419c-5785-441e-b098-15d5c07820f6>, <https://corpus-monodicum.github.io/dataset/sources/Lo_15102/documents/Lo_15102-207-5/index.html> ;
+    owl:sameAs <http://monodicum/ef6f419c-5785-441e-b098-15d5c07820f6> .

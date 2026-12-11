@@ -1,0 +1,129 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Rhe_2-133v-a-16",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Spiele"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Elaine Stratton Hild"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "133v-a"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "24"
+    }
+  ],
+  "http://monodicum/Referenz_auf_Spiel": [
+    {
+      "@value": "Rhe 2-132v-a-38S"
+    }
+  ],
+  "http://monodicum/SpielName": [
+    {
+      "@value": "Exhortatio virtutum, Scivias Book III Vision 13"
+    }
+  ],
+  "http://monodicum/Zusatz_zu_Textinitium": [
+    {
+      "@value": "Ohne Notation"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Rhe 2-133v-a-16"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "133v-a"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Spiele-Passus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "676ccc70-3826-4b84-a6e9-de942a624bd7"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Rhe 2"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Nos uirtutes"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "16"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "676ccc70-3826-4b84-a6e9-de942a624bd7"
+    },
+    {
+      "@value": "Rhe 2-133v-a-16"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Rhe_2"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Rhe 2-133v-a-16"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/676ccc70-3826-4b84-a6e9-de942a624bd7"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Rhe_2/documents/Rhe_2-133v-a-16/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/676ccc70-3826-4b84-a6e9-de942a624bd7"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/PaA_135-228a-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "228b" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 68" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 47, 14" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "PaA 135-228a-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "228a" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "434d28c4-78bc-4c14-80fd-1e7500e988c2" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "PaA 135" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Pater creator" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "434d28c4-78bc-4c14-80fd-1e7500e988c2", "PaA 135-228a-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/PaA_135> ;
+    dcterms:title "PaA 135-228a-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/434d28c4-78bc-4c14-80fd-1e7500e988c2>, <https://corpus-monodicum.github.io/dataset/sources/PaA_135/documents/PaA_135-228a-1/index.html> ;
+    owl:sameAs <http://monodicum/434d28c4-78bc-4c14-80fd-1e7500e988c2> .

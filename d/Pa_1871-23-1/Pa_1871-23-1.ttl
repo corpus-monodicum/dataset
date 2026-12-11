@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-23-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(De ventre matris)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "24" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "De ventre intr" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Teilweise ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "De ventre intr 57^1 A 42 A 45 A 56 C 46 D 47 F 48 G 32 A 15 B 16 C 17 D 18 E 34 F H [mel I A] 22 A 23 C 24 D 49 F 35 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-23-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Baptista" ;
+    <http://monodicum/documentFoliostart> "23" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "3db2adc3-85ab-4323-be52-c5112db366ba" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem creditis natum" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "3db2adc3-85ab-4323-be52-c5112db366ba", "Pa 1871-23-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-23-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/3db2adc3-85ab-4323-be52-c5112db366ba>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-23-1/index.html> ;
+    owl:sameAs <http://monodicum/3db2adc3-85ab-4323-be52-c5112db366ba> .

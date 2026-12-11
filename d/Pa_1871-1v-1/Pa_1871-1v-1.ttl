@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-1v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "1v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/Melodie_Standard> "Post partum" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 42, 222" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-1v-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "1v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "57b2a619-9107-4b8f-90e0-1c363718d532" ;
+    <http://monodicum/documentKommentar> "Nachtrag" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sophistica nunc catervula" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "57b2a619-9107-4b8f-90e0-1c363718d532", "Pa 1871-1v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-1v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/57b2a619-9107-4b8f-90e0-1c363718d532>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-1v-1/index.html> ;
+    owl:sameAs <http://monodicum/57b2a619-9107-4b8f-90e0-1c363718d532> .

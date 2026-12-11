@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_17328-170v-10b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Lieder" ;
+    <http://monodicum/Cantus_ID> "850162" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "171" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodiennummer_Katalog> "Eifrig/Pfisterer 225Bb" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 17328-170v-10b" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "170v" ;
+    <http://monodicum/documentGattung1> "Benedicamus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "fad37163-1144-497c-a09e-6ecc1c2410da" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 17328" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Benedicamus domino" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "Pa 17328-170v-10b", "fad37163-1144-497c-a09e-6ecc1c2410da" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_17328> ;
+    dcterms:title "Pa 17328-170v-10b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/fad37163-1144-497c-a09e-6ecc1c2410da>, <https://corpus-monodicum.github.io/dataset/sources/Pa_17328/documents/Pa_17328-170v-10b/index.html> ;
+    owl:sameAs <http://monodicum/fad37163-1144-497c-a09e-6ecc1c2410da> .

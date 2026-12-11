@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Be_664>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Staatsbibliothek PKB" ;
+    <http://monodicum/sourceBibliotheksort> "Berlin" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. lat. 4° 664" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Be 664" ;
+    <http://monodicum/sourceDatierung> "12. Jh, 2. Hälfte" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Augustinerinnenstift" ;
+    <http://monodicum/sourceHerkunftsort> "Stuben (Mosel)" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Be 664" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Be 664" ;
+    <http://monodicum/sourceQuellentyp> "Graduale, Kyriale, Sequentiar" ;
+    dcterms:identifier "Be 664" ;
+    dcterms:title "Be 664" ;
+    owl:sameAs <http://monodicum/Be+664> .

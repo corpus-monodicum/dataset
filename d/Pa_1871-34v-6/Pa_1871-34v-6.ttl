@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-34v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Statuit)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "36" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Statuit intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Statuit intr 184 A 108 A 46 A 47 C 48 D 49 E F 65 A 136 C 67 D 68 E G 104 A 105 C 106 D 107 E H 58 A 121 C 122 D 60 E I 109 A 144 C 110 D 111 E 34 A 35 C 145 D 37 E K [mel I D] 147 A 113 C 114 D 115 E 148 A 116 B 124 C 125 D 126 E 146 A 117 B 118 C 119 D 120 E (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-34v-6" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Martinus" ;
+    <http://monodicum/documentFoliostart> "34v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "b9dd1622-5125-4901-9efe-aa768fdc14f5" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Iam patronis" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Pa 1871-34v-6", "b9dd1622-5125-4901-9efe-aa768fdc14f5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-34v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b9dd1622-5125-4901-9efe-aa768fdc14f5>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-34v-6/index.html> ;
+    owl:sameAs <http://monodicum/b9dd1622-5125-4901-9efe-aa768fdc14f5> .

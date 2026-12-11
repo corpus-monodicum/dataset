@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Nvr_116>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceCantus_siglum> "Nvr 116" ;
+    <http://monodicum/sourceId> "Nvr 116" ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Nvr 116" ;
+    dcterms:identifier "Nvr 116" ;
+    dcterms:title "Nvr 116" ;
+    owl:sameAs <http://monodicum/Nvr+116> .

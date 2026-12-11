@@ -1,0 +1,975 @@
+{
+  "type": "cm-manuscript-export",
+  "schemaVersion": 2,
+  "exportedAt": "2026-11-20T09:07:17.103Z",
+  "exportedManuscripts": [
+    "Ei 366"
+  ],
+  "data": {
+    "personalTables": [
+      {
+        "id": "t_e829682e-f18f-4a89-bd38-021c9e51237b",
+        "name": "Ei 366",
+        "source": "Ei 366",
+        "notes": "11b: nur von späterer Hand.\n50: nur als Ergebnis von Korrekturen.",
+        "patterns": [],
+        "rows": [
+          {
+            "pattern": "*",
+            "customId": "10",
+            "notes": ""
+          },
+          {
+            "pattern": "*e",
+            "customId": "11",
+            "notes": ""
+          },
+          {
+            "pattern": "*[ed]",
+            "customId": "12",
+            "notes": ""
+          },
+          {
+            "pattern": "[*d]",
+            "customId": "20",
+            "notes": ""
+          },
+          {
+            "pattern": "[*du]",
+            "customId": "21",
+            "notes": ""
+          },
+          {
+            "pattern": "[*de]",
+            "customId": "22",
+            "notes": ""
+          },
+          {
+            "pattern": "*u",
+            "customId": "30",
+            "notes": ""
+          },
+          {
+            "pattern": "*uu",
+            "customId": "31",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]",
+            "customId": "40",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ud]",
+            "customId": "41",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]dd",
+            "customId": "42",
+            "notes": ""
+          },
+          {
+            "pattern": "*d",
+            "customId": "50",
+            "notes": ""
+          },
+          {
+            "pattern": "*dd",
+            "customId": "51",
+            "notes": ""
+          },
+          {
+            "pattern": "*ddu",
+            "customId": "52",
+            "notes": ""
+          },
+          {
+            "pattern": "*SeS",
+            "customId": "61",
+            "notes": ""
+          },
+          {
+            "pattern": "*SeSeS",
+            "customId": "62",
+            "notes": ""
+          },
+          {
+            "pattern": "*SuSeS",
+            "customId": "63",
+            "notes": ""
+          },
+          {
+            "pattern": "*S[eu]",
+            "customId": "64",
+            "notes": ""
+          },
+          {
+            "pattern": "*S[uud]",
+            "customId": "65",
+            "notes": ""
+          },
+          {
+            "pattern": "*ddS",
+            "customId": "66",
+            "notes": ""
+          },
+          {
+            "pattern": "[*eO]",
+            "customId": "71",
+            "notes": ""
+          },
+          {
+            "pattern": "[*eO]d",
+            "customId": "72",
+            "notes": ""
+          },
+          {
+            "pattern": "*eOd",
+            "customId": "73",
+            "notes": ""
+          },
+          {
+            "pattern": "[*deO]",
+            "customId": "74",
+            "notes": ""
+          },
+          {
+            "pattern": "[*d]eO",
+            "customId": "75",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ueO]",
+            "customId": "76",
+            "notes": ""
+          },
+          {
+            "pattern": "[*Qu]",
+            "customId": "80",
+            "notes": ""
+          },
+          {
+            "pattern": "*[uQu]",
+            "customId": "81",
+            "notes": ""
+          },
+          {
+            "pattern": "*[eQu]",
+            "customId": "82",
+            "notes": ""
+          },
+          {
+            "pattern": "[*dL]",
+            "customId": "10+/20-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*uL]",
+            "customId": "10+/40-",
+            "notes": ""
+          },
+          {
+            "pattern": "*[edL]",
+            "customId": "11+",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ddL]",
+            "customId": "20+",
+            "notes": ""
+          },
+          {
+            "pattern": "[*udL]",
+            "customId": "40+/41-",
+            "notes": ""
+          }
+        ],
+        "isPublished": true
+      }
+    ],
+    "regions": {
+      "Ei 366_33r": [
+        {
+          "id": "r_325b0c36-a6d6-42dc-b8ca-ea1ea3ad47e1",
+          "name": "Line 13",
+          "points": "66.63,63.97 86.07,63.97 86.07,68.88 66.63,68.88",
+          "canvas": {
+            "index": 52,
+            "label": "33"
+          }
+        },
+        {
+          "id": "r_bde6c92c-3d43-46cd-801e-e88d78bc91d7",
+          "name": "Line 12",
+          "points": "66.65,59.04 86.19,59.04 86.19,63.45 66.65,63.45",
+          "canvas": {
+            "index": 52,
+            "label": "33"
+          }
+        },
+        {
+          "id": "r_78a72e1d-7314-48f6-8359-fe3267d78c20",
+          "name": "Line 2",
+          "points": "5.51,10.08 64.07,10.08 64.07,15.46 5.51,15.46",
+          "canvas": {
+            "index": 52,
+            "label": "33"
+          }
+        }
+      ],
+      "Ei 366_53r": [
+        {
+          "id": "r_74c27f2a-9863-4bf3-b5e5-0c83ebb45539",
+          "name": "Line 7",
+          "points": "4.69,33.08 62.43,33.08 62.43,39.07 4.69,39.07",
+          "canvas": {
+            "index": 72,
+            "label": "53"
+          }
+        },
+        {
+          "id": "r_fec1869f-1e2c-45a7-a350-4069fe2202e2",
+          "name": "Line 14",
+          "points": "3.66,67.06 62.75,67.06 62.75,73.07 3.66,73.07",
+          "canvas": {
+            "index": 72,
+            "label": "53"
+          }
+        },
+        {
+          "id": "r_e1d61bc4-2b26-4a85-ad4b-c39c096956b6",
+          "name": "Line 12",
+          "points": "4.08,57.45 62.13,57.45 62.13,63.27 4.08,63.27",
+          "canvas": {
+            "index": 72,
+            "label": "53"
+          }
+        }
+      ],
+      "Ei 366_22r": [
+        {
+          "id": "r_4b764936-c93d-4eec-a8bc-bc37004b8f23",
+          "name": "Line 1",
+          "points": "28.38,12.49 51.31,12.49 51.31,16.76 28.38,16.76",
+          "canvas": {
+            "index": 41,
+            "label": "22"
+          }
+        }
+      ],
+      "Ei 366_21r": [
+        {
+          "id": "r_c3f00a6d-1674-4d4c-af1b-9060648427be",
+          "name": "Line 1",
+          "points": "47.21,13.34 66.33,13.34 66.33,17.04 47.21,17.04",
+          "canvas": {
+            "index": 40,
+            "label": "21"
+          }
+        }
+      ],
+      "Ei 366_7r": [
+        {
+          "id": "r_57bfffa8-1c8a-4af1-b173-ca9c28c1df48",
+          "name": "Line 8",
+          "points": "63.02,37.04 81.22,37.04 81.22,41.30 63.02,41.30",
+          "canvas": {
+            "index": 26,
+            "label": "7"
+          }
+        }
+      ],
+      "Ei 366_10r": [
+        {
+          "id": "r_873bf506-637a-4233-8f75-842003eb35dc",
+          "name": "Line 5",
+          "points": "10.69,25.83 33.96,25.83 33.96,29.57 10.69,29.57",
+          "canvas": {
+            "index": 29,
+            "label": "10"
+          }
+        },
+        {
+          "id": "r_e0563910-9586-48b7-a236-4a2d0cca3a21",
+          "name": "Line 15",
+          "points": "11.25,74.71 33.74,74.71 33.74,79.58 11.25,79.58",
+          "canvas": {
+            "index": 29,
+            "label": "10"
+          }
+        }
+      ],
+      "Ei 366_17r": [
+        {
+          "id": "r_63d68056-3c4a-4807-a635-8973756af8cb",
+          "name": "Line 10",
+          "points": "65.91,43.79 84.66,43.79 84.66,48.05 65.91,48.05",
+          "canvas": {
+            "index": 36,
+            "label": "17"
+          }
+        }
+      ],
+      "Ei 366_15r": [
+        {
+          "id": "r_13085792-1a2e-47e4-b010-72a02cc88f02",
+          "name": "Line 9",
+          "points": "64.14,44.44 78.95,44.44 78.95,49.15 64.14,49.15",
+          "canvas": {
+            "index": 34,
+            "label": "15"
+          }
+        }
+      ],
+      "Ei 366_54r": [
+        {
+          "id": "r_7e765c66-7839-4e8e-a2fd-545c2360f635",
+          "name": "Line 7",
+          "points": "34.05,32.87 94.34,32.87 94.34,38.00 34.05,38.00",
+          "canvas": {
+            "index": 73,
+            "label": "54"
+          }
+        },
+        {
+          "id": "r_6b4421d5-e84f-40a5-8d7f-9b88fac04c5c",
+          "name": "Line 6",
+          "points": "34.07,27.88 94.09,27.88 94.09,33.03 34.07,33.03",
+          "canvas": {
+            "index": 73,
+            "label": "54"
+          }
+        }
+      ],
+      "Ei 366_5r": [
+        {
+          "id": "r_4175bbe1-3ccd-4fe3-81c5-074034fe1995",
+          "name": "Line 6",
+          "points": "65.33,27.71 82.96,27.71 82.96,33.57 65.33,33.57",
+          "canvas": {
+            "index": 24,
+            "label": "5"
+          }
+        },
+        {
+          "id": "r_31619c9e-4e79-47d3-a99a-7888d9cbb42a",
+          "name": "Line 3",
+          "points": "6.35,15.19 64.00,15.19 64.00,20.08 6.35,20.08",
+          "canvas": {
+            "index": 24,
+            "label": "5"
+          }
+        }
+      ],
+      "Ei 366_31r": [
+        {
+          "id": "r_4d96cdc4-178c-4b69-961e-30290473f71a",
+          "name": "Line 5",
+          "points": "3.24,25.25 57.89,25.25 57.89,30.60 3.24,30.60",
+          "canvas": {
+            "index": 50,
+            "label": "31"
+          }
+        }
+      ],
+      "Ei 366_55r": [
+        {
+          "id": "r_82063a46-47ae-4afa-b53e-478961a722c2",
+          "name": "Line 5",
+          "points": "4.61,23.03 63.78,23.03 63.78,28.67 4.61,28.67",
+          "canvas": {
+            "index": 74,
+            "label": "55"
+          }
+        },
+        {
+          "id": "r_c4f3cab5-6e6a-4250-89f8-27091c2ff0ec",
+          "name": "Line 6",
+          "points": "4.52,28.33 62.53,28.33 62.53,33.78 4.52,33.78",
+          "canvas": {
+            "index": 74,
+            "label": "55"
+          }
+        }
+      ]
+    },
+    "regionItems": {
+      "r_325b0c36-a6d6-42dc-b8ca-ea1ea3ad47e1": [
+        {
+          "id": "i_10d22da0-d7f1-4053-a362-bd3053d628eb",
+          "pattern": "*SuSeS",
+          "points": "73.03,66.11 75.81,66.11 75.81,67.76 73.03,67.76",
+          "linkData": {
+            "sysId": "Ei 366-33-1b|33r|12||D4-F4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_4201d6eb-cb56-4632-bc6b-bede23cf56c5",
+          "pattern": "*SeS",
+          "points": "80.28,66.92 81.84,66.92 81.84,67.76 80.28,67.76",
+          "linkData": {
+            "sysId": "Ei 366-33-1b|33r|12||D4-D4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_bde6c92c-3d43-46cd-801e-e88d78bc91d7": [
+        {
+          "id": "i_54d7d621-6422-48a7-8612-8f70268d020f",
+          "pattern": "[*deO]",
+          "points": "78.64,60.68 81.43,60.68 81.43,61.93 78.64,61.93",
+          "linkData": {
+            "sysId": "Ei 366-33-1b|33r|11||G4-F4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_496a59ff-6424-4117-ae87-a304c024dda9",
+          "pattern": "[*ueO]",
+          "points": "73.84,60.73 76.49,60.73 76.49,61.98 73.84,61.98",
+          "linkData": {
+            "sysId": "Ei 366-33-1b|33r|11||F4-G4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_240e7a49-1678-4340-b415-e0f40fc5405d",
+          "pattern": "[*ud]",
+          "points": "81.81,61.32 83.85,61.32 83.85,62.42 81.81,62.42",
+          "linkData": {
+            "sysId": "Ei 366-33-1b|33r|11||D4-F4-E4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_78a72e1d-7314-48f6-8359-fe3267d78c20": [
+        {
+          "id": "i_d352b668-aafd-4b1c-966b-c21d69e9aec5",
+          "pattern": "*d",
+          "points": "28.19,11.11 30.27,11.11 30.27,12.67 28.19,12.67",
+          "linkData": {
+            "sysId": "Ei 366-32-12|33r|2|iu-|A4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_dc62a538-dc01-496a-bbb8-2d451b9a7a6f",
+          "pattern": "*e",
+          "points": "15.43,10.54 17.32,10.54 17.32,11.25 15.43,11.25",
+          "linkData": {
+            "sysId": "Ei 366-32-12|33r|2|ri-|C5-C5"
+          },
+          "variant": "b"
+        }
+      ],
+      "r_74c27f2a-9863-4bf3-b5e5-0c83ebb45539": [
+        {
+          "id": "i_e1b5c78e-4acb-464a-9647-d6ae80958079",
+          "pattern": "[*udL]",
+          "points": "55.91,34.53 58.13,34.53 58.13,36.34 55.91,36.34",
+          "linkData": {
+            "sysId": "Ei 366-53-6|53r|7|pul-|D4-F4-E4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_a2cf6d18-7120-47c1-b820-52ace03f1069",
+          "pattern": "[*dL]",
+          "points": "49.47,35.43 51.08,35.43 51.08,36.64 49.47,36.64",
+          "linkData": {
+            "sysId": "Ei 366-53-6|53r|7|gnum|D4-C4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_144f3898-c6b1-4bfc-b287-a054182a2fbf",
+          "pattern": "[*Qu]",
+          "points": "39.62,34.30 42.13,34.30 42.13,36.44 39.62,36.44",
+          "linkData": {
+            "sysId": "Ei 366-53-6|53r|7|mir-|D4-F4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_fec1869f-1e2c-45a7-a350-4069fe2202e2": [
+        {
+          "id": "i_c140eac0-44a3-459a-882b-420c2b445a96",
+          "pattern": "[*ddL]",
+          "points": "27.66,69.47 29.61,69.47 29.61,71.32 27.66,71.32",
+          "linkData": {
+            "sysId": "Ei 366-53-14|53r|14|In-|D4-C4-A3"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_613e58db-8a7c-4798-b7f6-588c671e43c4",
+          "pattern": "[*uL]",
+          "points": "30.64,69.39 33.11,69.39 33.11,70.94 30.64,70.94",
+          "linkData": {
+            "sysId": "Ei 366-53-14|53r|14|cen-|C4-D4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_e1d61bc4-2b26-4a85-ad4b-c39c096956b6": [
+        {
+          "id": "i_80abdccd-cb8a-48ce-b06f-b027ca2c144f",
+          "pattern": "*e",
+          "points": "6.69,59.03 8.47,59.03 8.47,60.16 6.69,60.16",
+          "linkData": {
+            "sysId": "Ei 366-53-12|53r|13|De-|D4-D4"
+          },
+          "variant": "c"
+        }
+      ],
+      "r_4b764936-c93d-4eec-a8bc-bc37004b8f23": [
+        {
+          "id": "i_67a4e072-8765-4c24-b3cc-911b30559366",
+          "pattern": "[*de]",
+          "points": "30.98,13.99 33.18,13.99 33.18,15.01 30.98,15.01",
+          "linkData": {
+            "sysId": "Ei 366-21-7b|22r|1||D4-C4-C4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_6bdb44d9-3874-4214-9ea4-30d677fa4583",
+          "pattern": "[*du]",
+          "points": "37.09,15.22 39.45,15.22 39.45,16.30 37.09,16.30",
+          "linkData": {
+            "sysId": "Ei 366-21-7b|22r|1||A3-G3-A3"
+          },
+          "variant": ""
+        }
+      ],
+      "r_c3f00a6d-1674-4d4c-af1b-9060648427be": [
+        {
+          "id": "i_75d9eb56-2d47-407c-9455-daaa0b70723c",
+          "pattern": "*SeSeS",
+          "points": "49.61,14.17 51.78,14.17 51.78,14.87 49.61,14.87",
+          "linkData": {
+            "sysId": "Ei 366-20-12a|21r|1||C5-C5-C5"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_8d1616ce-3c9e-4063-aa20-d7131d3362d4",
+          "pattern": "[*u]dd",
+          "points": "61.07,13.84 63.81,13.84 63.81,15.64 61.07,15.64",
+          "linkData": {
+            "sysId": "Ei 366-20-12a|21r|1||B4-C5-A4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_fea3c59e-919e-4197-8931-fd9df1a67566",
+          "pattern": "[*u]",
+          "points": "53.47,13.54 55.07,13.54 55.07,14.67 53.47,14.67",
+          "linkData": {
+            "sysId": "Ei 366-20-12a|21r|1||C5-D5"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_672d3a90-acdd-49de-ab35-1eddf0616e5e",
+          "pattern": "[*d]",
+          "points": "57.51,14.07 58.91,14.07 58.91,15.69 57.51,15.69",
+          "linkData": {
+            "sysId": "Ei 366-20-12a|21r|1||C5-G4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_57bfffa8-1c8a-4af1-b173-ca9c28c1df48": [
+        {
+          "id": "i_bbd0b4a5-18fb-4d31-99ac-893cf37793db",
+          "pattern": "*dd",
+          "points": "69.90,38.26 71.33,38.26 71.33,39.57 69.90,39.57",
+          "linkData": {
+            "sysId": "Ei 366-7-1b|7r|8||C5-B4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_965c6cc7-66bd-427d-8f21-0a392c93c226",
+          "pattern": "*uu",
+          "points": "78.28,38.07 79.61,38.07 79.61,39.97 78.28,39.97",
+          "linkData": {
+            "sysId": "Ei 366-7-1b|7r|8||G4-A4-C5"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_041460ff-1a9e-41ae-a565-bb02cb536400",
+          "pattern": "[*d]eO",
+          "points": "71.58,38.21 73.33,38.21 73.33,39.57 71.58,39.57",
+          "linkData": {
+            "sysId": "Ei 366-7-1b|7r|8||C5-A4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_a69ad0ce-f4cf-468b-a540-cb8a0604de80",
+          "pattern": "[*d]eO",
+          "points": "73.68,39.07 75.58,39.07 75.58,40.02 73.68,40.02",
+          "linkData": {
+            "sysId": "Ei 366-7-1b|7r|8||A4-G4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_f9a97a42-cb0d-4373-baed-8ed9a87ce4bc",
+          "pattern": "*[ed]",
+          "points": "68.03,38.30 69.62,38.30 69.62,39.99 68.03,39.99",
+          "linkData": {
+            "sysId": "Ei 366-7-1b|7r|8||C5-C5-G4"
+          },
+          "variant": "a"
+        }
+      ],
+      "r_873bf506-637a-4233-8f75-842003eb35dc": [
+        {
+          "id": "i_7896dacd-b7ee-48ea-a3f1-140b777b3293",
+          "pattern": "*uu",
+          "points": "14.10,27.63 16.41,27.63 16.41,28.91 14.10,28.91",
+          "linkData": {
+            "sysId": "Ei 366-9-1b|10r|5||D4-E4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_c5648d87-00e6-4cee-9e29-ccc77c656a4a",
+          "pattern": "[*du]",
+          "points": "25.70,26.81 28.29,26.81 28.29,28.09 25.70,28.09",
+          "linkData": {
+            "sysId": "Ei 366-9-1b|10r|5||G4-F4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_dae30701-a6d7-47a1-b5b7-4d2f223e9acf",
+          "pattern": "[*eO]d",
+          "points": "27.40,28.33 29.27,28.33 29.27,29.24 27.40,29.24",
+          "linkData": {
+            "sysId": "Ei 366-9-1b|10r|5||D4-D4-C4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_e0563910-9586-48b7-a236-4a2d0cca3a21": [
+        {
+          "id": "i_f26ac880-2164-489e-84ee-b5fdde007027",
+          "pattern": "*S[eu]",
+          "points": "17.56,75.48 20.46,75.48 20.46,77.01 17.56,77.01",
+          "linkData": {
+            "sysId": "Ei 366-10-6a|10r|15||D5-D5-F5"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_3ba313e0-55ea-4dc7-9381-1ea8d896b5c7",
+          "pattern": "[*eO]d",
+          "points": "30.73,75.77 32.65,75.77 32.65,76.86 30.73,76.86",
+          "linkData": {
+            "sysId": "Ei 366-10-6a|10r|15||E5-E5-D5"
+          },
+          "variant": ""
+        }
+      ],
+      "r_63d68056-3c4a-4807-a635-8973756af8cb": [
+        {
+          "id": "i_b2a7061e-0d94-476e-8047-fa20e7684411",
+          "pattern": "[*eO]d",
+          "points": "74.18,46.07 76.04,46.07 76.04,47.50 74.18,47.50",
+          "linkData": {
+            "sysId": "Ei 366-17-8b|17r|10||F4-F4-D4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_61ef768e-d64c-4316-9b34-6a844a0d58dd",
+          "pattern": "[*ueO]",
+          "points": "80.39,45.09 83.13,45.09 83.13,46.27 80.39,46.27",
+          "linkData": {
+            "sysId": "Ei 366-17-8b|17r|10||G4-A4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_fa881ccb-d33a-4aad-873a-2517881a18f2",
+          "pattern": "*S[uud]",
+          "points": "77.48,43.97 80.00,43.97 80.00,46.05 77.48,46.05",
+          "linkData": {
+            "sysId": "Ei 366-17-8b|17r|10||A4-C5-D5-A4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_13085792-1a2e-47e4-b010-72a02cc88f02": [
+        {
+          "id": "i_0e451fdb-547e-4aae-a303-21dd5a110ac9",
+          "pattern": "[*uL]",
+          "points": "66.77,46.20 68.76,46.20 68.76,47.41 66.77,47.41",
+          "linkData": {
+            "sysId": "Ei 366-15-9b|15r|9|AL-|C4-D4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_a714b522-7143-4658-8ad0-7ad39f4b1eb8",
+          "pattern": "*eOd",
+          "points": "71.45,46.15 73.77,46.15 73.77,47.15 71.45,47.15",
+          "linkData": {
+            "sysId": "Ei 366-15-9b|15r|9|LE-|D4-D4-C4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_7e765c66-7839-4e8e-a2fd-545c2360f635": [
+        {
+          "id": "i_305ab58e-201b-4e07-a196-7d6cbb3def40",
+          "pattern": "*[edL]",
+          "points": "91.32,33.75 93.95,33.75 93.95,35.64 91.32,35.64",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|7|re-|F4-F4-E4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_ef83c29f-38c5-4e65-bbee-81a3b74776eb",
+          "pattern": "[*du]",
+          "points": "79.55,34.14 82.39,34.14 82.39,35.25 79.55,35.25",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|7|tu-|F4-D4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_a4b86786-a146-4f3f-9f1e-016e9ec4a35e",
+          "pattern": "[*ud]",
+          "points": "41.93,33.36 44.66,33.36 44.66,34.78 41.93,34.78",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|7|im-|A4-B4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_81f53205-ccc9-4490-952d-cb62f4a062ce",
+          "pattern": "*",
+          "points": "38.25,33.83 40.14,33.83 40.14,35.09 38.25,35.09",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|7|Sunt|A4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_5b064079-0404-4621-8f9b-cd7aa32ddc4f",
+          "pattern": "*",
+          "points": "51.91,35.09 53.07,35.09 53.07,36.04 51.91,36.04",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|7|quę|D4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_894edfb0-6e2d-4ee4-9459-99a76ea772be",
+          "pattern": "[*u]",
+          "points": "60.42,33.59 62.42,33.59 62.42,34.85 60.42,34.85",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|7|ta|G4-A4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_38b98f97-5dfb-4713-9e47-39ae0e685a18",
+          "pattern": "[*d]",
+          "points": "57.17,33.91 58.95,33.91 58.95,35.17 57.17,35.17",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|7|phe-|G4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_67fff845-d4a8-4d23-82b6-5eeb0b056cde",
+          "pattern": "*ddu",
+          "points": "47.61,33.99 51.18,33.99 51.18,35.80 47.61,35.80",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|7|ta|G4-F4-E4-F4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_6b4421d5-e84f-40a5-8d7f-9b88fac04c5c": [
+        {
+          "id": "i_7bdb0c18-3a4a-4578-a097-476fc5e8e5c2",
+          "pattern": "[*eO]",
+          "points": "50.63,28.64 52.18,28.64 52.18,29.81 50.63,29.81",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|6|ti-|A4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_734694ae-d290-4c39-836a-b512ca78dca6",
+          "pattern": "[*du]",
+          "points": "60.71,29.30 63.33,29.30 63.33,30.82 60.71,30.82",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|6|ni-|F4-D4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_498b8a2b-3b73-41b3-81aa-070dbaf6ef18",
+          "pattern": "*e",
+          "points": "71.74,29.04 74.01,29.04 74.01,30.53 71.74,30.53",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|6|a-|F4-F4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_e9124856-b12d-48bb-aa38-59e3ca7dac61",
+          "pattern": "*ddu",
+          "points": "88.00,28.33 91.02,28.33 91.02,30.11 88.00,30.11",
+          "linkData": {
+            "sysId": "Ei 366-54-1|54r|6|si|G4-F4-E4-F4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_4175bbe1-3ccd-4fe3-81c5-074034fe1995": [
+        {
+          "id": "i_fec3a53d-9acc-48ce-9fe6-9666b078164b",
+          "pattern": "*ddS",
+          "points": "73.38,28.77 75.56,28.77 75.56,30.94 73.38,30.94",
+          "linkData": {
+            "sysId": "Ei 366-5-6b|5r|6|LVI-|C5-A4-G4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_31619c9e-4e79-47d3-a99a-7888d9cbb42a": [
+        {
+          "id": "i_33d19076-00be-4777-bd01-0d0dbc176f0f",
+          "pattern": "[*eO]",
+          "points": "18.91,17.39 21.42,17.39 21.42,18.37 18.91,18.37",
+          "linkData": {
+            "sysId": "Ei 366-4-4b|5r|3|cę-|D4-D4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_4d96cdc4-178c-4b69-961e-30290473f71a": [
+        {
+          "id": "i_354ba885-6b07-4191-a31c-900e9856a172",
+          "pattern": "*u",
+          "points": "23.61,25.28 26.61,25.28 26.61,26.87 23.61,26.87",
+          "linkData": {
+            "sysId": "Ei 366-29-13|31r|5|pa-|B4-C5"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_e3b87c4c-bf22-426c-8b5e-4551d456d682",
+          "pattern": "[*dL]",
+          "points": "31.47,25.28 33.23,25.28 33.23,26.94 31.47,26.94",
+          "linkData": {
+            "sysId": "Ei 366-29-13|31r|5|ter-|C5-A4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_82063a46-47ae-4afa-b53e-478961a722c2": [
+        {
+          "id": "i_b9ede61f-3733-43a1-a009-637c16b5b4a2",
+          "pattern": "*[eQu]",
+          "points": "20.84,24.35 24.47,24.35 24.47,25.79 20.84,25.79",
+          "linkData": {
+            "sysId": "Ei 366-55-4|55r|6|o|G4-G4-A4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_ebd80852-ceac-487f-9827-576544f7ada8",
+          "pattern": "[*eO]d",
+          "points": "18.17,24.35 19.98,24.35 19.98,25.64 18.17,25.64",
+          "linkData": {
+            "sysId": "Ei 366-55-4|55r|6|chro|A4-A4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_bb368429-a80f-4d32-8cca-10247beec96a",
+          "pattern": "[*u]",
+          "points": "56.38,23.21 58.29,23.21 58.29,24.64 56.38,24.64",
+          "linkData": {
+            "sysId": "Ei 366-55-4|55r|6|cru-|C5-D5"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_c22890e3-0273-4ab6-8727-47850c330dac",
+          "pattern": "[*u]",
+          "points": "27.85,23.70 29.96,23.70 29.96,25.13 27.85,25.13",
+          "linkData": {
+            "sysId": "Ei 366-55-4|55r|6|sti-|A4-C5"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_8a013deb-a40f-4204-ab64-5b312b4404a3",
+          "pattern": "*",
+          "points": "30.26,24.38 31.77,24.38 31.77,25.96 30.26,25.96",
+          "linkData": {
+            "sysId": "Ei 366-55-4|55r|6|co-|A4"
+          },
+          "variant": "a"
+        },
+        {
+          "id": "i_caef6d80-0734-41cc-a6e4-87ce5d08c5a0",
+          "pattern": "*",
+          "points": "42.32,25.21 44.13,25.21 44.13,25.96 42.32,25.96",
+          "linkData": {
+            "sysId": "Ei 366-55-4|55r|6|Na-|F4"
+          },
+          "variant": "b"
+        },
+        {
+          "id": "i_7a9f6ea7-99ce-45ea-b8dc-86c8ecad96e7",
+          "pattern": "[*ud]",
+          "points": "60.91,23.70 63.01,23.70 63.01,25.66 60.91,25.66",
+          "linkData": {
+            "sysId": "Ei 366-55-4|55r|6|fi-|A4-C5-G4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_c4f3cab5-6e6a-4250-89f8-27091c2ff0ec": [
+        {
+          "id": "i_26bf47fc-1efc-42a7-96a7-aa7b756105a9",
+          "pattern": "*[uQu]",
+          "points": "7.51,29.63 11.25,29.63 11.25,31.38 7.51,31.38",
+          "linkData": {
+            "sysId": "Ei 366-55-4|55r|7|xum|E4-F4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_8cf8949d-cbab-4d1f-ab59-6ebf27aec2da",
+          "pattern": "[*u]",
+          "points": "34.86,29.14 37.38,29.14 37.38,31.60 34.86,31.60",
+          "linkData": {
+            "sysId": "Ei 366-55-4|55r|7|Non|G4-D5"
+          },
+          "variant": "b"
+        }
+      ]
+    },
+    "manualLines": {},
+    "iiifLinks": {
+      "Ei 366": "https://www.e-codices.unifr.ch/metadata/iiif/sbe-0366/manifest.json"
+    }
+  }
+}

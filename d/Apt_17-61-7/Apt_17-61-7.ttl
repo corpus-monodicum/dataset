@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-61-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "63" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Beatus vir qui timet minor" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 219" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-61-7" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "61" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "8a8954e4-916a-4274-b29f-d48f64f0fc79" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gloriosa dies ... processit" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "8a8954e4-916a-4274-b29f-d48f64f0fc79", "Apt 17-61-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-61-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8a8954e4-916a-4274-b29f-d48f64f0fc79>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-61-7/index.html> ;
+    owl:sameAs <http://monodicum/8a8954e4-916a-4274-b29f-d48f64f0fc79> .

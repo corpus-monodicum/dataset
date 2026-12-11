@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Pia_65-198b-6",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Tropus"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Michael Klaper"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "198b"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "11"
+    }
+  ],
+  "http://monodicum/documentBibliographischerverweis": [
+    {
+      "@value": "AMS 157"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Pia 65-198b-6"
+    }
+  ],
+  "http://monodicum/documentDruckausgabe": [
+    {
+      "@value": "II-4"
+    }
+  ],
+  "http://monodicum/documentFeier": [
+    {
+      "@value": "Messe"
+    }
+  ],
+  "http://monodicum/documentFesttag": [
+    {
+      "@value": "Michael"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "198b"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Antiphon"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Introitus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "a3a01199-aa84-48e1-af8c-579be1a6dfa0"
+    }
+  ],
+  "http://monodicum/documentKommentar": [
+    {
+      "@value": "Festangabe unklar: IN DEDICATIONE ĘCCLESIĘ SANCTI MICHAHELIS ET DEINCEPS IN SECUNDA FERIA CUIUSQUE EBDOMADĘ USQUE AD ADUENTUM DOMINI NISI FESTUM UEL UIGILIA INTERUENERIT; Mail von AP, 22. 1.: das Michaelsfest (29.9.) ist der Weihetag einer Michaelskirche nördlich von Rom. Daher ist es in manchen Hss. als Dedicatio Michahelis oder Dedicatio angeli rubriziert. Das kannst Du also einfach ignorieren und unter Michael aufführen. Die Feria secunda bezieht sich vermutlich auf den auf Alkuin zurückgehenden Zyklus von Votivmessen für die Wochentage. Das ist eine Sekundärverwendung, die es vermutlich auch anderswo gibt; nur dass sie dort nicht in der Rubrik zum 29.9. genannt wird, sondern irgendwo im Anhang bei den Votivmessen. Ich würde das ebenfalls ignorieren."
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Pia 65"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Benedicite dominum"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "6"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pia 65-198b-6"
+    },
+    {
+      "@value": "a3a01199-aa84-48e1-af8c-579be1a6dfa0"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Pia_65"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pia 65-198b-6"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/a3a01199-aa84-48e1-af8c-579be1a6dfa0"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Pia_65/documents/Pia_65-198b-6/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/a3a01199-aa84-48e1-af8c-579be1a6dfa0"
+    }
+  ]
+}

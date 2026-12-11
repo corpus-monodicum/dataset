@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Bar_888-131v-5b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Lieder" ;
+    <http://monodicum/Cantus_ID> "850162" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "131v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodiennummer_Katalog> "Eifrig/Pfisterer 225Bb" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Bar 888-131v-5b" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "131v" ;
+    <http://monodicum/documentGattung1> "Benedicamus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "86fe2999-37fb-4a11-9631-5adcfff47f5c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Bar 888" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Benedicamus domino" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "86fe2999-37fb-4a11-9631-5adcfff47f5c", "Bar 888-131v-5b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Bar_888> ;
+    dcterms:title "Bar 888-131v-5b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/86fe2999-37fb-4a11-9631-5adcfff47f5c>, <https://corpus-monodicum.github.io/dataset/sources/Bar_888/documents/Bar_888-131v-5b/index.html> ;
+    owl:sameAs <http://monodicum/86fe2999-37fb-4a11-9631-5adcfff47f5c> .

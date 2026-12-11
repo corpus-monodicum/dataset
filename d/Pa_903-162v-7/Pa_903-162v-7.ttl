@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-162v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Terribilis)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "163" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/FestUndGattung> "Ded intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ded intr 42 A 43 B 44 C 45 D 93 E [mel II A] 54 A 58 B 59 C 60 D F [mel II B var1] 47 A 48 B 49 C (CT VIII)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-162v-7" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "162v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "6261ba8b-64d9-49cb-b026-9b4b47100474" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Celebremus ovanter" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "6261ba8b-64d9-49cb-b026-9b4b47100474", "Pa 903-162v-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-162v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6261ba8b-64d9-49cb-b026-9b4b47100474>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-162v-7/index.html> ;
+    owl:sameAs <http://monodicum/6261ba8b-64d9-49cb-b026-9b4b47100474> .

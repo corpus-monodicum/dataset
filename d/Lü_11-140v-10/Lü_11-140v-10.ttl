@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/L%C3%BC_11-140v-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "142" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodie_Standard> "Occidentana" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 70" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Lü 11-140v-10" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "140v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "026c3d44-b92a-4988-b9c5-14a5e1f2dd58" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Lü 11" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sancti spiritus … Quae corda" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "026c3d44-b92a-4988-b9c5-14a5e1f2dd58", "Lü 11-140v-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/L%C3%BC_11> ;
+    dcterms:title "Lü 11-140v-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/026c3d44-b92a-4988-b9c5-14a5e1f2dd58>, <https://corpus-monodicum.github.io/dataset/sources/L%C3%BC_11/documents/L%C3%BC_11-140v-10/index.html> ;
+    owl:sameAs <http://monodicum/026c3d44-b92a-4988-b9c5-14a5e1f2dd58> .

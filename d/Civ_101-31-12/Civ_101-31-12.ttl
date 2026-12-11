@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Civ_101-31-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "31" ;
+    <http://monodicum/Endzeile> "13" ;
+    <http://monodicum/Referenz_auf_Spiel> "Civ 101-30-13S" ;
+    <http://monodicum/SpielName> "Good Friday / Adoration of the Cross / Deposition of the Host" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 8450" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Civ 101-31-12" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFeier> "Officium adorande crucis" ;
+    <http://monodicum/documentFesttag> "Feria VI in Parasceve" ;
+    <http://monodicum/documentFoliostart> "31" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "c186eff1-e43a-4f3d-8f5c-324275f8acb6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Civ 101" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agios o theos*" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "Civ 101-31-12", "c186eff1-e43a-4f3d-8f5c-324275f8acb6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Civ_101> ;
+    dcterms:title "Civ 101-31-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c186eff1-e43a-4f3d-8f5c-324275f8acb6>, <https://corpus-monodicum.github.io/dataset/sources/Civ_101/documents/Civ_101-31-12/index.html> ;
+    owl:sameAs <http://monodicum/c186eff1-e43a-4f3d-8f5c-324275f8acb6> .

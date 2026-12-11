@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Pa_1871",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Bibliothèque nationale de France"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Paris"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "Nouv. acq. lat. 1871"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "11."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Pa 1871"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "11. Jh 2. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceFoliooffset": [
+    {
+      "@value": "pageNr+9"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Abtei Saint-Pierre"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Moissac"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen aquitanischer Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Pa 1871"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "11."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Pa 1871"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Tropar, Sequentiar, Prosar, Prosular"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Pa 1871"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Pa 1871"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Pa+1871"
+    }
+  ]
+}

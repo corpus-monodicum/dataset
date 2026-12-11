@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-155-8b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "155" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodie_Standard> "Romana" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 37" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-155-8b" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha annotinum" ;
+    <http://monodicum/documentFoliostart> "155" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "6379dfcc-67d5-4538-b385-185f8ce6640" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Dic nobis quibus*" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "6379dfcc-67d5-4538-b385-185f8ce6640", "Pro 12-155-8b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-155-8b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6379dfcc-67d5-4538-b385-185f8ce6640>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-155-8b/index.html> ;
+    owl:sameAs <http://monodicum/6379dfcc-67d5-4538-b385-185f8ce6640> .

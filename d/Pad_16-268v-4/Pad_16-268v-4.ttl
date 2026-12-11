@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_16-268v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "269" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 56" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 16-268v-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "268v" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "f46bd0a3-23de-45e7-9655-735cc51bbca0" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 16" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gloria in excelsis" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "Pad 16-268v-4", "f46bd0a3-23de-45e7-9655-735cc51bbca0" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_16> ;
+    dcterms:title "Pad 16-268v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f46bd0a3-23de-45e7-9655-735cc51bbca0>, <https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-268v-4/index.html> ;
+    owl:sameAs <http://monodicum/f46bd0a3-23de-45e7-9655-735cc51bbca0> .

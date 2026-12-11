@@ -1,0 +1,28 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1338-143-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "143v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 8, 237" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1338-143-1" ;
+    <http://monodicum/documentFoliostart> "143" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "52357a56-528d-4a14-90be-eba6b732f74d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1338" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Exsultemus sic in deum" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "52357a56-528d-4a14-90be-eba6b732f74d", "Pa 1338-143-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1338> ;
+    dcterms:title "Pa 1338-143-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/52357a56-528d-4a14-90be-eba6b732f74d>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1338/documents/Pa_1338-143-1/index.html> ;
+    owl:sameAs <http://monodicum/52357a56-528d-4a14-90be-eba6b732f74d> .

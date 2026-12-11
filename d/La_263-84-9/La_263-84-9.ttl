@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-84-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "84" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 116" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-84-9" ;
+    <http://monodicum/documentDruckausgabe> "I-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "84" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "ca25cb50-417f-4b5f-b662-5ca52c5cf53c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus … dominus deus" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "La 263-84-9", "ca25cb50-417f-4b5f-b662-5ca52c5cf53c" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-84-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ca25cb50-417f-4b5f-b662-5ca52c5cf53c>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-84-9/index.html> ;
+    owl:sameAs <http://monodicum/ca25cb50-417f-4b5f-b662-5ca52c5cf53c> .

@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/PaA_135-288v_a-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "288v a" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 114" ;
+    <http://monodicum/documentBibliographischerverweis> "CT und AH deest" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "PaA 135-288v a-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "288v a" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "3bcff824-b3a4-4245-8e47-b11803ecbb10" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "PaA 135" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Eructavit cor meum" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "3bcff824-b3a4-4245-8e47-b11803ecbb10", "PaA 135-288v a-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/PaA_135> ;
+    dcterms:title "PaA 135-288v a-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/3bcff824-b3a4-4245-8e47-b11803ecbb10>, <https://corpus-monodicum.github.io/dataset/sources/PaA_135/documents/PaA_135-288v_a-3/index.html> ;
+    owl:sameAs <http://monodicum/3bcff824-b3a4-4245-8e47-b11803ecbb10> .

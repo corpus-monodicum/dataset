@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-236-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1235-106v-10-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "236" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/FestUndGattung> "Benedicite omnes com" ;
+    <http://monodicum/documentBibliographischerverweis> "Benedicite omnes com 1 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-236-1" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Michael" ;
+    <http://monodicum/documentFoliostart> "236" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "98bb126e-8652-4faa-a01d-a955ecd2485b" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Felices nimium" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "98bb126e-8652-4faa-a01d-a955ecd2485b", "Pa 1235-236-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-236-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/98bb126e-8652-4faa-a01d-a955ecd2485b>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-236-1/index.html> ;
+    owl:sameAs <http://monodicum/98bb126e-8652-4faa-a01d-a955ecd2485b> .

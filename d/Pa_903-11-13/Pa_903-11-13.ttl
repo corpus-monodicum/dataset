@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-11-13>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "11v" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 12, [mel I A]" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-11-13" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "11" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "83aaf008-cdb5-4fc4-8dce-60f1deb2a357" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Etenim sederunt" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "83aaf008-cdb5-4fc4-8dce-60f1deb2a357", "Pa 903-11-13" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-11-13" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/83aaf008-cdb5-4fc4-8dce-60f1deb2a357>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-11-13/index.html> ;
+    owl:sameAs <http://monodicum/83aaf008-cdb5-4fc4-8dce-60f1deb2a357> .

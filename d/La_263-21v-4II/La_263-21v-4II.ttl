@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-21v-4II>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Nunc scio vere)" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "21v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Nunc scio vere intr" ;
+    <http://monodicum/Startposition> "II" ;
+    <http://monodicum/documentBibliographischerverweis> "Nunc scio vere intr A [mel IV F] 104^CM B (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-21v-4II" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "21v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "365a2bfe-0fa6-4f02-9820-65b23c56279d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ore patris emicans" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "365a2bfe-0fa6-4f02-9820-65b23c56279d", "La 263-21v-4II" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-21v-4II" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/365a2bfe-0fa6-4f02-9820-65b23c56279d>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-21v-4II/index.html> ;
+    owl:sameAs <http://monodicum/365a2bfe-0fa6-4f02-9820-65b23c56279d> .

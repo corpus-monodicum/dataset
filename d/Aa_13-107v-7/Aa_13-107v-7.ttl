@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-107v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Aa 13-7v-7" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "108" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/FestUndGattung> "Nat III intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nat III intr 25 A 31 B 32 C D 36 A E 33 A (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-107v-7" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "107v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "8840bf6b-cf61-4e16-aa43-800b50c9a21a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie cantandus est" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "8840bf6b-cf61-4e16-aa43-800b50c9a21a", "Aa 13-107v-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-107v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8840bf6b-cf61-4e16-aa43-800b50c9a21a>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-107v-7/index.html> ;
+    owl:sameAs <http://monodicum/8840bf6b-cf61-4e16-aa43-800b50c9a21a> .

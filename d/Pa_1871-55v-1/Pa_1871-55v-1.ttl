@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-55v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "55v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 226" ;
+    <http://monodicum/documentBibliographischerverweis> "CT IV, 63: If 1 Ib 2 A 3 B 4" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-55v-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "55v" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "75993c3f-ec1d-4d11-bc4d-85791ef4a06c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Redemptor mundi" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "75993c3f-ec1d-4d11-bc4d-85791ef4a06c", "Pa 1871-55v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-55v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/75993c3f-ec1d-4d11-bc4d-85791ef4a06c>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-55v-1/index.html> ;
+    owl:sameAs <http://monodicum/75993c3f-ec1d-4d11-bc4d-85791ef4a06c> .

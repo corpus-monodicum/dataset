@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-47-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pro 12 47-4-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "47" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/documentBibliographischerverweis> "Resp 4 (CT IX)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-47-2" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "47" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "9df3c037-3803-427e-aa6d-c8ba44522619" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Felix qui meruit" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "9df3c037-3803-427e-aa6d-c8ba44522619", "Pro 12-47-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-47-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9df3c037-3803-427e-aa6d-c8ba44522619>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-47-2/index.html> ;
+    owl:sameAs <http://monodicum/9df3c037-3803-427e-aa6d-c8ba44522619> .

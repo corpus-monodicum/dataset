@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Vat_3797-375-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "375" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/documentBibliographischerverweis> "vgl. CT X A, S. 476" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Vat 3797-375-2" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Apollinaris" ;
+    <http://monodicum/documentFoliostart> "375" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "b9a44322-58fb-44a8-97c6-65cfce3a3ffd" ;
+    <http://monodicum/documentKommentar> "CT X, A, S. 476: (statt AMS): \"Lokrantz, p 8 planche; cf Mobritius I, 117\"" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Vat 3797" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Surge accipe" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "Vat 3797-375-2", "b9a44322-58fb-44a8-97c6-65cfce3a3ffd" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Vat_3797> ;
+    dcterms:title "Vat 3797-375-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b9a44322-58fb-44a8-97c6-65cfce3a3ffd>, <https://corpus-monodicum.github.io/dataset/sources/Vat_3797/documents/Vat_3797-375-2/index.html> ;
+    owl:sameAs <http://monodicum/b9a44322-58fb-44a8-97c6-65cfce3a3ffd> .

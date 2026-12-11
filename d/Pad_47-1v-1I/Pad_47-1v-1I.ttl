@@ -1,0 +1,35 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_47-1v-1I>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Ad te levavi" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "2" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Adv I intr" ;
+    <http://monodicum/Startposition> "I" ;
+    <http://monodicum/documentBibliographischerverweis> "Adv I intr A 22^CM B 23^CM C 24^CM D 25^CM E F (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 47-1v-1I" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dominica I adventus" ;
+    <http://monodicum/documentFoliostart> "1v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "be9fea76-cd63-43da-858e-527d687d95b7" ;
+    <http://monodicum/documentKommentar> "nach hs. Vorlage sieht es so aus, als beginne ein Tropenkomplex mit „Musicis melodiis“ nach „Einsatzmarke“ Ad te levavi" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 47" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Musicis melodiis" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pad 47-1v-1I", "be9fea76-cd63-43da-858e-527d687d95b7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_47> ;
+    dcterms:title "Pad 47-1v-1I" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/be9fea76-cd63-43da-858e-527d687d95b7>, <https://corpus-monodicum.github.io/dataset/sources/Pad_47/documents/Pad_47-1v-1I/index.html> ;
+    owl:sameAs <http://monodicum/be9fea76-cd63-43da-858e-527d687d95b7> .

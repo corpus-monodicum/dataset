@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-217-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Probasti)" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "217" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/FestUndGattung> "Probasti intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Probasti intr 1 A 2 B (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-217-8" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Laurentius" ;
+    <http://monodicum/documentFoliostart> "217" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "bf740cd9-eb4d-45bc-8a1f-9bf27a7abe43" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Martyr Laurentius" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "Ben 34-217-8", "bf740cd9-eb4d-45bc-8a1f-9bf27a7abe43" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-217-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/bf740cd9-eb4d-45bc-8a1f-9bf27a7abe43>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-217-8/index.html> ;
+    owl:sameAs <http://monodicum/bf740cd9-eb4d-45bc-8a1f-9bf27a7abe43> .

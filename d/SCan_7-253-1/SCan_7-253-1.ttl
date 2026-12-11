@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/SCan_7-253-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Gionata Brusa" ;
+    <http://monodicum/Endseite> "255" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Standard> "Laetabitur" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 50, 385" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "SCan 7-253-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Corpus Christi" ;
+    <http://monodicum/documentFoliostart> "253" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "a7f42725-950f-4236-b55f-e199677b510c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "SCan 7" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Lauda Sion" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "SCan 7-253-1", "a7f42725-950f-4236-b55f-e199677b510c" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/SCan_7> ;
+    dcterms:title "SCan 7-253-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a7f42725-950f-4236-b55f-e199677b510c>, <https://corpus-monodicum.github.io/dataset/sources/SCan_7/documents/SCan_7-253-1/index.html> ;
+    owl:sameAs <http://monodicum/a7f42725-950f-4236-b55f-e199677b510c> .

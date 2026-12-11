@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Tsa_135-9v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "10v" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 23" ;
+    <http://monodicum/documentBibliographischerverweis> "CT XII, 94: 1 2 3 4 5 6" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Tsa 135-9v-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "9v" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "2a53dee7-6896-422f-933c-365a1c5c262f" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Tsa 135" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Spiritus et alme" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "2a53dee7-6896-422f-933c-365a1c5c262f", "Tsa 135-9v-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Tsa_135> ;
+    dcterms:title "Tsa 135-9v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2a53dee7-6896-422f-933c-365a1c5c262f>, <https://corpus-monodicum.github.io/dataset/sources/Tsa_135/documents/Tsa_135-9v-6/index.html> ;
+    owl:sameAs <http://monodicum/2a53dee7-6896-422f-933c-365a1c5c262f> .

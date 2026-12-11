@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Be_40608>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Staatsbibliothek PKB" ;
+    <http://monodicum/sourceBibliotheksort> "Berlin" ;
+    <http://monodicum/sourceBibliothekssignatur> "Mus. ms. 40608" ;
+    <http://monodicum/sourceCantus_century> "14." ;
+    <http://monodicum/sourceCantus_siglum> "Be 40608" ;
+    <http://monodicum/sourceDatierung> "14. Jh" ;
+    <http://monodicum/sourceHerkunftsinstitution> "San Marco" ;
+    <http://monodicum/sourceHerkunftsort> "Venedig" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Be 40608" ;
+    <http://monodicum/sourceJahrhundert> "14." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Be 40608" ;
+    <http://monodicum/sourceQuellentyp> "Graduale mit Tropen und Sequenzen" ;
+    dcterms:identifier "Be 40608" ;
+    dcterms:title "Be 40608" ;
+    owl:sameAs <http://monodicum/Be+40608> .

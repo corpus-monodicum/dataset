@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Or_201>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque municipale" ;
+    <http://monodicum/sourceBibliotheksort> "Orléans" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. 201" ;
+    <http://monodicum/sourceCantus_century> "12., 13." ;
+    <http://monodicum/sourceCantus_siglum> "Or 201" ;
+    <http://monodicum/sourceDatierung> "12. Jh Ende – 13. Jh" ;
+    <http://monodicum/sourceHerkunftsinstitution> "möglicherweise Abbaye Saint-Benoît-sur-Loire" ;
+    <http://monodicum/sourceHerkunftsort> "Fleury (möglicherweise)" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen französischer Herkunft" ;
+    <http://monodicum/sourceId> "Or 201" ;
+    <http://monodicum/sourceJahrhundert> "12., 13." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Or 201" ;
+    dcterms:identifier "Or 201" ;
+    dcterms:title "Or 201" ;
+    owl:sameAs <http://monodicum/Or+201> .

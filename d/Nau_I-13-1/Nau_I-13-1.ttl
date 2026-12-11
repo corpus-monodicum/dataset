@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Nau_I-13-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Nau I-13v-7" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "13v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Steph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph intr 16 A 17 B 18 C 19 D 20 E F 6 G 21 (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Nau I-13-1" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "13" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "fd12021e-838f-4249-8e27-cca42450e2e8" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Nau I" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Domine Iesu Christe" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Nau I-13-1", "fd12021e-838f-4249-8e27-cca42450e2e8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Nau_I> ;
+    dcterms:title "Nau I-13-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/fd12021e-838f-4249-8e27-cca42450e2e8>, <https://corpus-monodicum.github.io/dataset/sources/Nau_I/documents/Nau_I-13-1/index.html> ;
+    owl:sameAs <http://monodicum/fd12021e-838f-4249-8e27-cca42450e2e8> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-25v-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Simon Iohannis)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "26" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "Simon Iohannis com" ;
+    <http://monodicum/documentBibliographischerverweis> "Simon Iohannis com 3 A B C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-25v-12" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "25v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "1e1259f5-bf9c-4f4d-97e0-bca9f4611953" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Simoni eia" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "1e1259f5-bf9c-4f4d-97e0-bca9f4611953", "Pa 1871-25v-12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-25v-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1e1259f5-bf9c-4f4d-97e0-bca9f4611953>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-25v-12/index.html> ;
+    owl:sameAs <http://monodicum/1e1259f5-bf9c-4f4d-97e0-bca9f4611953> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-167v-17>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "168" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Melodie_Standard> "Adducentur" ;
+    <http://monodicum/Nachtragsschicht> "A" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 92" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-167v-17" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Virgines" ;
+    <http://monodicum/documentFoliostart> "167v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "d7a76957-37d6-4209-88a8-bbf07250372d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gaude caelestis sponsa" ;
+    <http://monodicum/documentZeilenstart> "17" ;
+    dcterms:identifier "Aa 13-167v-17", "d7a76957-37d6-4209-88a8-bbf07250372d" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-167v-17" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d7a76957-37d6-4209-88a8-bbf07250372d>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-167v-17/index.html> ;
+    owl:sameAs <http://monodicum/d7a76957-37d6-4209-88a8-bbf07250372d> .

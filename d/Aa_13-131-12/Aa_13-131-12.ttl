@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-131-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "132" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodie_Standard> "Laetabitur" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 120" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-131-12" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Inventio crucis" ;
+    <http://monodicum/documentFoliostart> "131" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "77d85398-935f-44e7-b269-dddce80715f4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laudes crucis" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "77d85398-935f-44e7-b269-dddce80715f4", "Aa 13-131-12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-131-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/77d85398-935f-44e7-b269-dddce80715f4>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-131-12/index.html> ;
+    owl:sameAs <http://monodicum/77d85398-935f-44e7-b269-dddce80715f4> .

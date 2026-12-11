@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-118-2II>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "Credo" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "118v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodiennummer_Katalog> "Miazga I" ;
+    <http://monodicum/Startposition> "II" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-118-2II" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "118" ;
+    <http://monodicum/documentGattung1> "Credo" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "4fc38376-3bc2-4d4c-afd6-17ad71c043d2" ;
+    <http://monodicum/documentKommentar> "Lesart nach Korrketur" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Credo in unum deum" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "4fc38376-3bc2-4d4c-afd6-17ad71c043d2", "Aa 13-118-2II" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-118-2II" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4fc38376-3bc2-4d4c-afd6-17ad71c043d2>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-118-2II/index.html> ;
+    owl:sameAs <http://monodicum/4fc38376-3bc2-4d4c-afd6-17ad71c043d2> .

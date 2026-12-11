@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ass_695-14v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509501" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "14v" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodiennummer_Katalog> "Melnicki 96" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ass 695-14v-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "14v" ;
+    <http://monodicum/documentGattung1> "Kyrie" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "6a01957a-9029-4b8c-9a6c-f14a5915bd8b" ;
+    <http://monodicum/documentKommentar> "Kyrie nach Christe ohne Notation (laut Version in Pa 1235, f. 251, auch nicht wie Kyrie vor Christe, daher definitiv unvollständig)." ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ass 695" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Kyrie eleyson" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "6a01957a-9029-4b8c-9a6c-f14a5915bd8b", "Ass 695-14v-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ass_695> ;
+    dcterms:title "Ass 695-14v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6a01957a-9029-4b8c-9a6c-f14a5915bd8b>, <https://corpus-monodicum.github.io/dataset/sources/Ass_695/documents/Ass_695-14v-1/index.html> ;
+    owl:sameAs <http://monodicum/6a01957a-9029-4b8c-9a6c-f14a5915bd8b> .

@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Pa_778>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque nationale de France" ;
+    <http://monodicum/sourceBibliotheksort> "Paris" ;
+    <http://monodicum/sourceBibliothekssignatur> "Lat. 778" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Pa 778" ;
+    <http://monodicum/sourceDatierung> "12. Jh" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+9" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Kathedrale" ;
+    <http://monodicum/sourceHerkunftsort> "Narbonne" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen aquitanischer Herkunft" ;
+    <http://monodicum/sourceId> "Pa 778" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Pa 778" ;
+    <http://monodicum/sourceQuellentyp> "Tropar, Sequentiar" ;
+    dcterms:identifier "Pa 778" ;
+    dcterms:title "Pa 778" ;
+    owl:sameAs <http://monodicum/Pa+778> .

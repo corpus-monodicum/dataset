@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-151v-19>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "151v" ;
+    <http://monodicum/Endzeile> "20" ;
+    <http://monodicum/Referenz_auf_Spiel> "La 263-151-18S" ;
+    <http://monodicum/SpielName> "Joseph and his brothers" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Ohne Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-151v-19" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFoliostart> "151v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "9d658aa8-b96c-42db-b62e-26c00ff2c848" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Festinate socii" ;
+    <http://monodicum/documentZeilenstart> "19" ;
+    dcterms:identifier "9d658aa8-b96c-42db-b62e-26c00ff2c848", "La 263-151v-19" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-151v-19" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9d658aa8-b96c-42db-b62e-26c00ff2c848>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-151v-19/index.html> ;
+    owl:sameAs <http://monodicum/9d658aa8-b96c-42db-b62e-26c00ff2c848> .

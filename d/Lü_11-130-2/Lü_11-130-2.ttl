@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/L%C3%BC_11-130-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "130v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "Concordia" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 215" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Lü 11-130-2" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "130" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "86601bb0-3d58-4e7b-9807-332651257f37" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Lü 11" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hanc concordi" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "86601bb0-3d58-4e7b-9807-332651257f37", "Lü 11-130-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/L%C3%BC_11> ;
+    dcterms:title "Lü 11-130-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/86601bb0-3d58-4e7b-9807-332651257f37>, <https://corpus-monodicum.github.io/dataset/sources/L%C3%BC_11/documents/L%C3%BC_11-130-2/index.html> ;
+    owl:sameAs <http://monodicum/86601bb0-3d58-4e7b-9807-332651257f37> .

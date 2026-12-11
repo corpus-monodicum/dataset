@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-106v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "107" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Standard> "Virgo plorans" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 240" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-106v-4" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "106v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "3c2c54a6-77f2-4e54-879c-0ed4ebca820e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Haec est sancta sollemnitas cunctis" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "3c2c54a6-77f2-4e54-879c-0ed4ebca820e", "Pa 1871-106v-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-106v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/3c2c54a6-77f2-4e54-879c-0ed4ebca820e>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-106v-4/index.html> ;
+    owl:sameAs <http://monodicum/3c2c54a6-77f2-4e54-879c-0ed4ebca820e> .

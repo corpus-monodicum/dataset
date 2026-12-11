@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-12-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "12" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 148bis" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-12-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "12" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Offertorium" ;
+    <http://monodicum/documentId> "28c2534f-5327-4fe0-a1f3-cf5a4c85ef58" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Elegerunt apostoli" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "28c2534f-5327-4fe0-a1f3-cf5a4c85ef58", "Pa 903-12-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-12-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/28c2534f-5327-4fe0-a1f3-cf5a4c85ef58>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-12-1/index.html> ;
+    owl:sameAs <http://monodicum/28c2534f-5327-4fe0-a1f3-cf5a4c85ef58> .

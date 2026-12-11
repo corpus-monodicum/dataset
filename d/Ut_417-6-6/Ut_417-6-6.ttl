@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-6-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "6v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 50, 269" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-6-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Conversio Pauli" ;
+    <http://monodicum/documentFoliostart> "6" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "96d6f08c-e15b-4be5-8f69-b2890dc5e587" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Dixit dominus ex Basan" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "96d6f08c-e15b-4be5-8f69-b2890dc5e587", "Ut 417-6-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-6-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/96d6f08c-e15b-4be5-8f69-b2890dc5e587>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-6-6/index.html> ;
+    owl:sameAs <http://monodicum/96d6f08c-e15b-4be5-8f69-b2890dc5e587> .

@@ -14,7 +14,9 @@
         "library": "Staatsbibliothek PKB",
         "place": "Berlin",
         "shelfmark": "Mus. ms. 40078",
-        "iiif_manifests": [],
+        "iiif_manifests": [
+          "https://content.staatsbibliothek-berlin.de/dc/782404677/manifest"
+        ],
         "online_catalogue": []
       },
       "rights": {

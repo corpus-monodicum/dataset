@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-191-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1235-19v-1-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "191" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/FestUndGattung> "Steph off" ;
+    <http://monodicum/documentBibliographischerverweis> "Steph off 22 A 23 B (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-191-2" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "191" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "eb992951-aca9-447c-874d-d3c26cc0104e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Munere namque tuo Stephanum" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "Pa 1235-191-2", "eb992951-aca9-447c-874d-d3c26cc0104e" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-191-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/eb992951-aca9-447c-874d-d3c26cc0104e>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-191-2/index.html> ;
+    owl:sameAs <http://monodicum/eb992951-aca9-447c-874d-d3c26cc0104e> .

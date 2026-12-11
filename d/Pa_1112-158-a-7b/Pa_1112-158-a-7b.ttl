@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1112-158-a-7b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "158a" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 55, 146" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1112-158-a-7b" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Genoveva" ;
+    <http://monodicum/documentFoliostart> "158-a" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "2e7e5868-6b9f-4e75-9c81-7319667af244" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1112" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Genovefae sollemnitas*" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "2e7e5868-6b9f-4e75-9c81-7319667af244", "Pa 1112-158-a-7b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1112> ;
+    dcterms:title "Pa 1112-158-a-7b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2e7e5868-6b9f-4e75-9c81-7319667af244>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-158-a-7b/index.html> ;
+    owl:sameAs <http://monodicum/2e7e5868-6b9f-4e75-9c81-7319667af244> .

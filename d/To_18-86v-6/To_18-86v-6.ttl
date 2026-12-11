@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/To_18-86v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "To 18-87-1-" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "86v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/FestUndGattung> "Resurr intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Resurr intr Q B (CT III, S. 217-218) 148 21 A (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "To 18-86v-6" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "86v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "98624bc7-def7-4bb0-a371-3f64cf5f53de" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "To 18" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem quaeritis in sepulchro" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "98624bc7-def7-4bb0-a371-3f64cf5f53de", "To 18-86v-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/To_18> ;
+    dcterms:title "To 18-86v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/98624bc7-def7-4bb0-a371-3f64cf5f53de>, <https://corpus-monodicum.github.io/dataset/sources/To_18/documents/To_18-86v-6/index.html> ;
+    owl:sameAs <http://monodicum/98624bc7-def7-4bb0-a371-3f64cf5f53de> .

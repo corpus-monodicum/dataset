@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-78-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Ex ore)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "81" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/FestUndGattung> "Innoc intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Innoc intr 1 A 2 B 3 C 4 D 31 A 32 D E 29 A 30 D 23 A 24 C 25 D 27 A 28 D 53 A 34 C 35 D 58 F 59 G A (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-78-2" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Innocentes" ;
+    <http://monodicum/documentFoliostart> "78" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "b5f2c2e8-19c4-422d-9eb6-21167fc1ac88" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie parvulorum" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "Apt 17-78-2", "b5f2c2e8-19c4-422d-9eb6-21167fc1ac88" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-78-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b5f2c2e8-19c4-422d-9eb6-21167fc1ac88>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-78-2/index.html> ;
+    owl:sameAs <http://monodicum/b5f2c2e8-19c4-422d-9eb6-21167fc1ac88> .

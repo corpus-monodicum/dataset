@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-162-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Dilexisti)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "162v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Dilexisti intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Dilexisti intr 7 A D [mel VIII H] 8 A 9 B 10 C E (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-162-12" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Virgines" ;
+    <http://monodicum/documentFoliostart> "162" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "b3b4c7a3-8389-4d0e-a357-b75640e3a8ef" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Adest nunc celebranda" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "Pa 903-162-12", "b3b4c7a3-8389-4d0e-a357-b75640e3a8ef" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-162-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b3b4c7a3-8389-4d0e-a357-b75640e3a8ef>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-162-12/index.html> ;
+    owl:sameAs <http://monodicum/b3b4c7a3-8389-4d0e-a357-b75640e3a8ef> .

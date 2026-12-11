@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ba_12-46v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "46v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/FestUndGattung> "Epiph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Epiph intr 15 A 17 B 18 C 19 D E 50 F A (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ba 12-46v-1" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "46v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "f6a430fd-4d5a-4471-93c7-de98538ad4e8" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ba 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecclesiae sponsus" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Ba 12-46v-1", "f6a430fd-4d5a-4471-93c7-de98538ad4e8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ba_12> ;
+    dcterms:title "Ba 12-46v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f6a430fd-4d5a-4471-93c7-de98538ad4e8>, <https://corpus-monodicum.github.io/dataset/sources/Ba_12/documents/Ba_12-46v-1/index.html> ;
+    owl:sameAs <http://monodicum/f6a430fd-4d5a-4471-93c7-de98538ad4e8> .

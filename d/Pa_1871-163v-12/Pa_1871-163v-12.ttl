@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-163v-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "164" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Melodie_Standard> "Alme sanctorum" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 260" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-163v-12" ;
+    <http://monodicum/documentFoliostart> "163v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "7e4aae15-7b27-455a-9d65-f2962f8772ff" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alme sanctorum" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "7e4aae15-7b27-455a-9d65-f2962f8772ff", "Pa 1871-163v-12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-163v-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7e4aae15-7b27-455a-9d65-f2962f8772ff>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-163v-12/index.html> ;
+    owl:sameAs <http://monodicum/7e4aae15-7b27-455a-9d65-f2962f8772ff> .

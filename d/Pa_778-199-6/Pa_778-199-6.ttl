@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_778-199-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "199v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 218" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 778-199-6" ;
+    <http://monodicum/documentFoliostart> "199" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "8049fe9c-b5d7-4e5a-9443-0064cb91f5a3" ;
+    <http://monodicum/documentKommentar> "Nachtrag" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 778" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Verbum bonum" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "8049fe9c-b5d7-4e5a-9443-0064cb91f5a3", "Pa 778-199-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_778> ;
+    dcterms:title "Pa 778-199-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8049fe9c-b5d7-4e5a-9443-0064cb91f5a3>, <https://corpus-monodicum.github.io/dataset/sources/Pa_778/documents/Pa_778-199-6/index.html> ;
+    owl:sameAs <http://monodicum/8049fe9c-b5d7-4e5a-9443-0064cb91f5a3> .

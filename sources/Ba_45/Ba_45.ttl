@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Ba_45>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Staatsbibliothek" ;
+    <http://monodicum/sourceBibliotheksort> "Bamberg" ;
+    <http://monodicum/sourceBibliothekssignatur> "Msc. lit. 45" ;
+    <http://monodicum/sourceCantus_century> "15." ;
+    <http://monodicum/sourceCantus_siglum> "Ba 45" ;
+    <http://monodicum/sourceDatierung> "15. Jh" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Dom" ;
+    <http://monodicum/sourceHerkunftsort> "Bamberg" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Ba 45" ;
+    <http://monodicum/sourceJahrhundert> "15." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Ba 45" ;
+    <http://monodicum/sourceQuellentyp> "Lektionen, Responsoria brevia, Tropar" ;
+    dcterms:identifier "Ba 45" ;
+    dcterms:title "Ba 45" ;
+    owl:sameAs <http://monodicum/Ba+45> .

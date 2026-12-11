@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-161v-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Intret)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "162" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/FestUndGattung> "Intret intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Intret intr 18 A 19 C 20 D E [mel IV A] 24 A 25 B 26 D F [mel IV E] 8 A 9 D (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-161v-9" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Plures martyres" ;
+    <http://monodicum/documentFoliostart> "161v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "57aad1ee-8413-42fa-9e19-b1ad4e772fcb" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Caelica sanctorum" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "57aad1ee-8413-42fa-9e19-b1ad4e772fcb", "Pa 903-161v-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-161v-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/57aad1ee-8413-42fa-9e19-b1ad4e772fcb>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-161v-9/index.html> ;
+    owl:sameAs <http://monodicum/57aad1ee-8413-42fa-9e19-b1ad4e772fcb> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-302-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Euge serve)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "302" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/FestUndGattung> "Euge serve com" ;
+    <http://monodicum/documentBibliographischerverweis> "Euge serve com 1 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-302-8" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Castor" ;
+    <http://monodicum/documentFoliostart> "302" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "1cf8e8d0-641e-436c-bcf2-59f8be0514d3" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Psallite Castori" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "1cf8e8d0-641e-436c-bcf2-59f8be0514d3", "Apt 17-302-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-302-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1cf8e8d0-641e-436c-bcf2-59f8be0514d3>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-302-8/index.html> ;
+    owl:sameAs <http://monodicum/1cf8e8d0-641e-436c-bcf2-59f8be0514d3> .

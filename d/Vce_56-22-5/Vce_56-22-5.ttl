@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Vce_56-22-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Viri Galilaei (Intr.)" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "22" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Ascens intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ascens intr 18 A (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Vce 56-22-5" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Ascensio domini" ;
+    <http://monodicum/documentFoliostart> "22" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "cb5b65dd-4adb-4706-95b3-6d8e93ca0fd6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Vce 56" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie redemptor" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "Vce 56-22-5", "cb5b65dd-4adb-4706-95b3-6d8e93ca0fd6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Vce_56> ;
+    dcterms:title "Vce 56-22-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/cb5b65dd-4adb-4706-95b3-6d8e93ca0fd6>, <https://corpus-monodicum.github.io/dataset/sources/Vce_56/documents/Vce_56-22-5/index.html> ;
+    owl:sameAs <http://monodicum/cb5b65dd-4adb-4706-95b3-6d8e93ca0fd6> .

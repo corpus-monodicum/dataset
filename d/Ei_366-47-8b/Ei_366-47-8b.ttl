@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-47-8b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "48" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Quelle> "Laetatus sum" ;
+    <http://monodicum/Melodie_Standard> "Laetatus sum" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 247" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-47-8b" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "47" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textlos" ;
+    <http://monodicum/documentId> "4034d391-3bf8-46a7-8a42-ae4e2b8b7890" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "4034d391-3bf8-46a7-8a42-ae4e2b8b7890", "Ei 366-47-8b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-47-8b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4034d391-3bf8-46a7-8a42-ae4e2b8b7890>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-47-8b/index.html> ;
+    owl:sameAs <http://monodicum/4034d391-3bf8-46a7-8a42-ae4e2b8b7890> .

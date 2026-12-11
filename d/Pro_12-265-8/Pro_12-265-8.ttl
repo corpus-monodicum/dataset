@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-265-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "265" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodie_Standard> "Romana" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 37" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-265-8" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Feria II post Pascha" ;
+    <http://monodicum/documentFoliostart> "265" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textlos" ;
+    <http://monodicum/documentId> "d3f0c47c-b4ce-40bf-802a-5e33b9190d6e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alleluia" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "Pro 12-265-8", "d3f0c47c-b4ce-40bf-802a-5e33b9190d6e" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-265-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d3f0c47c-b4ce-40bf-802a-5e33b9190d6e>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-265-8/index.html> ;
+    owl:sameAs <http://monodicum/d3f0c47c-b4ce-40bf-802a-5e33b9190d6e> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-32v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Benedicite)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "32v" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/FestUndGattung> "Benedicite omnes com" ;
+    <http://monodicum/documentBibliographischerverweis> "Benedicite omnes com 2 A C B (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-32v-4" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Michael" ;
+    <http://monodicum/documentFoliostart> "32v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "7fc6d613-42d2-4253-9df9-6998b4465017" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Auctorem omnium" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "7fc6d613-42d2-4253-9df9-6998b4465017", "Pa 1871-32v-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-32v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7fc6d613-42d2-4253-9df9-6998b4465017>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-32v-4/index.html> ;
+    owl:sameAs <http://monodicum/7fc6d613-42d2-4253-9df9-6998b4465017> .

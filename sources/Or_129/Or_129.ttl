@@ -1,0 +1,22 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Or_129>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque municipale" ;
+    <http://monodicum/sourceBibliotheksort> "Orléans" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. 129" ;
+    <http://monodicum/sourceCantus_century> "13." ;
+    <http://monodicum/sourceCantus_siglum> "Or 129" ;
+    <http://monodicum/sourceDatierung> "13. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Fleury" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen französischer Herkunft" ;
+    <http://monodicum/sourceId> "Or 129" ;
+    <http://monodicum/sourceJahrhundert> "13." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Or 129" ;
+    dcterms:identifier "Or 129" ;
+    dcterms:title "Or 129" ;
+    owl:sameAs <http://monodicum/Or+129> .

@@ -1,0 +1,22 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Vat_3797>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Apostolica Vaticana" ;
+    <http://monodicum/sourceBibliotheksort> "Roma" ;
+    <http://monodicum/sourceBibliothekssignatur> "Vat. lat. 3797" ;
+    <http://monodicum/sourceCantus_century> "11." ;
+    <http://monodicum/sourceCantus_siglum> "Vat 3797" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Einsiedelei Fonte Avellana" ;
+    <http://monodicum/sourceHerkunftsort> "Faenza" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Vat 3797" ;
+    <http://monodicum/sourceJahrhundert> "11." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Vat 3797" ;
+    dcterms:identifier "Vat 3797" ;
+    dcterms:title "Vat 3797" ;
+    owl:sameAs <http://monodicum/Vat+3797> .

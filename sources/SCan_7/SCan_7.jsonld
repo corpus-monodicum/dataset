@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/SCan_7",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceBibliothek": [
+    {
+      "@value": "Bibliothek des Kollegiatstiftes"
+    }
+  ],
+  "http://monodicum/sourceBibliotheksort": [
+    {
+      "@value": "Innichen (San Candido)"
+    }
+  ],
+  "http://monodicum/sourceBibliothekssignatur": [
+    {
+      "@value": "VII a 7"
+    }
+  ],
+  "http://monodicum/sourceCantus_century": [
+    {
+      "@value": "15."
+    }
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "SCan 7"
+    }
+  ],
+  "http://monodicum/sourceDatierung": [
+    {
+      "@value": "15. Jh 2. Hälfte"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsinstitution": [
+    {
+      "@value": "Kollegiatstift"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsort": [
+    {
+      "@value": "Innichen (San Candido)"
+    }
+  ],
+  "http://monodicum/sourceHerkunftsregion": [
+    {
+      "@value": "Quellen deutscher Herkunft"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "SCan 7"
+    }
+  ],
+  "http://monodicum/sourceJahrhundert": [
+    {
+      "@value": "15."
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "SCan 7"
+    }
+  ],
+  "http://monodicum/sourceQuellentyp": [
+    {
+      "@value": "Graduale mit Tropen, Kyriale mit Tropen, Sequentiar, Tropar"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "SCan 7"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "SCan 7"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/SCan+7"
+    }
+  ]
+}

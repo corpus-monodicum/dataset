@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Ver_10>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque municipale" ;
+    <http://monodicum/sourceBibliotheksort> "Verdun" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. 10" ;
+    <http://monodicum/sourceCantus_century> "11., 12., 13." ;
+    <http://monodicum/sourceCantus_siglum> "Ver 10" ;
+    <http://monodicum/sourceDatierung> "12. Jh (11. Jh und 13. Jh)" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Abtei Saint-Airy" ;
+    <http://monodicum/sourceHerkunftsort> "Verdun" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen französischer Herkunft" ;
+    <http://monodicum/sourceId> "Ver 10" ;
+    <http://monodicum/sourceJahrhundert> "11., 12., 13." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Ver 10" ;
+    <http://monodicum/sourceQuellentyp> "Martyrologium, Regula Benedicti, Necrologium, Tropar" ;
+    dcterms:identifier "Ver 10" ;
+    dcterms:title "Ver 10" ;
+    owl:sameAs <http://monodicum/Ver+10> .

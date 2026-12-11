@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-3-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "3v" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/Melodie_Standard> "Beatus vir qui timet minor" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 79" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-3-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Octava Stephani" ;
+    <http://monodicum/documentFoliostart> "3" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "d78ce667-9fe5-440a-b46e-5590200f001d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Unus amor" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Ut 417-3-6", "d78ce667-9fe5-440a-b46e-5590200f001d" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-3-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d78ce667-9fe5-440a-b46e-5590200f001d>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-3-6/index.html> ;
+    owl:sameAs <http://monodicum/d78ce667-9fe5-440a-b46e-5590200f001d> .

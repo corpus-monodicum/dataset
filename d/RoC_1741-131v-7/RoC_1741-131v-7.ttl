@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/RoC_1741-131v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "132" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Exsultate deo (A)" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 60" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "RoC 1741-131v-7" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dominica XIII post Pentecosten" ;
+    <http://monodicum/documentFoliostart> "131v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "86410bb9-6a4e-476a-9028-1287d760cfb1" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "RoC 1741" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laeta mente canamus" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "86410bb9-6a4e-476a-9028-1287d760cfb1", "RoC 1741-131v-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/RoC_1741> ;
+    dcterms:title "RoC 1741-131v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/86410bb9-6a4e-476a-9028-1287d760cfb1>, <https://corpus-monodicum.github.io/dataset/sources/RoC_1741/documents/RoC_1741-131v-7/index.html> ;
+    owl:sameAs <http://monodicum/86410bb9-6a4e-476a-9028-1287d760cfb1> .

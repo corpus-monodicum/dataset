@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/La_263-22-5I>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Puer natus)" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "22" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/FestUndGattung> "Nat III intr" ;
+    <http://monodicum/Startposition> "I" ;
+    <http://monodicum/documentBibliographischerverweis> "Nat III intr A [mel VII H] 125^CM B (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "La 263-22-5I" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "22" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "5253c20c-41f6-47d0-9e44-04565a722e46" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "La 263" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Merenti tunc" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "5253c20c-41f6-47d0-9e44-04565a722e46", "La 263-22-5I" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/La_263> ;
+    dcterms:title "La 263-22-5I" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/5253c20c-41f6-47d0-9e44-04565a722e46>, <https://corpus-monodicum.github.io/dataset/sources/La_263/documents/La_263-22-5I/index.html> ;
+    owl:sameAs <http://monodicum/5253c20c-41f6-47d0-9e44-04565a722e46> .

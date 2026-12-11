@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_16-227v-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "228" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 226" ;
+    <http://monodicum/documentBibliographischerverweis> "CT IV, 12: I 1 A 2 B 3" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 16-227v-5" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "227v" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "af3a6f9d-1d52-46e7-bb1a-27344e6738aa" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 16" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Celsa nunc omnes" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "Pad 16-227v-5", "af3a6f9d-1d52-46e7-bb1a-27344e6738aa" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_16> ;
+    dcterms:title "Pad 16-227v-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/af3a6f9d-1d52-46e7-bb1a-27344e6738aa>, <https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-227v-5/index.html> ;
+    owl:sameAs <http://monodicum/af3a6f9d-1d52-46e7-bb1a-27344e6738aa> .

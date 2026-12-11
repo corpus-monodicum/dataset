@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/WiSch_4~5-B-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Spiritus)" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "Bv" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/FestUndGattung> "Pent intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Pent intr 2 A 3 B 4 C 5 D 6 E 7 A (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "WiSch 4/5-B-7" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "B" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "6a53b029-43b7-4491-b498-4776a462df61" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "WiSch 4/5" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Consubstantialis patri" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "6a53b029-43b7-4491-b498-4776a462df61", "WiSch 4/5-B-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/WiSch_4_5> ;
+    dcterms:title "WiSch 4/5-B-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6a53b029-43b7-4491-b498-4776a462df61>, <https://corpus-monodicum.github.io/dataset/sources/WiSch_4_5/documents/WiSch_4_5-B-7/index.html> ;
+    owl:sameAs <http://monodicum/6a53b029-43b7-4491-b498-4776a462df61> .

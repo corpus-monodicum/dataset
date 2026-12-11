@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-9v-1b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Ecce advenit)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "10" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/FestUndGattung> "Epiph intr" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/documentBibliographischerverweis> "Epiph intr 88 A 79 A 89 B 81 D 82 E F 63 A 64 C 65 D G 76 A 95 C 96 D H [mel II D] 72 A 74 C 75 D 73 A (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-9v-1b" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "9v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "8cff5dbc-75e9-49ab-965b-a73750795d75" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie regi magno" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "8cff5dbc-75e9-49ab-965b-a73750795d75", "Pa 1871-9v-1b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-9v-1b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8cff5dbc-75e9-49ab-965b-a73750795d75>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-9v-1b/index.html> ;
+    owl:sameAs <http://monodicum/8cff5dbc-75e9-49ab-965b-a73750795d75> .

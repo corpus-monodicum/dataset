@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ba_12-71v-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Nicht transkribierbar" ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "72" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 53" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ba 12-71v-10" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Barbara" ;
+    <http://monodicum/documentFoliostart> "71v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "7b4380c2-221e-45e8-bd2b-c5561eeaf905" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ba 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Regi regum decantet" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "7b4380c2-221e-45e8-bd2b-c5561eeaf905", "Ba 12-71v-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ba_12> ;
+    dcterms:title "Ba 12-71v-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7b4380c2-221e-45e8-bd2b-c5561eeaf905>, <https://corpus-monodicum.github.io/dataset/sources/Ba_12/documents/Ba_12-71v-10/index.html> ;
+    owl:sameAs <http://monodicum/7b4380c2-221e-45e8-bd2b-c5561eeaf905> .

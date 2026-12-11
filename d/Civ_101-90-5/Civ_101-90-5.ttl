@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Civ_101-90-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Beginn fehlt" ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "90" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/Referenz_auf_Spiel> "Civ 101-88-1S" ;
+    <http://monodicum/SpielName> "Easter play / Osterspiel" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Civ 101-90-5" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFoliostart> "90" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "5a956447-5717-4138-99d8-956f219e1ed9" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Civ 101" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Maria" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "5a956447-5717-4138-99d8-956f219e1ed9", "Civ 101-90-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Civ_101> ;
+    dcterms:title "Civ 101-90-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/5a956447-5717-4138-99d8-956f219e1ed9>, <https://corpus-monodicum.github.io/dataset/sources/Civ_101/documents/Civ_101-90-5/index.html> ;
+    owl:sameAs <http://monodicum/5a956447-5717-4138-99d8-956f219e1ed9> .

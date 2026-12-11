@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Rhe_2-479v-a-16>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "479v-a" ;
+    <http://monodicum/Endzeile> "19" ;
+    <http://monodicum/Referenz_auf_Spiel> "Rhe 2-478v-b-2S" ;
+    <http://monodicum/SpielName> "Ordo virtutum (The Play of the Virtues)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Rhe 2-479v-a-16" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFoliostart> "479v-a" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "68d01b42-d6b9-4f50-badc-e89c78fe63d4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Rhe 2" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ego timor dei" ;
+    <http://monodicum/documentZeilenstart> "16" ;
+    dcterms:identifier "68d01b42-d6b9-4f50-badc-e89c78fe63d4", "Rhe 2-479v-a-16" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Rhe_2> ;
+    dcterms:title "Rhe 2-479v-a-16" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/68d01b42-d6b9-4f50-badc-e89c78fe63d4>, <https://corpus-monodicum.github.io/dataset/sources/Rhe_2/documents/Rhe_2-479v-a-16/index.html> ;
+    owl:sameAs <http://monodicum/68d01b42-d6b9-4f50-badc-e89c78fe63d4> .

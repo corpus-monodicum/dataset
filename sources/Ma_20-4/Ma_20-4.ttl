@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Ma_20-4>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Nacional" ;
+    <http://monodicum/sourceBibliotheksort> "Madrid" ;
+    <http://monodicum/sourceBibliothekssignatur> "Vitrina a 20-4" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Ma 20-4" ;
+    <http://monodicum/sourceDatierung> "12. Jh Mitte" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Kathedrale" ;
+    <http://monodicum/sourceHerkunftsort> "Palermo" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen normanno-sizilischer Herkunft" ;
+    <http://monodicum/sourceId> "Ma 20-4" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Ma 20-4" ;
+    <http://monodicum/sourceQuellentyp> "Graduale" ;
+    dcterms:identifier "Ma 20-4" ;
+    dcterms:title "Ma 20-4" ;
+    owl:sameAs <http://monodicum/Ma+20-4> .

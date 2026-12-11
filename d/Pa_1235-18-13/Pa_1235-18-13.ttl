@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-18-13>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "18v" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 11" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-18-13" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "18" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Offertorium" ;
+    <http://monodicum/documentId> "c4856dca-84c4-475c-91a9-8dbb71a5e644" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Tui sunt caeli ... orbem" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "Pa 1235-18-13", "c4856dca-84c4-475c-91a9-8dbb71a5e644" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-18-13" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c4856dca-84c4-475c-91a9-8dbb71a5e644>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-18-13/index.html> ;
+    owl:sameAs <http://monodicum/c4856dca-84c4-475c-91a9-8dbb71a5e644> .

@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Tri_2254-281-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "284" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "Symphonia" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 99" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Tri 2254-281-10" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "281" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "7d521be2-3fe4-4918-b72c-2b06ad87b2c6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Tri 2254" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Concentu parili hic te" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "7d521be2-3fe4-4918-b72c-2b06ad87b2c6", "Tri 2254-281-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Tri_2254> ;
+    dcterms:title "Tri 2254-281-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7d521be2-3fe4-4918-b72c-2b06ad87b2c6>, <https://corpus-monodicum.github.io/dataset/sources/Tri_2254/documents/Tri_2254-281-10/index.html> ;
+    owl:sameAs <http://monodicum/7d521be2-3fe4-4918-b72c-2b06ad87b2c6> .

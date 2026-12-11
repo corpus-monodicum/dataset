@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1112-188-b-1b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "188b" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit mit Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 246" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1112-188-b-1b" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dies III post assumptionem" ;
+    <http://monodicum/documentFoliostart> "188-b" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "b8ff0bd5-fc5a-455f-9526-1f0cc9dff737" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1112" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "O Maria stella*" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 1112-188-b-1b", "b8ff0bd5-fc5a-455f-9526-1f0cc9dff737" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1112> ;
+    dcterms:title "Pa 1112-188-b-1b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b8ff0bd5-fc5a-455f-9526-1f0cc9dff737>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-188-b-1b/index.html> ;
+    owl:sameAs <http://monodicum/b8ff0bd5-fc5a-455f-9526-1f0cc9dff737> .

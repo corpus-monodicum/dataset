@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Ful_62>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Hessische Landesbibliothek" ;
+    <http://monodicum/sourceBibliotheksort> "Fulda" ;
+    <http://monodicum/sourceBibliothekssignatur> "Aa 62" ;
+    <http://monodicum/sourceCantus_century> "14., 15." ;
+    <http://monodicum/sourceCantus_siglum> "Ful 62" ;
+    <http://monodicum/sourceDatierung> "14. Jh 1. Hälfte, Palmipsest 14. Jh – 15. Jh" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+1" ;
+    <http://monodicum/sourceHerkunftsort> "Petersberg" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Ful 62" ;
+    <http://monodicum/sourceJahrhundert> "14., 15." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Ful 62" ;
+    <http://monodicum/sourceQuellentyp> "Graduale, Kyriale, Prozessionar mit Tropen, Sequentiar" ;
+    dcterms:identifier "Ful 62" ;
+    dcterms:title "Ful 62" ;
+    owl:sameAs <http://monodicum/Ful+62> .

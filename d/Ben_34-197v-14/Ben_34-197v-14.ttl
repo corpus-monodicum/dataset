@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-197v-14>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(De ventre)" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "198" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/FestUndGattung> "De ventre intr" ;
+    <http://monodicum/documentBibliographischerverweis> "De ventre intr 22 A 23 B 24 C 84 D 89 E 85 A 86 B 87 C 88 D (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-197v-14" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Baptista" ;
+    <http://monodicum/documentFoliostart> "197v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "b70d58ec-0856-4d13-bbc1-18fc003c8ee9" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem prophetae cecinerunt" ;
+    <http://monodicum/documentZeilenstart> "14" ;
+    dcterms:identifier "Ben 34-197v-14", "b70d58ec-0856-4d13-bbc1-18fc003c8ee9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-197v-14" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b70d58ec-0856-4d13-bbc1-18fc003c8ee9>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-197v-14/index.html> ;
+    owl:sameAs <http://monodicum/b70d58ec-0856-4d13-bbc1-18fc003c8ee9> .

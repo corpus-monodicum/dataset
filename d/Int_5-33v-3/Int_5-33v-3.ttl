@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Int_5-33v-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "34" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "Statuit intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Statuit intr 8 A 16 B 17 C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Int 5-33v-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Gaudentius" ;
+    <http://monodicum/documentFoliostart> "33v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "0bb01ca3-c955-4e60-a64c-2d938cf41d03" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Int 5" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Divini fuerat" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "0bb01ca3-c955-4e60-a64c-2d938cf41d03", "Int 5-33v-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Int_5> ;
+    dcterms:title "Int 5-33v-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/0bb01ca3-c955-4e60-a64c-2d938cf41d03>, <https://corpus-monodicum.github.io/dataset/sources/Int_5/documents/Int_5-33v-3/index.html> ;
+    owl:sameAs <http://monodicum/0bb01ca3-c955-4e60-a64c-2d938cf41d03> .

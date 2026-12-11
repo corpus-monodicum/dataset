@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/To_18>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Nazionale Universitaria" ;
+    <http://monodicum/sourceBibliotheksort> "Torino" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. F IV 18" ;
+    <http://monodicum/sourceCantus_century> "11., 12." ;
+    <http://monodicum/sourceCantus_siglum> "To 18" ;
+    <http://monodicum/sourceDatierung> "11. Jh – 12. Jh" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Abtei San Colombano" ;
+    <http://monodicum/sourceHerkunftsort> "Bobbio" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "To 18" ;
+    <http://monodicum/sourceJahrhundert> "11., 12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "To 18" ;
+    <http://monodicum/sourceQuellentyp> "Graduale, Tropar, Sequentiar, Kyriale" ;
+    dcterms:identifier "To 18" ;
+    dcterms:title "To 18" ;
+    owl:sameAs <http://monodicum/To+18> .

@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/RoV_52-161v-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "162" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodie_Standard> "Metensis minor" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 237; AH 53, 92" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "RoV 52-161v-5" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Trinitas" ;
+    <http://monodicum/documentFoliostart> "161v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "2c7a9d3d-c5ef-4a97-83f0-af859bbefeb3" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "RoV 52" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Rex aeterne dominator" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "2c7a9d3d-c5ef-4a97-83f0-af859bbefeb3", "RoV 52-161v-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/RoV_52> ;
+    dcterms:title "RoV 52-161v-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2c7a9d3d-c5ef-4a97-83f0-af859bbefeb3>, <https://corpus-monodicum.github.io/dataset/sources/RoV_52/documents/RoV_52-161v-5/index.html> ;
+    owl:sameAs <http://monodicum/2c7a9d3d-c5ef-4a97-83f0-af859bbefeb3> .

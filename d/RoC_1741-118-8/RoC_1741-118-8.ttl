@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/RoC_1741-118-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "119" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodie_Standard> "Aurea" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 228" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "RoC 1741-118-8" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Simon et Iudas" ;
+    <http://monodicum/documentFoliostart> "118" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "e22209d4-d088-4634-b5f6-bdab01865b4b" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "RoC 1741" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Clare sanctorum" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "RoC 1741-118-8", "e22209d4-d088-4634-b5f6-bdab01865b4b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/RoC_1741> ;
+    dcterms:title "RoC 1741-118-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e22209d4-d088-4634-b5f6-bdab01865b4b>, <https://corpus-monodicum.github.io/dataset/sources/RoC_1741/documents/RoC_1741-118-8/index.html> ;
+    owl:sameAs <http://monodicum/e22209d4-d088-4634-b5f6-bdab01865b4b> .

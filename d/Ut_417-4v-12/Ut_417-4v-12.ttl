@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ut_417-4v-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "4v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodie_Standard> "Eia turma" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 16" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ut 417-4v-12" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Octava nativitatis" ;
+    <http://monodicum/documentFoliostart> "4v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "00559b37-c19f-4c8b-852f-078f80b1a390" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ut 417" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Eia recolamus ... piis*" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "00559b37-c19f-4c8b-852f-078f80b1a390", "Ut 417-4v-12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ut_417> ;
+    dcterms:title "Ut 417-4v-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/00559b37-c19f-4c8b-852f-078f80b1a390>, <https://corpus-monodicum.github.io/dataset/sources/Ut_417/documents/Ut_417-4v-12/index.html> ;
+    owl:sameAs <http://monodicum/00559b37-c19f-4c8b-852f-078f80b1a390> .

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ei_366-26-13>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "27" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodie_Standard> "Confitemini" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 69" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ei 366-26-13" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dominica post ascensionem" ;
+    <http://monodicum/documentFoliostart> "26" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "c0d56cba-2408-4e37-9558-917df59ca7cf" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ei 366" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "O quam mira sunt" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "Ei 366-26-13", "c0d56cba-2408-4e37-9558-917df59ca7cf" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ei_366> ;
+    dcterms:title "Ei 366-26-13" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c0d56cba-2408-4e37-9558-917df59ca7cf>, <https://corpus-monodicum.github.io/dataset/sources/Ei_366/documents/Ei_366-26-13/index.html> ;
+    owl:sameAs <http://monodicum/c0d56cba-2408-4e37-9558-917df59ca7cf> .

@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Parm_12>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Archivio Capitolare" ;
+    <http://monodicum/sourceBibliotheksort> "Parma" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. AC 12" ;
+    <http://monodicum/sourceCantus_century> "14., 15." ;
+    <http://monodicum/sourceCantus_siglum> "Parm 12" ;
+    <http://monodicum/sourceDatierung> "14. Jh – 15. Jh" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Kathedrale" ;
+    <http://monodicum/sourceHerkunftsort> "Parma" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Parm 12" ;
+    <http://monodicum/sourceJahrhundert> "14., 15." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Parm 12" ;
+    <http://monodicum/sourceQuellentyp> "Tropar, Sequentiar" ;
+    dcterms:identifier "Parm 12" ;
+    dcterms:title "Parm 12" ;
+    owl:sameAs <http://monodicum/Parm+12> .

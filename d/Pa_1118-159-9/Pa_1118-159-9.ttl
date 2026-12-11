@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1118-159-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "159v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodie_Standard> "Iustus ut palma maior" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 242" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1118-159-9" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "159" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "8db61a2b-084b-4fed-872e-7b985e79c8cb" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1118" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Organicis ... qui in suis" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "8db61a2b-084b-4fed-872e-7b985e79c8cb", "Pa 1118-159-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1118> ;
+    dcterms:title "Pa 1118-159-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8db61a2b-084b-4fed-872e-7b985e79c8cb>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1118/documents/Pa_1118-159-9/index.html> ;
+    owl:sameAs <http://monodicum/8db61a2b-084b-4fed-872e-7b985e79c8cb> .

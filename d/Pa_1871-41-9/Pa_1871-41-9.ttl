@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-41-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Intret)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "41v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Intret intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Intret intr 24 A 25 B 26 C 27 D 18 A 19 C 20 D 8 A 9 C 10 D (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-41-9" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Plures martyres" ;
+    <http://monodicum/documentFoliostart> "41" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "8c06e628-b002-4543-887e-4c1ded13f4b6" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Suscipe sanctorum" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "8c06e628-b002-4543-887e-4c1ded13f4b6", "Pa 1871-41-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-41-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8c06e628-b002-4543-887e-4c1ded13f4b6>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-41-9/index.html> ;
+    owl:sameAs <http://monodicum/8c06e628-b002-4543-887e-4c1ded13f4b6> .

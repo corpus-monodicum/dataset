@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-36v-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Dicit dominus)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "37" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Dicit dominus intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Dicit dominus intr 12 A 13 B 14 C 15 D 16 E 17 F 18 G 19 A 20 C 21 D 22 E 23 G 24 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-36v-3" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Clemens" ;
+    <http://monodicum/documentFoliostart> "36v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "7354b57b-ea9f-4581-95b9-9beb8d64d8b0" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Fulget in ordine" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "7354b57b-ea9f-4581-95b9-9beb8d64d8b0", "Pa 1871-36v-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-36v-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/7354b57b-ea9f-4581-95b9-9beb8d64d8b0>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-36v-3/index.html> ;
+    owl:sameAs <http://monodicum/7354b57b-ea9f-4581-95b9-9beb8d64d8b0> .

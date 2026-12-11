@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-146-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "147" ;
+    <http://monodicum/Endzeile> "5" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 40, 185" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-146-12" ;
+    <http://monodicum/documentFoliostart> "146" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "2c20a3e2-a3eb-4cc0-a02f-833299d3c69d" ;
+    <http://monodicum/documentKommentar> "Nachtrag auf Rasur" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Adest dies celebranda" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "2c20a3e2-a3eb-4cc0-a02f-833299d3c69d", "Pa 1871-146-12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-146-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2c20a3e2-a3eb-4cc0-a02f-833299d3c69d>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-146-12/index.html> ;
+    owl:sameAs <http://monodicum/2c20a3e2-a3eb-4cc0-a02f-833299d3c69d> .

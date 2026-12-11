@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Civ_101-87-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "87" ;
+    <http://monodicum/Endzeile> "18" ;
+    <http://monodicum/Referenz_auf_Spiel> "Civ 101-85-4S" ;
+    <http://monodicum/SpielName> "Planctus Mariae / Mary's Lament" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Civ 101-87-11" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFesttag> "Feria VI in Parasceve" ;
+    <http://monodicum/documentFoliostart> "87" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "21192eb2-940d-46ca-9e9d-44de531900a0" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Civ 101" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "O vos omnes" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "21192eb2-940d-46ca-9e9d-44de531900a0", "Civ 101-87-11" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Civ_101> ;
+    dcterms:title "Civ 101-87-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/21192eb2-940d-46ca-9e9d-44de531900a0>, <https://corpus-monodicum.github.io/dataset/sources/Civ_101/documents/Civ_101-87-11/index.html> ;
+    owl:sameAs <http://monodicum/21192eb2-940d-46ca-9e9d-44de531900a0> .

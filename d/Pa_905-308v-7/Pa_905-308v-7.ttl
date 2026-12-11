@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_905-308v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "Credo" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "309v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodiennummer_Katalog> "Miazga I" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 905-308v-7" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "308v" ;
+    <http://monodicum/documentGattung1> "Credo" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "e4fd572b-08e7-4046-a73d-fddbc21a88ab" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 905" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Credo in unum deum" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Pa 905-308v-7", "e4fd572b-08e7-4046-a73d-fddbc21a88ab" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_905> ;
+    dcterms:title "Pa 905-308v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e4fd572b-08e7-4046-a73d-fddbc21a88ab>, <https://corpus-monodicum.github.io/dataset/sources/Pa_905/documents/Pa_905-308v-7/index.html> ;
+    owl:sameAs <http://monodicum/e4fd572b-08e7-4046-a73d-fddbc21a88ab> .

@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-93v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "94" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodie_Standard> "Aurea" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 34" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-93v-6" ;
+    <http://monodicum/documentFeier> "1. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "93v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "1288d8fd-4c8c-4384-8f3d-cafd6e7e6e45" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Psalle iam turba laeta" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "1288d8fd-4c8c-4384-8f3d-cafd6e7e6e45", "Pa 1871-93v-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-93v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1288d8fd-4c8c-4384-8f3d-cafd6e7e6e45>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-93v-6/index.html> ;
+    owl:sameAs <http://monodicum/1288d8fd-4c8c-4384-8f3d-cafd6e7e6e45> .

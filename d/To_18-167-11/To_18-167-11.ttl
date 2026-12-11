@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/To_18-167-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "167v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 154" ;
+    <http://monodicum/documentBibliographischerverweis> "CT VII, 97: A B C D; CT VII, 85: 1 2 31 32 4" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "To 18-167-11" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "167" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "fc71bf4a-ca6d-4e99-8d01-26ba2cc6b490" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "To 18" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Pater ingenitus ... Orbis" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "To 18-167-11", "fc71bf4a-ca6d-4e99-8d01-26ba2cc6b490" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/To_18> ;
+    dcterms:title "To 18-167-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/fc71bf4a-ca6d-4e99-8d01-26ba2cc6b490>, <https://corpus-monodicum.github.io/dataset/sources/To_18/documents/To_18-167-11/index.html> ;
+    owl:sameAs <http://monodicum/fc71bf4a-ca6d-4e99-8d01-26ba2cc6b490> .

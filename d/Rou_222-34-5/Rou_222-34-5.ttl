@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Rou_222-34-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "34" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Referenz_auf_Spiel> "Rou 222-30v-23S" ;
+    <http://monodicum/SpielName> "Good Friday / Deposition of the cross" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 5061" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Rou 222-34-5" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Depositio crucis" ;
+    <http://monodicum/documentFesttag> "Feria VI in Parasceve" ;
+    <http://monodicum/documentFoliostart> "34" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "183392ab-3c19-460a-b0b1-ae5e154891e5" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Rou 222" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Super omnia ligna" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "183392ab-3c19-460a-b0b1-ae5e154891e5", "Rou 222-34-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Rou_222> ;
+    dcterms:title "Rou 222-34-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/183392ab-3c19-460a-b0b1-ae5e154891e5>, <https://corpus-monodicum.github.io/dataset/sources/Rou_222/documents/Rou_222-34-5/index.html> ;
+    owl:sameAs <http://monodicum/183392ab-3c19-460a-b0b1-ae5e154891e5> .

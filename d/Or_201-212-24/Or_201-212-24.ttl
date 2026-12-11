@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Or_201-212-24>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "213" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Referenz_auf_Spiel> "Or 201-205-9S" ;
+    <http://monodicum/SpielName> "Magi play" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 4" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Or 201-212-24" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "212" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Sequenz" ;
+    <http://monodicum/documentId> "33459c63-ab70-4945-9af3-f22a0dd2b2f7" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Or 201" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quem non praevalent" ;
+    <http://monodicum/documentZeilenstart> "24" ;
+    dcterms:identifier "33459c63-ab70-4945-9af3-f22a0dd2b2f7", "Or 201-212-24" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Or_201> ;
+    dcterms:title "Or 201-212-24" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/33459c63-ab70-4945-9af3-f22a0dd2b2f7>, <https://corpus-monodicum.github.io/dataset/sources/Or_201/documents/Or_201-212-24/index.html> ;
+    owl:sameAs <http://monodicum/33459c63-ab70-4945-9af3-f22a0dd2b2f7> .

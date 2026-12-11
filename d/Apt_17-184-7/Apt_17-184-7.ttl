@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-184-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Terribilis)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "189" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/FestUndGattung> "Ded intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ded intr 96 A 42 A 43 B 44 C 45 D E 71 A 40 B 72 D 47 A 48 B 49 D 46 A 98 B 56 C 57 D 99 A 51 B 52 C 100 D 101 A 58 B 102 C 103 D 104 F [mel II F] 62 A 105 B 106 C 107 D 108 A 65 B 66 C 67 D 109 A 110 B 111 C 112 A 113 B 114 D (CT VIII)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-184-7" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "184" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "2ef4f08a-657b-410b-afdf-d02367ed6e84" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Psallite cum laude" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "2ef4f08a-657b-410b-afdf-d02367ed6e84", "Apt 17-184-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-184-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2ef4f08a-657b-410b-afdf-d02367ed6e84>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-184-7/index.html> ;
+    owl:sameAs <http://monodicum/2ef4f08a-657b-410b-afdf-d02367ed6e84> .

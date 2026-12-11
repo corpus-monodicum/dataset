@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Nau_I-11-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Nau I-11v-8" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "11v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Nat III intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nat III intr 25 (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Nau I-11-11" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "3. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "11" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "03cdcb12-9d19-419c-892c-f008bd628f6c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Nau I" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie cantandus est" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "03cdcb12-9d19-419c-892c-f008bd628f6c", "Nau I-11-11" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Nau_I> ;
+    dcterms:title "Nau I-11-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/03cdcb12-9d19-419c-892c-f008bd628f6c>, <https://corpus-monodicum.github.io/dataset/sources/Nau_I/documents/Nau_I-11-11/index.html> ;
+    owl:sameAs <http://monodicum/03cdcb12-9d19-419c-892c-f008bd628f6c> .

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-31v-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Ecce advenit)" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "31v" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/FestUndGattung> "Epiph intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Epiph intr 63 A 64 B 65 C (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-31v-9" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "31v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "1e18ec71-f6c3-4ac6-8f3a-72a5bc8ea5e4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Eia Sion gaude" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "1e18ec71-f6c3-4ac6-8f3a-72a5bc8ea5e4", "Ben 34-31v-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-31v-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1e18ec71-f6c3-4ac6-8f3a-72a5bc8ea5e4>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-31v-9/index.html> ;
+    owl:sameAs <http://monodicum/1e18ec71-f6c3-4ac6-8f3a-72a5bc8ea5e4> .

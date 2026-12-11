@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/K%C3%B6n_D-287a-13>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Kön D-22b-15" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "287b" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "Nat III intr" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "Nat III intr 33 A 31 B 32 C (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Kön D-287a-13" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Octava nativitatis" ;
+    <http://monodicum/documentFoliostart> "287a" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "b3cd5075-67a5-4abe-8a74-8f4d04dbe20d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Kön D" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce adest" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "Kön D-287a-13", "b3cd5075-67a5-4abe-8a74-8f4d04dbe20d" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/K%C3%B6n_D> ;
+    dcterms:title "Kön D-287a-13" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b3cd5075-67a5-4abe-8a74-8f4d04dbe20d>, <https://corpus-monodicum.github.io/dataset/sources/K%C3%B6n_D/documents/K%C3%B6n_D-287a-13/index.html> ;
+    owl:sameAs <http://monodicum/b3cd5075-67a5-4abe-8a74-8f4d04dbe20d> .

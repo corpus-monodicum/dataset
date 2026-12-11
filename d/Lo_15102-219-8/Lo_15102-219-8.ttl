@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Lo_15102-219-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "219" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Referenz_auf_Spiel> "Lo 15102-207-4S" ;
+    <http://monodicum/SpielName> "Ordo virtutum (The Play of the Virtues)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Lo 15102-219-8" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFoliostart> "219" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "930897a9-17a1-45be-b09b-3cbb635e5113" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Lo 15102" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "O regina nostra" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "930897a9-17a1-45be-b09b-3cbb635e5113", "Lo 15102-219-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Lo_15102> ;
+    dcterms:title "Lo 15102-219-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/930897a9-17a1-45be-b09b-3cbb635e5113>, <https://corpus-monodicum.github.io/dataset/sources/Lo_15102/documents/Lo_15102-219-8/index.html> ;
+    owl:sameAs <http://monodicum/930897a9-17a1-45be-b09b-3cbb635e5113> .

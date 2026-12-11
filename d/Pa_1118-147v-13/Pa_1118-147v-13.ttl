@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1118-147v-13>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "148v" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "Mater" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 14; AH 53, 18" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1118-147v-13" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "147v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "d9acb548-a6f9-4275-89a7-3ef1cf311e8e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1118" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie puer natus" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "Pa 1118-147v-13", "d9acb548-a6f9-4275-89a7-3ef1cf311e8e" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1118> ;
+    dcterms:title "Pa 1118-147v-13" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d9acb548-a6f9-4275-89a7-3ef1cf311e8e>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1118/documents/Pa_1118-147v-13/index.html> ;
+    owl:sameAs <http://monodicum/d9acb548-a6f9-4275-89a7-3ef1cf311e8e> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Rou_222-44v-22>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "45" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Referenz_auf_Spiel> "Rou 222-43-19S" ;
+    <http://monodicum/SpielName> "Journey to Emmaus" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 7 (Victimae paschali laudes)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Rou 222-44v-22" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Vesper" ;
+    <http://monodicum/documentFesttag> "Feria II post Pascha" ;
+    <http://monodicum/documentFoliostart> "44v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Sequenz" ;
+    <http://monodicum/documentId> "09b3dac6-114d-4f3b-a829-64a45d0a3011" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Rou 222" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Dic nobis Maria" ;
+    <http://monodicum/documentZeilenstart> "22" ;
+    dcterms:identifier "09b3dac6-114d-4f3b-a829-64a45d0a3011", "Rou 222-44v-22" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Rou_222> ;
+    dcterms:title "Rou 222-44v-22" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/09b3dac6-114d-4f3b-a829-64a45d0a3011>, <https://corpus-monodicum.github.io/dataset/sources/Rou_222/documents/Rou_222-44v-22/index.html> ;
+    owl:sameAs <http://monodicum/09b3dac6-114d-4f3b-a829-64a45d0a3011> .

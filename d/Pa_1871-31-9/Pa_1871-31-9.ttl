@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-31-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Benedicite)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "32" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/documentBibliographischerverweis> "Benedicite dominum 54 A 44 A 42 A 43 B 15 C 10 D E 28 A 29 B 30 D 16 A 18 B 17 D F 48 A 49 B 50 D 45 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-31-9" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Michael" ;
+    <http://monodicum/documentFoliostart> "31" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "ee3ce65e-152b-40e1-9c0f-f2aea6c4f470" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Dicite quid" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "Pa 1871-31-9", "ee3ce65e-152b-40e1-9c0f-f2aea6c4f470" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-31-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ee3ce65e-152b-40e1-9c0f-f2aea6c4f470>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-31-9/index.html> ;
+    owl:sameAs <http://monodicum/ee3ce65e-152b-40e1-9c0f-f2aea6c4f470> .

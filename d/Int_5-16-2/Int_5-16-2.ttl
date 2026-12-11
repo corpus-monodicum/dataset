@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Int_5-16-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "16v" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/FestUndGattung> "Ioh ev intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ioh ev intr 21 A 22 B 23 C 24 A (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Int 5-16-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "16" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "94c5fed0-e693-49d4-afbe-bd0221c422bf" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Int 5" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gratia celsa dei" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "94c5fed0-e693-49d4-afbe-bd0221c422bf", "Int 5-16-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Int_5> ;
+    dcterms:title "Int 5-16-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/94c5fed0-e693-49d4-afbe-bd0221c422bf>, <https://corpus-monodicum.github.io/dataset/sources/Int_5/documents/Int_5-16-2/index.html> ;
+    owl:sameAs <http://monodicum/94c5fed0-e693-49d4-afbe-bd0221c422bf> .

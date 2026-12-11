@@ -1,0 +1,20 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Ven_4>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Santa Maria della Consolazione" ;
+    <http://monodicum/sourceBibliotheksort> "Venezia" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. Lit. 4" ;
+    <http://monodicum/sourceCantus_century> "15." ;
+    <http://monodicum/sourceCantus_siglum> "Ven 4" ;
+    <http://monodicum/sourceHerkunftsort> "Aquileia (möglicherweise)" ;
+    <http://monodicum/sourceId> "Ven 4" ;
+    <http://monodicum/sourceJahrhundert> "15." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Ven 4" ;
+    dcterms:identifier "Ven 4" ;
+    dcterms:title "Ven 4" ;
+    owl:sameAs <http://monodicum/Ven+4> .

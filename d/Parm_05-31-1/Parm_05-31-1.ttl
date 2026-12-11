@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Parm_05-31-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "32" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 119" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Parm 05-31-1" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Baptista" ;
+    <http://monodicum/documentFoliostart> "31" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "40d756a2-db82-4070-b504-c7ded586a567" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Parm 05" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "De ventre" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "40d756a2-db82-4070-b504-c7ded586a567", "Parm 05-31-1" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Parm_05> ;
+    dcterms:title "Parm 05-31-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/40d756a2-db82-4070-b504-c7ded586a567>, <https://corpus-monodicum.github.io/dataset/sources/Parm_05/documents/Parm_05-31-1/index.html> ;
+    owl:sameAs <http://monodicum/40d756a2-db82-4070-b504-c7ded586a567> .

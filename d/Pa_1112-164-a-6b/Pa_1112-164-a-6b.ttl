@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1112-164-a-6b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Anna Sanda" ;
+    <http://monodicum/Endseite> "164a" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 242" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1112-164-a-6b" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Blasius" ;
+    <http://monodicum/documentFoliostart> "164-a" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "1c0ee4bf-8980-4fb4-b133-805cbfab2e64" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1112" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Organicis ... qui in suis*" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "1c0ee4bf-8980-4fb4-b133-805cbfab2e64", "Pa 1112-164-a-6b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1112> ;
+    dcterms:title "Pa 1112-164-a-6b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1c0ee4bf-8980-4fb4-b133-805cbfab2e64>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1112/documents/Pa_1112-164-a-6b/index.html> ;
+    owl:sameAs <http://monodicum/1c0ee4bf-8980-4fb4-b133-805cbfab2e64> .

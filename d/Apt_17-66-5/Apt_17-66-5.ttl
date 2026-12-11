@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-66-5>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(In medio)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "70" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/FestUndGattung> "Ioh ev intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ioh ev intr 24 A 27 B 28 D 30 A 31 B 32 D E 25 A 36 B 37 D 44 A 45 B 46 D 60 F 21 A 22 B 23 D 47 A 48 B 49 D 61 A 58 B 51 C 62 D (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-66-5" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "66" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "6c9f99c8-4945-4470-8b22-f50b529d7b07" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce iam Iohannis" ;
+    <http://monodicum/documentZeilenstart> "5" ;
+    dcterms:identifier "6c9f99c8-4945-4470-8b22-f50b529d7b07", "Apt 17-66-5" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-66-5" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6c9f99c8-4945-4470-8b22-f50b529d7b07>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-66-5/index.html> ;
+    owl:sameAs <http://monodicum/6c9f99c8-4945-4470-8b22-f50b529d7b07> .

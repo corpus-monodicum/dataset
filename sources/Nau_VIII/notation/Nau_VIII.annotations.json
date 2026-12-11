@@ -1,0 +1,255 @@
+{
+  "type": "cm-manuscript-export",
+  "schemaVersion": 2,
+  "exportedAt": "2026-11-16T11:40:31.424Z",
+  "exportedManuscripts": [
+    "Nau VIII"
+  ],
+  "data": {
+    "personalTables": [
+      {
+        "id": "t_5473e67e-dc82-4548-8d1d-cba8aecad70b",
+        "name": "Nau VIII",
+        "source": "Nau VIII",
+        "notes": "",
+        "patterns": [],
+        "rows": [
+          {
+            "pattern": "*",
+            "customId": "10",
+            "notes": ""
+          },
+          {
+            "pattern": "*e",
+            "customId": "11",
+            "notes": ""
+          },
+          {
+            "pattern": "*ee",
+            "customId": "12",
+            "notes": ""
+          },
+          {
+            "pattern": "[*d]",
+            "customId": "20",
+            "notes": ""
+          },
+          {
+            "pattern": "[*du]",
+            "customId": "21",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]",
+            "customId": "40",
+            "notes": ""
+          },
+          {
+            "pattern": "[*ud]",
+            "customId": "41",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]dd",
+            "customId": "44",
+            "notes": ""
+          },
+          {
+            "pattern": "[*u]u",
+            "customId": "46",
+            "notes": ""
+          },
+          {
+            "pattern": "*u[ud]",
+            "customId": "51",
+            "notes": ""
+          },
+          {
+            "pattern": "[*dL]",
+            "customId": "10+/20-",
+            "notes": ""
+          },
+          {
+            "pattern": "[*duddL]",
+            "customId": "22+",
+            "notes": ""
+          }
+        ],
+        "isPublished": true
+      }
+    ],
+    "regions": {
+      "Nau VIII_19r": [
+        {
+          "id": "r_c14408c7-2ea0-437d-bcfb-39997fd326e8",
+          "name": "Line 3",
+          "points": "38.26,22.39 79.59,22.39 79.59,29.72 38.26,29.72",
+          "canvas": {
+            "index": 53,
+            "label": "phys_hs_nmb_dsb_chorbuch_8_0019r"
+          }
+        },
+        {
+          "id": "r_7121ee37-e5e3-4276-bdd6-2a2eed46b367",
+          "name": "Line 1",
+          "points": "38.62,9.82 71.25,9.82 71.25,16.66 38.62,16.66",
+          "canvas": {
+            "index": 53,
+            "label": "phys_hs_nmb_dsb_chorbuch_8_0019r"
+          }
+        },
+        {
+          "id": "r_a3042770-6fbb-42e5-9eb8-52b3dd8139cd",
+          "name": "Line 4",
+          "points": "11.06,28.23 79.23,28.23 79.23,35.57 11.06,35.57",
+          "canvas": {
+            "index": 53,
+            "label": "phys_hs_nmb_dsb_chorbuch_8_0019r"
+          }
+        },
+        {
+          "id": "r_e58e8e9c-de08-403a-9474-ea494c225710",
+          "name": "Line 2",
+          "points": "37.89,16.29 79.23,16.29 79.23,23.13 37.89,23.13",
+          "canvas": {
+            "index": 53,
+            "label": "phys_hs_nmb_dsb_chorbuch_8_0019r"
+          }
+        },
+        {
+          "id": "r_84a28449-1ad4-4342-9ce1-1474e9c5c001",
+          "name": "Line 5",
+          "points": "11.78,34.57 79.05,34.57 79.05,41.79 11.78,41.79",
+          "canvas": {
+            "index": 53,
+            "label": "phys_hs_nmb_dsb_chorbuch_8_0019r"
+          }
+        }
+      ]
+    },
+    "regionItems": {
+      "r_c14408c7-2ea0-437d-bcfb-39997fd326e8": [
+        {
+          "id": "i_dcf1d938-ed3f-45cd-82b8-03f6ffdabd11",
+          "pattern": "[*duddL]",
+          "points": "58.04,23.32 64.71,23.32 64.71,26.00 58.04,26.00",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|3|ei-|F4-D4-F4-D4-C4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_dd1b2161-9fd8-458d-9f2e-113dbcebe7e3",
+          "pattern": "*e",
+          "points": "72.46,23.20 76.24,23.20 76.24,24.58 72.46,24.58",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|3|po-|F4-F4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_7121ee37-e5e3-4276-bdd6-2a2eed46b367": [
+        {
+          "id": "i_87ba73f5-0b4f-4635-bcf5-0039f6d3361c",
+          "pattern": "[*dL]",
+          "points": "47.55,11.33 49.39,11.33 49.39,13.28 47.55,13.28",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|1|ad-|D4-C4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_e1b1deb8-0960-4b97-8694-cacd08d47065",
+          "pattern": "*u[ud]",
+          "points": "49.98,10.52 55.07,10.52 55.07,12.99 49.98,12.99",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|1|ue-|D4-E4-F4-D4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_906b3a81-7aac-4d0f-96a7-a24bdbb86fa8",
+          "pattern": "*",
+          "points": "56.01,11.61 57.85,11.61 57.85,12.95 56.01,12.95",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|1|nit|D4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_a3042770-6fbb-42e5-9eb8-52b3dd8139cd": [
+        {
+          "id": "i_963a744e-2b2f-4f01-8fd5-cb25b694d88e",
+          "pattern": "[*u]u",
+          "points": "21.32,29.77 25.89,29.77 25.89,32.99 21.32,32.99",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|4|et|D4-F4-G4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_b88e910d-9e67-4dbd-9d6f-80fb2a4c880d",
+          "pattern": "[*u]dd",
+          "points": "28.36,29.77 33.93,29.77 33.93,32.48 28.36,32.48",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|4|pe-|F4-G4-F4-E4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_2c793589-5389-43d3-8f5f-a4c963197b7b",
+          "pattern": "[*du]",
+          "points": "36.52,30.62 40.97,30.62 40.97,33.16 36.52,33.16",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|4|ri-|E4-D4-E4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_a0e4e600-22b1-4cef-b11b-9c7e0bb6b6a1",
+          "pattern": "[*u]",
+          "points": "13.41,29.85 16.75,29.85 16.75,32.48 13.41,32.48",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|4|te-|F4-G4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_e58e8e9c-de08-403a-9474-ea494c225710": [
+        {
+          "id": "i_1715f980-1097-49a7-a739-8c47ee8451ee",
+          "pattern": "*ee",
+          "points": "69.44,16.92 74.62,16.92 74.62,18.51 69.44,18.51",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|2|gnum|F4-F4-F4"
+          },
+          "variant": ""
+        },
+        {
+          "id": "i_4466d191-8756-4837-b8c7-bc09db9b33dc",
+          "pattern": "[*d]",
+          "points": "56.63,16.92 60.08,16.92 60.08,19.18 56.63,19.18",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|2|nus|F4-D4"
+          },
+          "variant": ""
+        }
+      ],
+      "r_84a28449-1ad4-4342-9ce1-1474e9c5c001": [
+        {
+          "id": "i_7c18fe65-137c-411f-8945-64504531f386",
+          "pattern": "[*ud]",
+          "points": "60.93,36.51 65.08,36.51 65.08,39.02 60.93,39.02",
+          "linkData": {
+            "sysId": "Nau VIII-19-1|19r|5|gis|D4-F4-D4"
+          },
+          "variant": ""
+        }
+      ]
+    },
+    "manualLines": {},
+    "iiifLinks": {
+      "Nau VIII": "https://archive.thulb.uni-jena.de/korax/api/iiif/presentation/v2/Korax_derivate_00003127/manifest"
+    }
+  }
+}

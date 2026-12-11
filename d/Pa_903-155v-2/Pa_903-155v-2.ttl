@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-155v-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Spiritus)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "155v" ;
+    <http://monodicum/Endzeile> "20" ;
+    <http://monodicum/FestUndGattung> "Pent intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Pent intr 98 59 A 43 A E 23 A 25 B 24 D F [mel VIII E] 63 A 34 B 35 C (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-155v-2" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "155v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "317034b1-b8da-4c54-8a10-46027baf7748" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hora est psallite ... eia ... psallite fratres" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "317034b1-b8da-4c54-8a10-46027baf7748", "Pa 903-155v-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-155v-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/317034b1-b8da-4c54-8a10-46027baf7748>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-155v-2/index.html> ;
+    owl:sameAs <http://monodicum/317034b1-b8da-4c54-8a10-46027baf7748> .

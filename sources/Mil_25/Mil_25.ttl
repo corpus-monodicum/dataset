@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Mil_25>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Ambrosiana" ;
+    <http://monodicum/sourceBibliotheksort> "Mailand" ;
+    <http://monodicum/sourceBibliothekssignatur> "D 25 supra" ;
+    <http://monodicum/sourceCantus_siglum> "Mil 25" ;
+    <http://monodicum/sourceHerkunftsinstitution> "nicht bekannt" ;
+    <http://monodicum/sourceHerkunftsort> "unbekannt" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Mil 25" ;
+    <http://monodicum/sourceKommentar> "Hinteres Spiegelblatt eines Codex (\"Meditazione sopra la vita di Christo ...\") aus dem Jahre 1443" ;
+    <http://monodicum/sourceOrdenstradition> "nicht bekannt" ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Mil 25" ;
+    <http://monodicum/sourceQuellentyp> "Graduale" ;
+    dcterms:identifier "Mil 25" ;
+    dcterms:title "Mil 25" ;
+    owl:sameAs <http://monodicum/Mil+25> .

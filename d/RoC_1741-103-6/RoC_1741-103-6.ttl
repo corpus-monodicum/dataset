@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/RoC_1741-103-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "105" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Occidentana" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 35" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "RoC 1741-103-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Translatio Benedicti" ;
+    <http://monodicum/documentFoliostart> "103" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "bfd83865-61d1-47a9-a7e4-beccb9d7759d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "RoC 1741" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sancti merita Benedicti" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "RoC 1741-103-6", "bfd83865-61d1-47a9-a7e4-beccb9d7759d" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/RoC_1741> ;
+    dcterms:title "RoC 1741-103-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/bfd83865-61d1-47a9-a7e4-beccb9d7759d>, <https://corpus-monodicum.github.io/dataset/sources/RoC_1741/documents/RoC_1741-103-6/index.html> ;
+    owl:sameAs <http://monodicum/bfd83865-61d1-47a9-a7e4-beccb9d7759d> .

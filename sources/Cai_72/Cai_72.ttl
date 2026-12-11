@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Cai_72>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque municipale" ;
+    <http://monodicum/sourceBibliotheksort> "Cambrai" ;
+    <http://monodicum/sourceBibliothekssignatur> "Ms. 72 (73)" ;
+    <http://monodicum/sourceCantus_century> "15." ;
+    <http://monodicum/sourceCantus_siglum> "Cai 72" ;
+    <http://monodicum/sourceDatierung> "15. Jh 2. Hälfte" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Kathedrale Notre-Dame" ;
+    <http://monodicum/sourceHerkunftsort> "Cambrai" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen französischer Herkunft" ;
+    <http://monodicum/sourceId> "Cai 72" ;
+    <http://monodicum/sourceJahrhundert> "15." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Cai 72" ;
+    <http://monodicum/sourceQuellentyp> "Prozessionar mit Tropen (Winterteil)" ;
+    dcterms:identifier "Cai 72" ;
+    dcterms:title "Cai 72" ;
+    owl:sameAs <http://monodicum/Cai+72> .

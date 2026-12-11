@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/PaA_135-111v_b-36b>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "111v b" ;
+    <http://monodicum/Endzeile> "36" ;
+    <http://monodicum/Startposition> "b" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit ohne Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "PaA 135-111v b-36b" ;
+    <http://monodicum/documentFeier> "Vigil" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "111v b" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "a828b92c-616c-4316-8bf5-20505e3be27c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "PaA 135" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gloria in excelsis*" ;
+    <http://monodicum/documentZeilenstart> "36" ;
+    dcterms:identifier "PaA 135-111v b-36b", "a828b92c-616c-4316-8bf5-20505e3be27c" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/PaA_135> ;
+    dcterms:title "PaA 135-111v b-36b" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a828b92c-616c-4316-8bf5-20505e3be27c>, <https://corpus-monodicum.github.io/dataset/sources/PaA_135/documents/PaA_135-111v_b-36b/index.html> ;
+    owl:sameAs <http://monodicum/a828b92c-616c-4316-8bf5-20505e3be27c> .

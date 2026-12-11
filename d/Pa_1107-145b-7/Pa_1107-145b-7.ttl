@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1107-145b-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1107 145v-a-7-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "145v-a" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Resurr off" ;
+    <http://monodicum/documentBibliographischerverweis> "Resurr off 1 A 9 B 15 C 10 D (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1107-145b-7" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pascha" ;
+    <http://monodicum/documentFoliostart> "145b" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "1e758204-ad14-4db2-8daf-3e89f3588da4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1107" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ab increpatione" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "1e758204-ad14-4db2-8daf-3e89f3588da4", "Pa 1107-145b-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1107> ;
+    dcterms:title "Pa 1107-145b-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/1e758204-ad14-4db2-8daf-3e89f3588da4>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1107/documents/Pa_1107-145b-7/index.html> ;
+    owl:sameAs <http://monodicum/1e758204-ad14-4db2-8daf-3e89f3588da4> .

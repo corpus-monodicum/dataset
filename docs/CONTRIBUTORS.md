@@ -1,6 +1,6 @@
 # Contributors
 
-Dataset version `review-2026-12-09`. This file names everybody who contributed to the Corpus Monodicum and says for which sources they are credited. It is generated from `docs/mapping/people.csv`, `docs/mapping/roles.csv` and `docs/mapping/credits.csv`.
+Dataset version `review-2026-12-11`. This file names everybody who contributed to the Corpus Monodicum and says for which sources they are credited. It is generated from `docs/mapping/people.csv`, `docs/mapping/roles.csv` and `docs/mapping/credits.csv`.
 
 - A person appears in the metadata header of a source (TEI) or of a chant (MEI) only if the credits sheet names them for that source and category of chants. Everybody else is named here.
 - The credits are copied from the team page of the project (https://corpus-monodicum.de/about, state 2026-10-24) and completed from the `Editor` field of the documents. Rows with the status `proposed` or `needs review` are not confirmed by the project.
@@ -135,7 +135,7 @@ Dataset version `review-2026-12-09`. This file names everybody who contributed t
 
 | Source | Chants | Editors by category | Manuscript description |
 |---|---|---|---|
-| Aa 13 | 192 | Tropen: Isabel Kraft; Ordinariumsgesänge: Andreas Pfisterer; Sequenzen: Andreas Pfisterer, Salah Eddin Maraqa | Hanna Zühlke |
+| Aa 13 | 191 | Tropen: Isabel Kraft; Ordinariumsgesänge: Andreas Pfisterer; Sequenzen: Andreas Pfisterer, Salah Eddin Maraqa | Hanna Zühlke |
 | Abb 7 | 4 | Tropen: Elaine Stratton Hild, Isabel Kraft | Hanna Zühlke |
 | AcT 1 | 10 | Tropen: Andreas Pfisterer | not assigned |
 | Apt 17 | 102 | Tropen: David Catalunya, Isabel Kraft, Andreas Pfisterer; Sequenzen: Andreas Pfisterer | not assigned |
@@ -157,13 +157,13 @@ Dataset version `review-2026-12-09`. This file names everybody who contributed t
 | Civ 101 | 99 | Spiele: Isabel Kraft, Elaine Stratton Hild, Andreas Pfisterer | Hanna Zühlke |
 | Civ 102 | 58 | Spiele: Isabel Kraft, Elaine Stratton Hild, Andreas Pfisterer | Hanna Zühlke |
 | Civ 41 | 17 | Spiele: Elaine Stratton Hild, Andreas Pfisterer | not assigned |
-| Civ 56 | 26 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
+| Civ 56 | 24 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
 | Civ 79 | 2 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
 | Dar 868 | 56 | Ordinariumsgesänge: Andreas Pfisterer, Charles M. Atkinson | not assigned |
 | Ei 366 | 100 | Spiele: Isabel Kraft, Elaine Stratton Hild, Andreas Pfisterer; Sequenzen: Andreas Pfisterer, Salah Eddin Maraqa | Jasmin Hartmann-Strauß, Lucia Swientek, Andreas Pfisterer |
 | Ei 610 | 4 | Tropen: Isabel Kraft | Hanna Zühlke |
 | Eng 314 | 2 | Tropen: Isabel Kraft | Hanna Zühlke |
-| Ful 62 | 6 | Tropen: Isabel Kraft | Hanna Zühlke |
+| Ful 62 | 5 | Tropen: Isabel Kraft | Hanna Zühlke |
 | GeB 74 | 5 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
 | Go I (J) | 11 | not assigned | not assigned |
 | Gr 807 | 8 | Tropen: Isabel Kraft | Hanna Zühlke |
@@ -171,10 +171,10 @@ Dataset version `review-2026-12-09`. This file names everybody who contributed t
 | Int 5 | 29 | Tropen: Andreas Pfisterer | not assigned |
 | Ka 5 | 6 | Tropen: Isabel Kraft | Hanna Zühlke |
 | Kön D | 25 | Tropen: Isabel Kraft | Hanna Zühlke |
-| La 263 | 217 | Ordinariumsgesänge: Charles M. Atkinson, David Hiley, Andreas Pfisterer; Tropen: Elaine Stratton Hild, Isabel Kraft; Spiele: Elaine Stratton Hild, Isabel Kraft, Andreas Pfisterer | Hanna Zühlke |
-| Lo 15102 | 87 | Spiele: Elaine Stratton Hild, Andreas Pfisterer | not assigned |
+| La 263 | 214 | Ordinariumsgesänge: Charles M. Atkinson, David Hiley, Andreas Pfisterer; Tropen: Elaine Stratton Hild, Isabel Kraft; Spiele: Elaine Stratton Hild, Isabel Kraft, Andreas Pfisterer | Hanna Zühlke |
+| Lo 15102 | 86 | Spiele: Elaine Stratton Hild, Andreas Pfisterer | not assigned |
 | Lo 23935 | 43 | Ordinariumsgesänge: Andreas Pfisterer | not assigned |
-| Lo 2615 | 66 | Spiele: Elaine Stratton Hild, Isabel Kraft, Andreas Pfisterer | not assigned |
+| Lo 2615 | 51 | Spiele: Elaine Stratton Hild, Isabel Kraft, Andreas Pfisterer | not assigned |
 | Lo 4 | 68 | Ordinariumsgesänge: Jasmin Hartmann-Strauß, Andreas Pfisterer | Jasmin Hartmann-Strauß |
 | Lü 11 | 28 | Sequenzen: Andreas Pfisterer, Salah Eddin Maraqa | Lucia Swientek |
 | Ma 19421 | 124 | Ordinariumsgesänge: Charles M. Atkinson, David Hiley, Andreas Pfisterer; Lieder: Andreas Pfisterer | Hanna Zühlke, Jasmin Hartmann-Strauß |
@@ -183,35 +183,35 @@ Dataset version `review-2026-12-09`. This file names everybody who contributed t
 | Mel 109 | 28 | Ordinariumsgesänge: Andreas Pfisterer | not assigned |
 | Mil 25 | 1 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
 | Mod 16 | 57 | Ordinariumsgesänge: Andreas Pfisterer | not assigned |
-| Mod 7 | 115 | Tropen: Michael Klaper, Andreas Pfisterer; Ordinariumsgesänge: Andreas Pfisterer | not assigned |
+| Mod 7 | 110 | Tropen: Michael Klaper, Andreas Pfisterer; Ordinariumsgesänge: Andreas Pfisterer | not assigned |
 | Mza 11 | 28 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft; Sequenzen: Andreas Pfisterer | not assigned |
 | Mza 77 | 16 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
-| Mü 29307(2 | 22 | Tropen: Isabel Kraft; Ordinariumsgesänge: Andreas Pfisterer | Hanna Zühlke |
+| Mü 29307(2 | 21 | Tropen: Isabel Kraft; Ordinariumsgesänge: Andreas Pfisterer | Hanna Zühlke |
 | Mü 4101 | 56 | Ordinariumsgesänge: Andreas Pfisterer, Charles M. Atkinson | Jasmin Hartmann-Strauß |
 | Mü 5539 | 1 | Tropen: Isabel Kraft | Hanna Zühlke |
-| MüU 156 | 137 | Sequenzen: Gionata Brusa, Andreas Pfisterer; Tropen: Isabel Kraft | Hanna Zühlke |
+| MüU 156 | 136 | Sequenzen: Gionata Brusa, Andreas Pfisterer; Tropen: Isabel Kraft | Hanna Zühlke |
 | NY 905 | 14 | Tropen: Isabel Kraft | Hanna Zühlke |
-| Nau I | 16 | Tropen: Isabel Kraft | Hanna Zühlke |
+| Nau I | 11 | Tropen: Isabel Kraft | Hanna Zühlke |
 | Nau VIII | 1 | Tropen: Isabel Kraft | Hanna Zühlke |
 | Nea 38 | 19 | Ordinariumsgesänge: Andreas Pfisterer | not assigned |
 | Nvr 116 | 1 | Tropen: Michael Klaper, Andreas Pfisterer | not assigned |
-| Nvr G3 | 15 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
+| Nvr G3 | 11 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
 | Or 129 | 24 | Spiele: Elaine Stratton Hild, Andreas Pfisterer | not assigned |
 | Or 201 | 285 | Spiele: Elaine Stratton Hild, Isabel Kraft, Andreas Pfisterer | not assigned |
-| Ox 340 | 8 | Tropen: Isabel Kraft | Hanna Zühlke |
+| Ox 340 | 6 | Tropen: Isabel Kraft | Hanna Zühlke |
 | Pa 1064 | 27 | Spiele: Elaine Stratton Hild, Isabel Kraft, Andreas Pfisterer | not assigned |
-| Pa 1107 | 6 | Tropen: Elaine Stratton Hild, Isabel Kraft | Hanna Zühlke |
+| Pa 1107 | 4 | Tropen: Elaine Stratton Hild, Isabel Kraft | Hanna Zühlke |
 | Pa 1112 | 294 | Sequenzen: Anna Sanda, Salah Eddin Maraqa, Andreas Pfisterer | Jasmin Hartmann-Strauß |
 | Pa 1118 | 222 | Sequenzen: Andreas Pfisterer | not assigned |
 | Pa 1119 | 91 | Ordinariumsgesänge: Andreas Pfisterer | not assigned |
 | Pa 1138 | 89 | Sequenzen: Andreas Pfisterer | not assigned |
-| Pa 1235 | 321 | Ordinariumsgesänge: Charles M. Atkinson, Andreas Pfisterer; Sequenzen: Anna Sanda, Jasmin Hartmann-Strauß, Isabel Kraft, Salah Eddin Maraqa, Andreas Pfisterer; Tropen: Elaine Stratton Hild, Isabel Kraft; Spiele: Elaine Stratton Hild, Isabel Kraft | Hanna Zühlke |
+| Pa 1235 | 319 | Ordinariumsgesänge: Charles M. Atkinson, Andreas Pfisterer; Sequenzen: Anna Sanda, Jasmin Hartmann-Strauß, Isabel Kraft, Salah Eddin Maraqa, Andreas Pfisterer; Tropen: Elaine Stratton Hild, Isabel Kraft; Spiele: Elaine Stratton Hild, Isabel Kraft | Hanna Zühlke |
 | Pa 1338 | 61 | Sequenzen: Andreas Pfisterer | not assigned |
 | Pa 14452 | 98 | Sequenzen: Anna Sanda, Salah Eddin Maraqa | Jasmin Hartmann-Strauß |
 | Pa 14819 | 64 | Sequenzen: Salah Eddin Maraqa, Anna Sanda, Andreas Pfisterer | Jasmin Hartmann-Strauß |
 | Pa 17328 | 14 | Ordinariumsgesänge: Andreas Pfisterer, Charles M. Atkinson | not assigned |
-| Pa 1871 | 400 | Tropen: David Catalunya, Isabel Kraft, Andreas Pfisterer; Ordinariumsgesänge: Andreas Pfisterer; Sequenzen: Andreas Pfisterer | Hanna Zühlke |
-| Pa 778 | 222 | Ordinariumsgesänge: Andreas Pfisterer, Charles M. Atkinson; Sequenzen: Andreas Pfisterer | not assigned |
+| Pa 1871 | 395 | Tropen: David Catalunya, Isabel Kraft, Andreas Pfisterer; Ordinariumsgesänge: Andreas Pfisterer; Sequenzen: Andreas Pfisterer | Hanna Zühlke |
+| Pa 778 | 220 | Ordinariumsgesänge: Andreas Pfisterer, Charles M. Atkinson; Sequenzen: Andreas Pfisterer | not assigned |
 | Pa 833 | 27 | Ordinariumsgesänge: Andreas Pfisterer, Charles M. Atkinson | not assigned |
 | Pa 903 | 129 | Tropen: David Catalunya, Andreas Pfisterer, Isabel Kraft | not assigned |
 | Pa 904 | 103 | Sequenzen: Anna Sanda, Salah Eddin Maraqa, Andreas Pfisterer; Spiele: Elaine Stratton Hild, Isabel Kraft | Hanna Zühlke |
@@ -221,27 +221,27 @@ Dataset version `review-2026-12-09`. This file names everybody who contributed t
 | PaSG 117 | 29 | Spiele: Elaine Stratton Hild, Andreas Pfisterer | not assigned |
 | Pad 1340 | 57 | Ordinariumsgesänge: Andreas Pfisterer | not assigned |
 | Pad 16 | 117 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft; Ordinariumsgesänge: Andreas Pfisterer | not assigned |
-| Pad 47 | 42 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft; Ordinariumsgesänge: Andreas Pfisterer | not assigned |
+| Pad 47 | 25 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft; Ordinariumsgesänge: Andreas Pfisterer | not assigned |
 | Pad 55 | 53 | Spiele: Isabel Kraft, Elaine Stratton Hild, Andreas Pfisterer | Hanna Zühlke |
 | Pad 56 | 2 | Spiele: Isabel Kraft, Elaine Stratton Hild, Andreas Pfisterer | not assigned |
 | Parm 01 | 3 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
-| Parm 05 | 8 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
+| Parm 05 | 6 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
 | Parm 12 | 13 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
-| Pia 65 | 64 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
-| Pre 2 | 6 | Tropen: Isabel Kraft | Hanna Zühlke |
+| Pia 65 | 52 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft | not assigned |
+| Pre 2 | 4 | Tropen: Isabel Kraft | Hanna Zühlke |
 | Pro 12 | 231 | Sequenzen: Maria Dorofeev, Salah Eddin Maraqa, Andreas Pfisterer; Tropen: Elaine Stratton Hild, Isabel Kraft | Hanna Zühlke |
 | Pst 121 | 88 | Sequenzen: Andreas Pfisterer; Tropen: Michael Klaper, Isabel Kraft, Andreas Pfisterer | not assigned |
-| Rhe 2 | 143 | Spiele: Elaine Stratton Hild, Andreas Pfisterer | not assigned |
-| RoC 1741 | 68 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft; Sequenzen: Andreas Pfisterer | not assigned |
+| Rhe 2 | 142 | Spiele: Elaine Stratton Hild, Andreas Pfisterer | not assigned |
+| RoC 1741 | 37 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft; Sequenzen: Andreas Pfisterer | not assigned |
 | RoV 52 | 45 | Ordinariumsgesänge: Andreas Pfisterer, Charles M. Atkinson; Sequenzen: Andreas Pfisterer | not assigned |
 | Rou 222 | 36 | Spiele: Elaine Stratton Hild, Isabel Kraft, Andreas Pfisterer | Hanna Zühlke |
 | Rou 250 | 2 | Tropen: Elaine Stratton Hild, Isabel Kraft | Hanna Zühlke |
-| SCan 7 | 96 | Sequenzen: Gionata Brusa, Andreas Pfisterer; Tropen: Isabel Kraft | Hanna Zühlke |
+| SCan 7 | 94 | Sequenzen: Gionata Brusa, Andreas Pfisterer; Tropen: Isabel Kraft | Hanna Zühlke |
 | Sal 20 | 4 | Tropen: Isabel Kraft | Hanna Zühlke |
 | SeZ 2 | 6 | Tropen: Michael Klaper, Andreas Pfisterer; Sequenzen: Andreas Pfisterer | not assigned |
 | Si 29 | 2 | Tropen: Elaine Stratton Hild, Isabel Kraft | Hanna Zühlke |
 | Sol 596 | 65 | Spiele: Elaine Stratton Hild | not assigned |
-| To 18 | 112 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft; Ordinariumsgesänge: Andreas Pfisterer | Jasmin Hartmann-Strauß |
+| To 18 | 105 | Tropen: Michael Klaper, Andreas Pfisterer, Isabel Kraft; Ordinariumsgesänge: Andreas Pfisterer | Jasmin Hartmann-Strauß |
 | Tri 2254 | 47 | Sequenzen: Andreas Pfisterer; Ordinariumsgesänge: Andreas Pfisterer | not assigned |
 | Tsa 135 | 83 | Ordinariumsgesänge: Andreas Pfisterer | not assigned |
 | Ut 417 | 140 | Tropen: Isabel Kraft; Ordinariumsgesänge: Andreas Pfisterer; Sequenzen: Andreas Pfisterer | Hanna Zühlke |

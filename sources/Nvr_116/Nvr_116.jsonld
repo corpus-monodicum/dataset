@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/s/Nvr_116",
+  "@type": [
+    "http://monodicum/source"
+  ],
+  "http://monodicum/sourceCantus_siglum": [
+    {
+      "@value": "Nvr 116"
+    }
+  ],
+  "http://monodicum/sourceId": [
+    {
+      "@value": "Nvr 116"
+    }
+  ],
+  "http://monodicum/sourcePublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/sourceQuellensigle": [
+    {
+      "@value": "Nvr 116"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Nvr 116"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Nvr 116"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/Nvr+116"
+    }
+  ]
+}

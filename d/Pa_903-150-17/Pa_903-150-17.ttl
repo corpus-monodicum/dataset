@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-150-17>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Anima nostra)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "150" ;
+    <http://monodicum/Endzeile> "19" ;
+    <http://monodicum/FestUndGattung> "Innoc off" ;
+    <http://monodicum/documentBibliographischerverweis> "Innoc off 11 A 13 B (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-150-17" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Innocentes" ;
+    <http://monodicum/documentFoliostart> "150" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "97fa39f4-fda4-4601-9d27-ef823b630d02" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Infantum dic" ;
+    <http://monodicum/documentZeilenstart> "17" ;
+    dcterms:identifier "97fa39f4-fda4-4601-9d27-ef823b630d02", "Pa 903-150-17" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-150-17" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/97fa39f4-fda4-4601-9d27-ef823b630d02>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-150-17/index.html> ;
+    owl:sameAs <http://monodicum/97fa39f4-fda4-4601-9d27-ef823b630d02> .

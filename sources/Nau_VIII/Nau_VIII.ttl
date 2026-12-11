@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Nau_VIII>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Domstiftsbibliothek" ;
+    <http://monodicum/sourceBibliotheksort> "Naumburg" ;
+    <http://monodicum/sourceBibliothekssignatur> "Chorbuch VIII" ;
+    <http://monodicum/sourceCantus_century> "15., 16." ;
+    <http://monodicum/sourceCantus_siglum> "Nau VIII" ;
+    <http://monodicum/sourceDatierung> "16. Jh Anfang (1500–1505)" ;
+    <http://monodicum/sourceFoliooffset> "pageNr+16" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Dom" ;
+    <http://monodicum/sourceHerkunftsort> "Meißen" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Nau VIII" ;
+    <http://monodicum/sourceJahrhundert> "15., 16." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Nau VIII" ;
+    <http://monodicum/sourceQuellentyp> "Graduale mit Tropen (Winterteil), Psalterium, Hymnar, Kyriale, Sequentiar" ;
+    dcterms:identifier "Nau VIII" ;
+    dcterms:title "Nau VIII" ;
+    owl:sameAs <http://monodicum/Nau+VIII> .

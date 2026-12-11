@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Int_5>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Archivio Parrocchiale di San Vittore" ;
+    <http://monodicum/sourceBibliotheksort> "Intra" ;
+    <http://monodicum/sourceBibliothekssignatur> "5 (14)" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Int 5" ;
+    <http://monodicum/sourceDatierung> "12. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Novara (Region)" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Int 5" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Int 5" ;
+    <http://monodicum/sourceQuellentyp> "Tropar, Sequentiar, Prozessionar" ;
+    dcterms:identifier "Int 5" ;
+    dcterms:title "Int 5" ;
+    owl:sameAs <http://monodicum/Int+5> .

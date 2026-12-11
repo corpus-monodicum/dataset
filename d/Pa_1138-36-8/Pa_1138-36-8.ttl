@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1138-36-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "38" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "Iusti epulentur" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 176; AH 53, 189" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1138-36-8" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Mauritius" ;
+    <http://monodicum/documentFoliostart> "36" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "313a3b76-6989-40d3-9bdd-bb045ace0549" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1138" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alludat laetus ordo" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "313a3b76-6989-40d3-9bdd-bb045ace0549", "Pa 1138-36-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1138> ;
+    dcterms:title "Pa 1138-36-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/313a3b76-6989-40d3-9bdd-bb045ace0549>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1138/documents/Pa_1138-36-8/index.html> ;
+    owl:sameAs <http://monodicum/313a3b76-6989-40d3-9bdd-bb045ace0549> .

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ven_4-71v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "71v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Referenz_auf_Spiel> "Ven 4-71-2S" ;
+    <http://monodicum/SpielName> "Annunciation" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 4563" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ven 4-71v-4" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFesttag> "Annuntiatio Mariae" ;
+    <http://monodicum/documentFoliostart> "71v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "c1f20372-2f5a-48a5-8894-fe540a1a4228" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ven 4" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quomodo fiet" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "Ven 4-71v-4", "c1f20372-2f5a-48a5-8894-fe540a1a4228" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ven_4> ;
+    dcterms:title "Ven 4-71v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c1f20372-2f5a-48a5-8894-fe540a1a4228>, <https://corpus-monodicum.github.io/dataset/sources/Ven_4/documents/Ven_4-71v-4/index.html> ;
+    owl:sameAs <http://monodicum/c1f20372-2f5a-48a5-8894-fe540a1a4228> .

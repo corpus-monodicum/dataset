@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Civ_102-33v-18>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "33v" ;
+    <http://monodicum/Endzeile> "21" ;
+    <http://monodicum/Referenz_auf_Spiel> "Civ 102-32v-10S" ;
+    <http://monodicum/SpielName> "Good Friday / Adoration of the Cross" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 2522" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Civ 102-33v-18" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFeier> "Officium adorande crucis" ;
+    <http://monodicum/documentFesttag> "Feria VI in Parasceve" ;
+    <http://monodicum/documentFoliostart> "33v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "34da0fc6-9abd-4654-84c4-2f7562992d15" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Civ 102" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce lignum crucis" ;
+    <http://monodicum/documentZeilenstart> "18" ;
+    dcterms:identifier "34da0fc6-9abd-4654-84c4-2f7562992d15", "Civ 102-33v-18" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Civ_102> ;
+    dcterms:title "Civ 102-33v-18" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/34da0fc6-9abd-4654-84c4-2f7562992d15>, <https://corpus-monodicum.github.io/dataset/sources/Civ_102/documents/Civ_102-33v-18/index.html> ;
+    owl:sameAs <http://monodicum/34da0fc6-9abd-4654-84c4-2f7562992d15> .

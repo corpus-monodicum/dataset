@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_14452-167v-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "168v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 154" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 14452-167v-8" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Feria II post Pentecosten" ;
+    <http://monodicum/documentFoliostart> "167v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "635ff235-b986-4a70-b5ae-5462b14c9f26" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 14452" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Lux iucunda" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "635ff235-b986-4a70-b5ae-5462b14c9f26", "Pa 14452-167v-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_14452> ;
+    dcterms:title "Pa 14452-167v-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/635ff235-b986-4a70-b5ae-5462b14c9f26>, <https://corpus-monodicum.github.io/dataset/sources/Pa_14452/documents/Pa_14452-167v-8/index.html> ;
+    owl:sameAs <http://monodicum/635ff235-b986-4a70-b5ae-5462b14c9f26> .

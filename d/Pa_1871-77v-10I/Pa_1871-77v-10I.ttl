@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-77v-10I>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "78" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodie_Quelle> "Celsa polorum" ;
+    <http://monodicum/Melodie_Standard> "Celsa polorum" ;
+    <http://monodicum/Startposition> "I" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 49, 529" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-77v-10I" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "77v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Teiltextiert" ;
+    <http://monodicum/documentId> "2bd0045b-e672-41dd-8616-84bbcf9207d3" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Via lux" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "2bd0045b-e672-41dd-8616-84bbcf9207d3", "Pa 1871-77v-10I" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-77v-10I" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2bd0045b-e672-41dd-8616-84bbcf9207d3>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-77v-10I/index.html> ;
+    owl:sameAs <http://monodicum/2bd0045b-e672-41dd-8616-84bbcf9207d3> .

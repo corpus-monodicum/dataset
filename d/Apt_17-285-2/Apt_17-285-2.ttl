@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-285-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Os iusti)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "290" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/FestUndGattung> "Os iusti intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Os iusti intr 57 A 58 A 59 B 60 D 61 E F 52 A 53 B 54 C 55 D 56 G [mel VI D] 68 A 69 B 70 D 71 A 72 B 73 D 62 A 63 B 64 D 93 A 94 B 95 D (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-285-2" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Castor" ;
+    <http://monodicum/documentFoliostart> "285" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "9d0e8faa-18fe-49e7-8e24-b8e253ca980c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laudibus alternis niveae" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "9d0e8faa-18fe-49e7-8e24-b8e253ca980c", "Apt 17-285-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-285-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9d0e8faa-18fe-49e7-8e24-b8e253ca980c>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-285-2/index.html> ;
+    owl:sameAs <http://monodicum/9d0e8faa-18fe-49e7-8e24-b8e253ca980c> .

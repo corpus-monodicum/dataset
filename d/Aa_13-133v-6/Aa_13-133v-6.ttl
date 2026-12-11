@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-133v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Ende fehlt" ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "133v" ;
+    <http://monodicum/Endzeile> "15" ;
+    <http://monodicum/Melodie_Standard> "Occidentana" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 70" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-133v-6" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Pentecoste" ;
+    <http://monodicum/documentFoliostart> "133v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "b53202e4-e672-4dd9-8481-1957c43ba321" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sancti spiritus … Quae corda" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Aa 13-133v-6", "b53202e4-e672-4dd9-8481-1957c43ba321" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-133v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/b53202e4-e672-4dd9-8481-1957c43ba321>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-133v-6/index.html> ;
+    owl:sameAs <http://monodicum/b53202e4-e672-4dd9-8481-1957c43ba321> .

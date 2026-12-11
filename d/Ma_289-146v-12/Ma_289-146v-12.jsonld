@@ -1,0 +1,119 @@
+{
+  "@context": {
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://w3id.org/cm/Ma_289-146v-12",
+  "@type": [
+    "http://monodicum/document"
+  ],
+  "http://monodicum/Band_Genre": [
+    {
+      "@value": "Lieder"
+    }
+  ],
+  "http://monodicum/Editor": [
+    {
+      "@value": "Konstantin Voigt"
+    }
+  ],
+  "http://monodicum/Endseite": [
+    {
+      "@value": "147"
+    }
+  ],
+  "http://monodicum/Endzeile": [
+    {
+      "@value": "6"
+    }
+  ],
+  "http://monodicum/documentDataset_redactions": [
+    {
+      "@value": "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON"
+    }
+  ],
+  "http://monodicum/documentDokumenten_id": [
+    {
+      "@value": "Ma 289-146v-12"
+    }
+  ],
+  "http://monodicum/documentFoliostart": [
+    {
+      "@value": "146v"
+    }
+  ],
+  "http://monodicum/documentGattung1": [
+    {
+      "@value": "Lied"
+    }
+  ],
+  "http://monodicum/documentGattung2": [
+    {
+      "@value": "Conductus"
+    }
+  ],
+  "http://monodicum/documentId": [
+    {
+      "@value": "a1961586-2807-4703-9b70-ad334de9327"
+    }
+  ],
+  "http://monodicum/documentPublish": [
+    {
+      "@value": "all"
+    }
+  ],
+  "http://monodicum/documentQuelle_id": [
+    {
+      "@value": "Ma 289"
+    }
+  ],
+  "http://monodicum/documentSubcorpus": [
+    {
+      "@value": "edition"
+    }
+  ],
+  "http://monodicum/documentTextinitium": [
+    {
+      "@value": "Orientis partibus adventavit"
+    }
+  ],
+  "http://monodicum/documentZeilenstart": [
+    {
+      "@value": "12"
+    }
+  ],
+  "dcterms:identifier": [
+    {
+      "@value": "Ma 289-146v-12"
+    },
+    {
+      "@value": "a1961586-2807-4703-9b70-ad334de9327"
+    }
+  ],
+  "dcterms:isPartOf": [
+    {
+      "@id": "https://w3id.org/cm/s/Ma_289"
+    }
+  ],
+  "dcterms:title": [
+    {
+      "@value": "Ma 289-146v-12"
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://corpus-monodicum.de/d/a1961586-2807-4703-9b70-ad334de9327"
+    },
+    {
+      "@id": "https://corpus-monodicum.github.io/dataset/sources/Ma_289/documents/Ma_289-146v-12/index.html"
+    }
+  ],
+  "owl:sameAs": [
+    {
+      "@id": "http://monodicum/a1961586-2807-4703-9b70-ad334de9327"
+    }
+  ]
+}

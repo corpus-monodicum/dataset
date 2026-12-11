@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1119-105v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "107" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 39" ;
+    <http://monodicum/documentBibliographischerverweis> "CT XII, 36: 1 2 16 17 27 28 29 30 21 31 32 33 5 13 14 22 23 24 34 R11" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1119-105v-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "105v" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "d8af848f-ccda-40cb-815f-c6c172e90d7c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1119" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laus tibi domine" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Pa 1119-105v-6", "d8af848f-ccda-40cb-815f-c6c172e90d7c" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1119> ;
+    dcterms:title "Pa 1119-105v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d8af848f-ccda-40cb-815f-c6c172e90d7c>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1119/documents/Pa_1119-105v-6/index.html> ;
+    owl:sameAs <http://monodicum/d8af848f-ccda-40cb-815f-c6c172e90d7c> .

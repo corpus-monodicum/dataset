@@ -1,0 +1,23 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Pst_121>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Biblioteca Capitolare" ;
+    <http://monodicum/sourceBibliotheksort> "Pistoia" ;
+    <http://monodicum/sourceBibliothekssignatur> "C 121" ;
+    <http://monodicum/sourceCantus_century> "11., 12." ;
+    <http://monodicum/sourceCantus_siglum> "Pst 121" ;
+    <http://monodicum/sourceDatierung> "11. Jh – 12. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Pistoia (möglicherweise)" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Pst 121" ;
+    <http://monodicum/sourceJahrhundert> "11., 12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Pst 121" ;
+    <http://monodicum/sourceQuellentyp> "Tropar" ;
+    dcterms:identifier "Pst 121" ;
+    dcterms:title "Pst 121" ;
+    owl:sameAs <http://monodicum/Pst+121> .

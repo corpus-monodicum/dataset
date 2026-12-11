@@ -14,7 +14,9 @@
         "library": "Bibliothèque nationale de France",
         "place": "Paris",
         "shelfmark": "Nouv. acq. lat. 1871",
-        "iiif_manifests": [],
+        "iiif_manifests": [
+          "https://gallica.bnf.fr/iiif/ark:/12148/btv1b85624659/manifest.json"
+        ],
         "online_catalogue": []
       },
       "rights": {

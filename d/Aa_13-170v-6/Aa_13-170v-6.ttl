@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-170v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "170v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/Nachtragsschicht> "C" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 9, 274" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-170v-6" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Lambertus" ;
+    <http://monodicum/documentFoliostart> "170v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "d266d973-690e-493b-9016-3cc079b5b110" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Christi laudem praedicemus" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "Aa 13-170v-6", "d266d973-690e-493b-9016-3cc079b5b110" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-170v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d266d973-690e-493b-9016-3cc079b5b110>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-170v-6/index.html> ;
+    owl:sameAs <http://monodicum/d266d973-690e-493b-9016-3cc079b5b110> .

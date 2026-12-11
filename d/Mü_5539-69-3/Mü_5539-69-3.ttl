@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/M%C3%BC_5539-69-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Terribilis)" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "69v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Ded intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ded intr 140 A 141 B 143 C 142 A (CT VIII)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mü 5539-69-3" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Dedicatio ecclesiae" ;
+    <http://monodicum/documentFoliostart> "69" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "07780f38-ab89-4f0b-91e9-b26ec3478f3a" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mü 5539" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce dies triumphalis gaude" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "07780f38-ab89-4f0b-91e9-b26ec3478f3a", "Mü 5539-69-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/M%C3%BC_5539> ;
+    dcterms:title "Mü 5539-69-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/07780f38-ab89-4f0b-91e9-b26ec3478f3a>, <https://corpus-monodicum.github.io/dataset/sources/M%C3%BC_5539/documents/M%C3%BC_5539-69-3/index.html> ;
+    owl:sameAs <http://monodicum/07780f38-ab89-4f0b-91e9-b26ec3478f3a> .

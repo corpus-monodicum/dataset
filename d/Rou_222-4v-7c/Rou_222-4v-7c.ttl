@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Rou_222-4v-7c>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Beginn fehlt" ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "4v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Referenz_auf_Spiel> "Rou 222-4-4S" ;
+    <http://monodicum/SpielName> "Magi play" ;
+    <http://monodicum/Startposition> "c" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Rou 222-4v-7c" ;
+    <http://monodicum/documentDruckausgabe> "CM V-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "4v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Sanctus" ;
+    <http://monodicum/documentId> "c7a251e5-c4cf-4b78-856f-65d3b34ae15e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Rou 222" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus ... dominus deus*" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Rou 222-4v-7c", "c7a251e5-c4cf-4b78-856f-65d3b34ae15e" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Rou_222> ;
+    dcterms:title "Rou 222-4v-7c" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c7a251e5-c4cf-4b78-856f-65d3b34ae15e>, <https://corpus-monodicum.github.io/dataset/sources/Rou_222/documents/Rou_222-4v-7c/index.html> ;
+    owl:sameAs <http://monodicum/c7a251e5-c4cf-4b78-856f-65d3b34ae15e> .

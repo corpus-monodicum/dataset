@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/NY_905-I%2C_38v-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "I, 38v" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Melodie_Quelle> "I, 38" ;
+    <http://monodicum/documentBibliographischerverweis> "AMS 18" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "NY 905-I, 38v-3" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "I, 38v" ;
+    <http://monodicum/documentGattung1> "Antiphon" ;
+    <http://monodicum/documentGattung2> "Introitus" ;
+    <http://monodicum/documentId> "bde3421a-3de3-47c1-8955-a5319ec431dd" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "NY 905" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ecce advenit" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "NY 905-I, 38v-3", "bde3421a-3de3-47c1-8955-a5319ec431dd" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/NY_905> ;
+    dcterms:title "NY 905-I, 38v-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/bde3421a-3de3-47c1-8955-a5319ec431dd>, <https://corpus-monodicum.github.io/dataset/sources/NY_905/documents/NY_905-I__38v-3/index.html> ;
+    owl:sameAs <http://monodicum/bde3421a-3de3-47c1-8955-a5319ec431dd> .

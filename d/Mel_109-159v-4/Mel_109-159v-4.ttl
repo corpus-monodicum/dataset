@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mel_109-159v-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "160" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 43" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mel 109-159v-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "159v" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "50757ba5-2e29-4eea-8679-2eaf84c69ce2" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mel 109" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gloria in excelsis" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "50757ba5-2e29-4eea-8679-2eaf84c69ce2", "Mel 109-159v-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mel_109> ;
+    dcterms:title "Mel 109-159v-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/50757ba5-2e29-4eea-8679-2eaf84c69ce2>, <https://corpus-monodicum.github.io/dataset/sources/Mel_109/documents/Mel_109-159v-4/index.html> ;
+    owl:sameAs <http://monodicum/50757ba5-2e29-4eea-8679-2eaf84c69ce2> .

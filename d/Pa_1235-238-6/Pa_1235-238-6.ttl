@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1235-238-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pa 1235-36-6-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "238v" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/FestUndGattung> "Gaudeamus intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Gaudeamus intr 33 34 A 35 C 70 E F A 71 D 72 G 18 A H 37 A 38 D 39 E 73 A 74 D 61 E (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1235-238-6" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Omnes sancti" ;
+    <http://monodicum/documentFoliostart> "238" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "87aa481e-7e0e-435b-8c17-a090766b5386" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1235" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie mundo festivus ... omnium sanctorum" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "87aa481e-7e0e-435b-8c17-a090766b5386", "Pa 1235-238-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1235> ;
+    dcterms:title "Pa 1235-238-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/87aa481e-7e0e-435b-8c17-a090766b5386>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1235/documents/Pa_1235-238-6/index.html> ;
+    owl:sameAs <http://monodicum/87aa481e-7e0e-435b-8c17-a090766b5386> .

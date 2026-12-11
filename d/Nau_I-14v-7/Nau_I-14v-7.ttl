@@ -1,0 +1,34 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Nau_I-14v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Nau I-15v-1" ;
+    <http://monodicum/Editor> "Isabel Kraft" ;
+    <http://monodicum/Endseite> "15v" ;
+    <http://monodicum/Endzeile> "1" ;
+    <http://monodicum/FestUndGattung> "Ioh ev intr" ;
+    <http://monodicum/Melodiennummer_Katalog> "v" ;
+    <http://monodicum/documentBibliographischerverweis> "Ioh ev intr 15 A 16 B 17 C 18 D E 19 F 20 (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Nau I-14v-7" ;
+    <http://monodicum/documentDruckausgabe> "II-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Evangelista" ;
+    <http://monodicum/documentFoliostart> "14v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "2ea58660-88d5-434c-a8e9-f691e1b3706d" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Nau I" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Quoniam dominus" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "2ea58660-88d5-434c-a8e9-f691e1b3706d", "Nau I-14v-7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Nau_I> ;
+    dcterms:title "Nau I-14v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/2ea58660-88d5-434c-a8e9-f691e1b3706d>, <https://corpus-monodicum.github.io/dataset/sources/Nau_I/documents/Nau_I-14v-7/index.html> ;
+    owl:sameAs <http://monodicum/2ea58660-88d5-434c-a8e9-f691e1b3706d> .

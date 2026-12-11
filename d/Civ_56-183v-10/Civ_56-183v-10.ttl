@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Civ_56-183v-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Gaudeamus" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "183v" ;
+    <http://monodicum/Endzeile> "13" ;
+    <http://monodicum/documentBibliographischerverweis> "Gaud 1 A (CT IX)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Civ 56-183v-10" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas Mariae" ;
+    <http://monodicum/documentFoliostart> "183v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "9c540109-62e3-4f93-a395-ccda7c32c747" ;
+    <http://monodicum/documentKommentar> "Querverweis" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Civ 56" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Nativitatem venerandam" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "9c540109-62e3-4f93-a395-ccda7c32c747", "Civ 56-183v-10" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Civ_56> ;
+    dcterms:title "Civ 56-183v-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/9c540109-62e3-4f93-a395-ccda7c32c747>, <https://corpus-monodicum.github.io/dataset/sources/Civ_56/documents/Civ_56-183v-10/index.html> ;
+    owl:sameAs <http://monodicum/9c540109-62e3-4f93-a395-ccda7c32c747> .

@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Be_40608-190-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Gaudeamus" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "190v" ;
+    <http://monodicum/FestUndGattung> "Gaudeamus intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Gaudeamus intr 1 A 2 B 3 C 142 D 5 E F G 143 (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Be 40608-190-7" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Omnes sancti" ;
+    <http://monodicum/documentFoliostart> "190" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "c578b2b1-44e4-4b4e-84cc-353ab8d7cbed" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Be 40608" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sollemnitatem venerandam" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Be 40608-190-7", "c578b2b1-44e4-4b4e-84cc-353ab8d7cbed" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Be_40608> ;
+    dcterms:title "Be 40608-190-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/c578b2b1-44e4-4b4e-84cc-353ab8d7cbed>, <https://corpus-monodicum.github.io/dataset/sources/Be_40608/documents/Be_40608-190-7/index.html> ;
+    owl:sameAs <http://monodicum/c578b2b1-44e4-4b4e-84cc-353ab8d7cbed> .

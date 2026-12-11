@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-273-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "274v" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 143" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-273-6" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Maria Magdalena" ;
+    <http://monodicum/documentFoliostart> "273" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "5bbeb69f-85a1-4abf-8cfc-d9a86464ee3c" ;
+    <http://monodicum/documentKommentar> "Zuordnung siehe Hiley 1993." ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Mane prima sabbati" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "5bbeb69f-85a1-4abf-8cfc-d9a86464ee3c", "Pro 12-273-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-273-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/5bbeb69f-85a1-4abf-8cfc-d9a86464ee3c>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-273-6/index.html> ;
+    owl:sameAs <http://monodicum/5bbeb69f-85a1-4abf-8cfc-d9a86464ee3c> .

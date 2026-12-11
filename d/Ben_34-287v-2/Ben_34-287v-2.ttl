@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-287v-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509502" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "288v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/Melodiennummer_Katalog> "Bosse 13" ;
+    <http://monodicum/documentBibliographischerverweis> "CT XII, 29: 1 2 3 4 40 41 42 43 5 44 45 46" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-287v-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "287v" ;
+    <http://monodicum/documentGattung1> "Gloria" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "34fda7a0-a321-4708-8ea6-0fd9441ce201" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laudat in excelsis" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "34fda7a0-a321-4708-8ea6-0fd9441ce201", "Ben 34-287v-2" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-287v-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/34fda7a0-a321-4708-8ea6-0fd9441ce201>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-287v-2/index.html> ;
+    owl:sameAs <http://monodicum/34fda7a0-a321-4708-8ea6-0fd9441ce201> .

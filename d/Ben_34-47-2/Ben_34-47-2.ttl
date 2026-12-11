@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ben_34-47-2>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "(Suscepimus)" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "47" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/documentBibliographischerverweis> "Susc 22a A 34 B 95 C 96 D 97 E (CT IX)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ben 34-47-2" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "47" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "d262d926-40f1-4eb3-be85-2ef66a24ab79" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ben 34" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Adest alma virgo parens" ;
+    <http://monodicum/documentZeilenstart> "2" ;
+    dcterms:identifier "Ben 34-47-2", "d262d926-40f1-4eb3-be85-2ef66a24ab79" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ben_34> ;
+    dcterms:title "Ben 34-47-2" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/d262d926-40f1-4eb3-be85-2ef66a24ab79>, <https://corpus-monodicum.github.io/dataset/sources/Ben_34/documents/Ben_34-47-2/index.html> ;
+    owl:sameAs <http://monodicum/d262d926-40f1-4eb3-be85-2ef66a24ab79> .

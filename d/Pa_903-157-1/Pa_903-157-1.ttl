@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-157-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Tu puer)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "157" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/FestUndGattung> "Tu puer com" ;
+    <http://monodicum/documentBibliographischerverweis> "Tu puer com 5 A 6 B 7 C (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-157-1" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Iohannes Baptista" ;
+    <http://monodicum/documentFoliostart> "157" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Communio-Tropus" ;
+    <http://monodicum/documentId> "dc6cf1b8-aad2-4898-9d4b-c217dbd3d0d8" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Praevius hic ... prophetizat" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pa 903-157-1", "dc6cf1b8-aad2-4898-9d4b-c217dbd3d0d8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-157-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/dc6cf1b8-aad2-4898-9d4b-c217dbd3d0d8>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-157-1/index.html> ;
+    owl:sameAs <http://monodicum/dc6cf1b8-aad2-4898-9d4b-c217dbd3d0d8> .

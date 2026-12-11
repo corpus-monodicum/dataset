@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-46v-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Pro 12 46v-10-" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "46v" ;
+    <http://monodicum/Endzeile> "9" ;
+    <http://monodicum/documentBibliographischerverweis> "Diff 3 A 9 B (CT IX)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-46v-7" ;
+    <http://monodicum/documentDruckausgabe> "II-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Purificatio Mariae" ;
+    <http://monodicum/documentFoliostart> "46v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "ec9356d3-6e00-43c9-a2b9-9405f39e65f0" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Salve sancta dei" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Pro 12-46v-7", "ec9356d3-6e00-43c9-a2b9-9405f39e65f0" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-46v-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ec9356d3-6e00-43c9-a2b9-9405f39e65f0>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-46v-7/index.html> ;
+    owl:sameAs <http://monodicum/ec9356d3-6e00-43c9-a2b9-9405f39e65f0> .

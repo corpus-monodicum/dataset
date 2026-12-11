@@ -1,0 +1,29 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1338-138-4>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "139" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Melodie_Standard> "Te gloriosus" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 164" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1338-138-4" ;
+    <http://monodicum/documentFoliostart> "138" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "4a5dd589-df9b-43f5-8aea-01f062944040" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1338" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Alme deus nunc" ;
+    <http://monodicum/documentZeilenstart> "4" ;
+    dcterms:identifier "4a5dd589-df9b-43f5-8aea-01f062944040", "Pa 1338-138-4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1338> ;
+    dcterms:title "Pa 1338-138-4" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/4a5dd589-df9b-43f5-8aea-01f062944040>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1338/documents/Pa_1338-138-4/index.html> ;
+    owl:sameAs <http://monodicum/4a5dd589-df9b-43f5-8aea-01f062944040> .

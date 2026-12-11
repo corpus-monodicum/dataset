@@ -1,0 +1,22 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Bo_7>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Museo internazionale e biblioteca della musica" ;
+    <http://monodicum/sourceBibliotheksort> "Bologna" ;
+    <http://monodicum/sourceBibliothekssignatur> "Q. 7" ;
+    <http://monodicum/sourceCantus_century> "11., 12." ;
+    <http://monodicum/sourceCantus_siglum> "Bo 7" ;
+    <http://monodicum/sourceDatierung> "11. Jh – 12. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Ravenna (Region)" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen italienischer Herkunft" ;
+    <http://monodicum/sourceId> "Bo 7" ;
+    <http://monodicum/sourceJahrhundert> "11., 12." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Bo 7" ;
+    dcterms:identifier "Bo 7" ;
+    dcterms:title "Bo 7" ;
+    owl:sameAs <http://monodicum/Bo+7> .

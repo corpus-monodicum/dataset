@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pro_12-268v-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "269v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Melodie_Standard> "Occidentana" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 66" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pro 12-268v-1" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Ascensio domini" ;
+    <http://monodicum/documentFoliostart> "268v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "dc7d32bd-1ced-429f-81d9-09958b816cd4" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pro 12" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Rex omnipotens" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Pro 12-268v-1", "dc7d32bd-1ced-429f-81d9-09958b816cd4" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pro_12> ;
+    dcterms:title "Pro 12-268v-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/dc7d32bd-1ced-429f-81d9-09958b816cd4>, <https://corpus-monodicum.github.io/dataset/sources/Pro_12/documents/Pro_12-268v-1/index.html> ;
+    owl:sameAs <http://monodicum/dc7d32bd-1ced-429f-81d9-09958b816cd4> .

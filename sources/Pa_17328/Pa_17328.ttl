@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Pa_17328>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Bibliothèque nationale de France" ;
+    <http://monodicum/sourceBibliotheksort> "Paris" ;
+    <http://monodicum/sourceBibliothekssignatur> "Lat. 17328" ;
+    <http://monodicum/sourceCantus_century> "12." ;
+    <http://monodicum/sourceCantus_siglum> "Pa 17328" ;
+    <http://monodicum/sourceDatierung> "12. Jh" ;
+    <http://monodicum/sourceHerkunftsort> "Nordfrankreich" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen aus Ordenstraditionen" ;
+    <http://monodicum/sourceId> "Pa 17328" ;
+    <http://monodicum/sourceJahrhundert> "12." ;
+    <http://monodicum/sourceOrdenstradition> "Zisterzienser" ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Pa 17328" ;
+    <http://monodicum/sourceQuellentyp> "Graduale, Kyriale" ;
+    dcterms:identifier "Pa 17328" ;
+    dcterms:title "Pa 17328" ;
+    owl:sameAs <http://monodicum/Pa+17328> .

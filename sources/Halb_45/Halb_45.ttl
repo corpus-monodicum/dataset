@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Halb_45>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Domschatz" ;
+    <http://monodicum/sourceBibliotheksort> "Halberstadt" ;
+    <http://monodicum/sourceBibliothekssignatur> "Inv.-Nr. 45" ;
+    <http://monodicum/sourceCantus_century> "13., 14." ;
+    <http://monodicum/sourceCantus_siglum> "Halb 45" ;
+    <http://monodicum/sourceDatierung> "13. Jh 1. Hälfte, 14. Jh 1. Hälfte" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Dom" ;
+    <http://monodicum/sourceHerkunftsort> "Halberstadt" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen deutscher Herkunft" ;
+    <http://monodicum/sourceId> "Halb 45" ;
+    <http://monodicum/sourceJahrhundert> "13., 14." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Halb 45" ;
+    <http://monodicum/sourceQuellentyp> "Cantatorium mit Tropen, Sequenzen" ;
+    dcterms:identifier "Halb 45" ;
+    dcterms:title "Halb 45" ;
+    owl:sameAs <http://monodicum/Halb+45> .

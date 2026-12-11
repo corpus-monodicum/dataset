@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ass_695-51-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "51" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 267" ;
+    <http://monodicum/documentBibliographischerverweis> "CT IV, 34" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ass 695-51-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "51" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "tropiert" ;
+    <http://monodicum/documentId> "e0c7f218-0e9a-4a42-ac16-7660f7e9afe8" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ass 695" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Lux lucis" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Ass 695-51-1", "e0c7f218-0e9a-4a42-ac16-7660f7e9afe8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ass_695> ;
+    dcterms:title "Ass 695-51-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/e0c7f218-0e9a-4a42-ac16-7660f7e9afe8>, <https://corpus-monodicum.github.io/dataset/sources/Ass_695/documents/Ass_695-51-1/index.html> ;
+    owl:sameAs <http://monodicum/e0c7f218-0e9a-4a42-ac16-7660f7e9afe8> .

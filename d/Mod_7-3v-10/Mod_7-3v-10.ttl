@@ -1,0 +1,35 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mod_7-3v-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/%C3%9Cberlieferungszustand> "Beginn fehlt; Abschnitt im Inneren fehlt" ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Dominus dixit ad me" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "4" ;
+    <http://monodicum/Endzeile> "4" ;
+    <http://monodicum/FestUndGattung> "Nat I intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Nat I intr 25 A 26 B 27 C D (CT I)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mod 7-3v-10" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "1. Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "3v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "bd5819b5-6fa7-4689-afb3-46d57ea17f9b" ;
+    <http://monodicum/documentKommentar> "Elemente 26 und 27 radiert" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mod 7" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Exultate iusti" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "Mod 7-3v-10", "bd5819b5-6fa7-4689-afb3-46d57ea17f9b" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mod_7> ;
+    dcterms:title "Mod 7-3v-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/bd5819b5-6fa7-4689-afb3-46d57ea17f9b>, <https://corpus-monodicum.github.io/dataset/sources/Mod_7/documents/Mod_7-3v-10/index.html> ;
+    owl:sameAs <http://monodicum/bd5819b5-6fa7-4689-afb3-46d57ea17f9b> .

@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_16-258v-10a>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "258v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Startposition> "a" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Nur Incipit ohne Notation" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 16-258v-10a" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Nativitas Mariae" ;
+    <http://monodicum/documentFoliostart> "258v" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "ac4c02fb-0479-4566-97c6-a41e4246e8b7" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 16" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agnus dei*" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "Pad 16-258v-10a", "ac4c02fb-0479-4566-97c6-a41e4246e8b7" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_16> ;
+    dcterms:title "Pad 16-258v-10a" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ac4c02fb-0479-4566-97c6-a41e4246e8b7>, <https://corpus-monodicum.github.io/dataset/sources/Pad_16/documents/Pad_16-258v-10a/index.html> ;
+    owl:sameAs <http://monodicum/ac4c02fb-0479-4566-97c6-a41e4246e8b7> .

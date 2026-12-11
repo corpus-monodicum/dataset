@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Mel_109-160-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509504" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "160v" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodiennummer_Katalog> "Thannabaur 208" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Mel 109-160-11" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "160" ;
+    <http://monodicum/documentGattung1> "Sanctus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "dd9126f8-ed4b-4cf2-91ce-fc070c980986" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Mel 109" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Sanctus ... dominus deus" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "Mel 109-160-11", "dd9126f8-ed4b-4cf2-91ce-fc070c980986" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Mel_109> ;
+    dcterms:title "Mel 109-160-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/dd9126f8-ed4b-4cf2-91ce-fc070c980986>, <https://corpus-monodicum.github.io/dataset/sources/Mel_109/documents/Mel_109-160-11/index.html> ;
+    owl:sameAs <http://monodicum/dd9126f8-ed4b-4cf2-91ce-fc070c980986> .

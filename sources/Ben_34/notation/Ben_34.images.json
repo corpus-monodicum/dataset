@@ -14,7 +14,9 @@
         "library": "Biblioteca Capitolare",
         "place": "Benevent",
         "shelfmark": "34",
-        "iiif_manifests": [],
+        "iiif_manifests": [
+          "https://iiif.diamm.net/manifests/I-BV-34/manifest.json"
+        ],
         "online_catalogue": []
       },
       "rights": {

@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-130v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "131" ;
+    <http://monodicum/Endzeile> "6" ;
+    <http://monodicum/Melodie_Standard> "Organa (A)" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 44" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-130v-6" ;
+    <http://monodicum/documentFesttag> "Infra octavam Paschae" ;
+    <http://monodicum/documentFoliostart> "130v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "5a5568b9-97e3-4907-b6f8-e43fb23c40e1" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laus deo nostro" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "5a5568b9-97e3-4907-b6f8-e43fb23c40e1", "Pa 1871-130v-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-130v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/5a5568b9-97e3-4907-b6f8-e43fb23c40e1>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-130v-6/index.html> ;
+    owl:sameAs <http://monodicum/5a5568b9-97e3-4907-b6f8-e43fb23c40e1> .

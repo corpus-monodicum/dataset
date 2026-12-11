@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_903-157v-13>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Tu es Petrus)" ;
+    <http://monodicum/Editor> "David Catalunya" ;
+    <http://monodicum/Endseite> "157v" ;
+    <http://monodicum/Endzeile> "14" ;
+    <http://monodicum/FestUndGattung> "Tu es Petrus off" ;
+    <http://monodicum/documentBibliographischerverweis> "Tu es Petrus off 1 A (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 903-157v-13" ;
+    <http://monodicum/documentDruckausgabe> "II-3" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "157v" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Offertorium-Tropus" ;
+    <http://monodicum/documentId> "70e20b71-a4c8-4f44-b626-6ea4ef22ab0e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 903" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "O pastor egregie nostrorum vincula" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "70e20b71-a4c8-4f44-b626-6ea4ef22ab0e", "Pa 903-157v-13" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_903> ;
+    dcterms:title "Pa 903-157v-13" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/70e20b71-a4c8-4f44-b626-6ea4ef22ab0e>, <https://corpus-monodicum.github.io/dataset/sources/Pa_903/documents/Pa_903-157v-13/index.html> ;
+    owl:sameAs <http://monodicum/70e20b71-a4c8-4f44-b626-6ea4ef22ab0e> .

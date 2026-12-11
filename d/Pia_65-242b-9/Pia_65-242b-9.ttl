@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pia_65-242b-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Me exspectaverunt" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "242b" ;
+    <http://monodicum/Endzeile> "14" ;
+    <http://monodicum/FestUndGattung> "Me expectaverunt intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Me expectaverunt intr 10 A B (CT X)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pia 65-242b-9" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Maria Magdalena" ;
+    <http://monodicum/documentFoliostart> "242b" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "f8766d37-5685-4c76-b686-4bf75307eebc" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pia 65" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Haec est dies celebris" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "Pia 65-242b-9", "f8766d37-5685-4c76-b686-4bf75307eebc" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pia_65> ;
+    dcterms:title "Pia 65-242b-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/f8766d37-5685-4c76-b686-4bf75307eebc>, <https://corpus-monodicum.github.io/dataset/sources/Pia_65/documents/Pia_65-242b-9/index.html> ;
+    owl:sameAs <http://monodicum/f8766d37-5685-4c76-b686-4bf75307eebc> .

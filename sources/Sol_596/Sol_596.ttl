@@ -1,0 +1,24 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/s/Sol_596>
+    a <http://monodicum/source> ;
+    <http://monodicum/sourceBibliothek> "Abbaye Saint-Pierre" ;
+    <http://monodicum/sourceBibliotheksort> "Solesmes" ;
+    <http://monodicum/sourceBibliothekssignatur> "Atelier de Pal. mus. No. 596" ;
+    <http://monodicum/sourceCantus_century> "13." ;
+    <http://monodicum/sourceCantus_siglum> "Sol 596" ;
+    <http://monodicum/sourceDatierung> "13. Jh Ende. Kopie um 1860)" ;
+    <http://monodicum/sourceHerkunftsinstitution> "Benediktinerinnenabtei St Edith" ;
+    <http://monodicum/sourceHerkunftsort> "Wilton" ;
+    <http://monodicum/sourceHerkunftsregion> "Quellen englischer Herkunft" ;
+    <http://monodicum/sourceId> "Sol 596" ;
+    <http://monodicum/sourceJahrhundert> "13." ;
+    <http://monodicum/sourcePublish> "all" ;
+    <http://monodicum/sourceQuellensigle> "Sol 596" ;
+    <http://monodicum/sourceQuellentyp> "Prozessionar mit liturgischen Spielen" ;
+    dcterms:identifier "Sol 596" ;
+    dcterms:title "Sol 596" ;
+    owl:sameAs <http://monodicum/Sol+596> .

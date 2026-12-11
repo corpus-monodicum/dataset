@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/PaSG_117-25-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "25" ;
+    <http://monodicum/Endzeile> "8" ;
+    <http://monodicum/Referenz_auf_Spiel> "PaSG 117-24v-11S" ;
+    <http://monodicum/SpielName> "Christmas play" ;
+    <http://monodicum/documentBibliographischerverweis> "CAO 4221" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "PaSG 117-25-7" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFeier> "Laudes" ;
+    <http://monodicum/documentFesttag> "Nativitas domini" ;
+    <http://monodicum/documentFoliostart> "25" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Antiphon" ;
+    <http://monodicum/documentId> "ad9e13ac-d606-4d86-8283-d6f1d3996110" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "PaSG 117" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Parvulus filius hodie" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "PaSG 117-25-7", "ad9e13ac-d606-4d86-8283-d6f1d3996110" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/PaSG_117> ;
+    dcterms:title "PaSG 117-25-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ad9e13ac-d606-4d86-8283-d6f1d3996110>, <https://corpus-monodicum.github.io/dataset/sources/PaSG_117/documents/PaSG_117-25-7/index.html> ;
+    owl:sameAs <http://monodicum/ad9e13ac-d606-4d86-8283-d6f1d3996110> .

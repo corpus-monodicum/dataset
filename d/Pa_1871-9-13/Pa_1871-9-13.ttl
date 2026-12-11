@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-9-13>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "9v" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Zusatz_zu_Textinitium> "Teilweise ohne Notation" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 54, 153" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-9-13" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "9" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "ddef85f4-8449-41f7-88b1-4cc962cbb23a" ;
+    <http://monodicum/documentKommentar> "Nachtrag, teils am unteren Rand, teils im Raum einer nicht ausgeführten Initiale" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Veni sancte spiritus et emitte" ;
+    <http://monodicum/documentZeilenstart> "13" ;
+    dcterms:identifier "Pa 1871-9-13", "ddef85f4-8449-41f7-88b1-4cc962cbb23a" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-9-13" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/ddef85f4-8449-41f7-88b1-4cc962cbb23a>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-9-13/index.html> ;
+    owl:sameAs <http://monodicum/ddef85f4-8449-41f7-88b1-4cc962cbb23a> .

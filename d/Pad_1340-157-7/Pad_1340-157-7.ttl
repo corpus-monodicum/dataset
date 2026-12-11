@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_1340-157-7>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "157" ;
+    <http://monodicum/Endzeile> "11" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 114: 1 2 3" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 1340-157-7" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "157" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "fcedd42e-7067-4f94-91b3-8ce9a00d9a98" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 1340" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agnus dei" ;
+    <http://monodicum/documentZeilenstart> "7" ;
+    dcterms:identifier "Pad 1340-157-7", "fcedd42e-7067-4f94-91b3-8ce9a00d9a98" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_1340> ;
+    dcterms:title "Pad 1340-157-7" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/fcedd42e-7067-4f94-91b3-8ce9a00d9a98>, <https://corpus-monodicum.github.io/dataset/sources/Pad_1340/documents/Pad_1340-157-7/index.html> ;
+    owl:sameAs <http://monodicum/fcedd42e-7067-4f94-91b3-8ce9a00d9a98> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Civ_102-28v-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "29" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Referenz_auf_Spiel> "Civ 102-23-1S" ;
+    <http://monodicum/SpielName> "Entry into Jerusalem" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 50, 117" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Civ 102-28v-8" ;
+    <http://monodicum/documentDruckausgabe> "CM V-3" ;
+    <http://monodicum/documentFeier> "Prozession" ;
+    <http://monodicum/documentFesttag> "Dominica in palmis" ;
+    <http://monodicum/documentFoliostart> "28v" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentGattung2> "Hymnus" ;
+    <http://monodicum/documentId> "6b9ed7ac-2c2a-4a9f-b655-e3bd0ac259e1" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Civ 102" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gloria laus et honor" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "6b9ed7ac-2c2a-4a9f-b655-e3bd0ac259e1", "Civ 102-28v-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Civ_102> ;
+    dcterms:title "Civ 102-28v-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/6b9ed7ac-2c2a-4a9f-b655-e3bd0ac259e1>, <https://corpus-monodicum.github.io/dataset/sources/Civ_102/documents/Civ_102-28v-8/index.html> ;
+    owl:sameAs <http://monodicum/6b9ed7ac-2c2a-4a9f-b655-e3bd0ac259e1> .

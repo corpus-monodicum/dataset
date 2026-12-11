@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Ma_19421-110v-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "Ite missa est" ;
+    <http://monodicum/Editor> "Charles M. Atkinson" ;
+    <http://monodicum/Endseite> "110v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/Melodiennummer_Katalog> "Eifrig/Pfisterer 157" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Ma 19421-110v-9" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "110v" ;
+    <http://monodicum/documentGattung1> "Ite missa est" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "10f8d944-e301-469d-8c15-8cdacbe6c7e2" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Ma 19421" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Ite missa est" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "10f8d944-e301-469d-8c15-8cdacbe6c7e2", "Ma 19421-110v-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Ma_19421> ;
+    dcterms:title "Ma 19421-110v-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/10f8d944-e301-469d-8c15-8cdacbe6c7e2>, <https://corpus-monodicum.github.io/dataset/sources/Ma_19421/documents/Ma_19421-110v-9/index.html> ;
+    owl:sameAs <http://monodicum/10f8d944-e301-469d-8c15-8cdacbe6c7e2> .

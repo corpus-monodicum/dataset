@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Tri_2254-356-8>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "357" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodie_Standard> "–" ;
+    <http://monodicum/documentBibliographischerverweis> "Ah 54, 213" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Tri 2254-356-8" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFoliostart> "356" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "8ae773d7-5d5a-4e10-9160-fc0d303fe382" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Tri 2254" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Gaude Maria templum" ;
+    <http://monodicum/documentZeilenstart> "8" ;
+    dcterms:identifier "8ae773d7-5d5a-4e10-9160-fc0d303fe382", "Tri 2254-356-8" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Tri_2254> ;
+    dcterms:title "Tri 2254-356-8" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/8ae773d7-5d5a-4e10-9160-fc0d303fe382>, <https://corpus-monodicum.github.io/dataset/sources/Tri_2254/documents/Tri_2254-356-8/index.html> ;
+    owl:sameAs <http://monodicum/8ae773d7-5d5a-4e10-9160-fc0d303fe382> .

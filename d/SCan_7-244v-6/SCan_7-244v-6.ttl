@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/SCan_7-244v-6>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Gionata Brusa" ;
+    <http://monodicum/Endseite> "245" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "Amoena" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 54" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "SCan 7-244v-6" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Sabbatum post Pascha" ;
+    <http://monodicum/documentFoliostart> "244v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "381591b6-ef6f-4d6f-a6ac-e0a71b36a1a5" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "SCan 7" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Carmen suo dilecto" ;
+    <http://monodicum/documentZeilenstart> "6" ;
+    dcterms:identifier "381591b6-ef6f-4d6f-a6ac-e0a71b36a1a5", "SCan 7-244v-6" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/SCan_7> ;
+    dcterms:title "SCan 7-244v-6" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/381591b6-ef6f-4d6f-a6ac-e0a71b36a1a5>, <https://corpus-monodicum.github.io/dataset/sources/SCan_7/documents/SCan_7-244v-6/index.html> ;
+    owl:sameAs <http://monodicum/381591b6-ef6f-4d6f-a6ac-e0a71b36a1a5> .

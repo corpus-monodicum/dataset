@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Or_201-241-12>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Spiele" ;
+    <http://monodicum/Editor> "Elaine Stratton Hild" ;
+    <http://monodicum/Endseite> "241" ;
+    <http://monodicum/Endzeile> "12" ;
+    <http://monodicum/Referenz_auf_Spiel> "Or 201-233-24-aS" ;
+    <http://monodicum/SpielName> "Raising of Lazarus" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Or 201-241-12" ;
+    <http://monodicum/documentDruckausgabe> "CM V-2" ;
+    <http://monodicum/documentFeier> "Matutin" ;
+    <http://monodicum/documentFesttag> "Lazarus" ;
+    <http://monodicum/documentFoliostart> "241" ;
+    <http://monodicum/documentGattung1> "Spiele-Passus" ;
+    <http://monodicum/documentId> "81ebfae9-0267-4c97-85b3-7b576bcd99cb" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Or 201" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Magister te vocat" ;
+    <http://monodicum/documentZeilenstart> "12" ;
+    dcterms:identifier "81ebfae9-0267-4c97-85b3-7b576bcd99cb", "Or 201-241-12" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Or_201> ;
+    dcterms:title "Or 201-241-12" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/81ebfae9-0267-4c97-85b3-7b576bcd99cb>, <https://corpus-monodicum.github.io/dataset/sources/Or_201/documents/Or_201-241-12/index.html> ;
+    owl:sameAs <http://monodicum/81ebfae9-0267-4c97-85b3-7b576bcd99cb> .

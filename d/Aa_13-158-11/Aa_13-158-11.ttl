@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Aa_13-158-11>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "158v" ;
+    <http://monodicum/Endzeile> "3" ;
+    <http://monodicum/Melodie_Standard> "Trinitas (A)" ;
+    <http://monodicum/Nachtragsschicht> "A" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 53, 29" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Aa 13-158-11" ;
+    <http://monodicum/documentDruckausgabe> "CM III" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Epiphania" ;
+    <http://monodicum/documentFoliostart> "158" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "0de13a1d-fed3-4786-ad8f-174eb526874c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Aa 13" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Festa Christi" ;
+    <http://monodicum/documentZeilenstart> "11" ;
+    dcterms:identifier "0de13a1d-fed3-4786-ad8f-174eb526874c", "Aa 13-158-11" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Aa_13> ;
+    dcterms:title "Aa 13-158-11" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/0de13a1d-fed3-4786-ad8f-174eb526874c>, <https://corpus-monodicum.github.io/dataset/sources/Aa_13/documents/Aa_13-158-11/index.html> ;
+    owl:sameAs <http://monodicum/0de13a1d-fed3-4786-ad8f-174eb526874c> .

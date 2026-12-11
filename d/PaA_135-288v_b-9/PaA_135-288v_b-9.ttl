@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/PaA_135-288v_b-9>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Ordinariumsgesänge" ;
+    <http://monodicum/Cantus_ID> "509505" ;
+    <http://monodicum/Editor> "(unlisted editor)" ;
+    <http://monodicum/Endseite> "288v b" ;
+    <http://monodicum/Endzeile> "14" ;
+    <http://monodicum/Melodiennummer_Katalog> "Schildbach 186" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "PaA 135-288v b-9" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Defuncti" ;
+    <http://monodicum/documentFoliostart> "288v b" ;
+    <http://monodicum/documentGattung1> "Agnus" ;
+    <http://monodicum/documentGattung2> "untropiert" ;
+    <http://monodicum/documentId> "41f3192d-5a10-4029-bac2-206d3ab1fa7e" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "PaA 135" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Agnus dei" ;
+    <http://monodicum/documentZeilenstart> "9" ;
+    dcterms:identifier "41f3192d-5a10-4029-bac2-206d3ab1fa7e", "PaA 135-288v b-9" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/PaA_135> ;
+    dcterms:title "PaA 135-288v b-9" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/41f3192d-5a10-4029-bac2-206d3ab1fa7e>, <https://corpus-monodicum.github.io/dataset/sources/PaA_135/documents/PaA_135-288v_b-9/index.html> ;
+    owl:sameAs <http://monodicum/41f3192d-5a10-4029-bac2-206d3ab1fa7e> .

@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pa_1871-105v-3>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "106" ;
+    <http://monodicum/Endzeile> "2" ;
+    <http://monodicum/Melodie_Standard> "Caelica caterva" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 42, 323" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pa 1871-105v-3" ;
+    <http://monodicum/documentFesttag> "Stephanus" ;
+    <http://monodicum/documentFoliostart> "105v" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "78b0098a-f6e8-4bb0-b8cf-ac4b171178fa" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pa 1871" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Caelica caterva" ;
+    <http://monodicum/documentZeilenstart> "3" ;
+    dcterms:identifier "78b0098a-f6e8-4bb0-b8cf-ac4b171178fa", "Pa 1871-105v-3" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pa_1871> ;
+    dcterms:title "Pa 1871-105v-3" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/78b0098a-f6e8-4bb0-b8cf-ac4b171178fa>, <https://corpus-monodicum.github.io/dataset/sources/Pa_1871/documents/Pa_1871-105v-3/index.html> ;
+    owl:sameAs <http://monodicum/78b0098a-f6e8-4bb0-b8cf-ac4b171178fa> .

@@ -1,0 +1,33 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Pad_47-174-10>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Tropus" ;
+    <http://monodicum/Bezugsgesang> "Viri Galilaei (Intr.)" ;
+    <http://monodicum/Editor> "Michael Klaper" ;
+    <http://monodicum/Endseite> "174v" ;
+    <http://monodicum/Endzeile> "10" ;
+    <http://monodicum/FestUndGattung> "Ascens intr" ;
+    <http://monodicum/documentBibliographischerverweis> "Ascens intr 18 A 15 B 16 C 17 D (CT III)" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Pad 47-174-10" ;
+    <http://monodicum/documentDruckausgabe> "II-4" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Ascensio domini" ;
+    <http://monodicum/documentFoliostart> "174" ;
+    <http://monodicum/documentGattung1> "Tropus" ;
+    <http://monodicum/documentGattung2> "Introitus-Tropus" ;
+    <http://monodicum/documentId> "a0d846e7-7196-4b94-9fee-83debd72fbdf" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Pad 47" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Hodie redemptor" ;
+    <http://monodicum/documentZeilenstart> "10" ;
+    dcterms:identifier "Pad 47-174-10", "a0d846e7-7196-4b94-9fee-83debd72fbdf" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Pad_47> ;
+    dcterms:title "Pad 47-174-10" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/a0d846e7-7196-4b94-9fee-83debd72fbdf>, <https://corpus-monodicum.github.io/dataset/sources/Pad_47/documents/Pad_47-174-10/index.html> ;
+    owl:sameAs <http://monodicum/a0d846e7-7196-4b94-9fee-83debd72fbdf> .

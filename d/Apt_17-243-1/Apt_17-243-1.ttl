@@ -1,0 +1,31 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cm/Apt_17-243-1>
+    a <http://monodicum/document> ;
+    <http://monodicum/Band_Genre> "Sequenzen" ;
+    <http://monodicum/Editor> "Andreas Pfisterer" ;
+    <http://monodicum/Endseite> "245" ;
+    <http://monodicum/Endzeile> "7" ;
+    <http://monodicum/Melodie_Standard> "In omnem terram" ;
+    <http://monodicum/documentBibliographischerverweis> "AH 7, 183; AH 53, 211" ;
+    <http://monodicum/documentDataset_redactions> "{\"additionalData.Editor\":\"e-mail addresses replaced by names\"}"^^<http://www.w3.org/1999/02/22-rdf-syntax-ns#JSON> ;
+    <http://monodicum/documentDokumenten_id> "Apt 17-243-1" ;
+    <http://monodicum/documentFeier> "Messe" ;
+    <http://monodicum/documentFesttag> "Petrus et Paulus" ;
+    <http://monodicum/documentFoliostart> "243" ;
+    <http://monodicum/documentGattung1> "Sequenz" ;
+    <http://monodicum/documentGattung2> "Textiert" ;
+    <http://monodicum/documentId> "bf7233c0-eef7-44d0-9087-23fae023cb1c" ;
+    <http://monodicum/documentPublish> "all" ;
+    <http://monodicum/documentQuelle_id> "Apt 17" ;
+    <http://monodicum/documentSubcorpus> "edition" ;
+    <http://monodicum/documentTextinitium> "Laude iucunda" ;
+    <http://monodicum/documentZeilenstart> "1" ;
+    dcterms:identifier "Apt 17-243-1", "bf7233c0-eef7-44d0-9087-23fae023cb1c" ;
+    dcterms:isPartOf <https://w3id.org/cm/s/Apt_17> ;
+    dcterms:title "Apt 17-243-1" ;
+    rdfs:seeAlso <https://corpus-monodicum.de/d/bf7233c0-eef7-44d0-9087-23fae023cb1c>, <https://corpus-monodicum.github.io/dataset/sources/Apt_17/documents/Apt_17-243-1/index.html> ;
+    owl:sameAs <http://monodicum/bf7233c0-eef7-44d0-9087-23fae023cb1c> .
